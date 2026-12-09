@@ -1,6 +1,6 @@
 {
   "esquema": 1,
-  "ultima_captura_utc": "2026-12-08T16:53:34.921321+00:00",
+  "ultima_captura_utc": "2026-12-09T19:07:14.414285+00:00",
   "ejecuciones": [
     {
       "fecha_captura_utc": "2026-11-07T17:54:52.777652+00:00",
@@ -1582,6 +1582,27 @@
     },
     {
       "fecha_captura_utc": "2026-12-08T16:53:34.921321+00:00",
+      "periodos_consultados": [
+        "2026-11",
+        "2026-12"
+      ],
+      "capturas": [
+        {
+          "periodo": "2026-11",
+          "estado": "no_disponible_en_barrido",
+          "http_status": 404,
+          "url": "https://www.dgt.es/microdatos/salida/2026/11/vehiculos/matriculaciones/export_mensual_mat_202611.zip"
+        },
+        {
+          "periodo": "2026-12",
+          "estado": "no_disponible_en_barrido",
+          "http_status": 404,
+          "url": "https://www.dgt.es/microdatos/salida/2026/12/vehiculos/matriculaciones/export_mensual_mat_202612.zip"
+        }
+      ]
+    },
+    {
+      "fecha_captura_utc": "2026-12-09T19:07:14.414285+00:00",
       "periodos_consultados": [
         "2026-11",
         "2026-12"
