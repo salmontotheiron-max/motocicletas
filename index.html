@@ -193,13 +193,15 @@ const FILES = {
   brands: "marcas_candidatas_revision.json",
   cross: "matriculaciones_motocicletas_cruce_provincias_nuevas.csv",
   models: "matriculaciones_marca_modelo_segmento.csv",
+  capturesMat: "capturas_mensuales.json",
+  capturesTrf: "capturas_transferencias_mensuales.json",
   provincial: "matriculaciones_motocicletas_por_provincia.csv",
   ranking: "ranking_motocicletas_provincia.csv",
   intensity: "indicadores_intensidad_territorial.csv"
 };
 const fmt = n => new Intl.NumberFormat("es-ES").format(n);
 const dec = (n,d=2) => Number(n).toLocaleString("es-ES",{minimumFractionDigits:d,maximumFractionDigits:d});
-const state = {manifest:null, periods:[], monthly:[], provincial:[], ranking:[], intensity:[], brands:[], cross:[], models:[]};
+const state = {manifest:null, periods:[], monthly:[], provincial:[], ranking:[], intensity:[], brands:[], cross:[], models:[], latestCapture:null};
 const provinceMapState = {features:[],ready:false,failed:false};
 const el = id => document.getElementById(id);
 function parseCSV(text){
@@ -218,17 +220,29 @@ function parseCSV(text){
   return rows.filter(r=>r.some(v=>v!=="")).map(r=>Object.fromEntries(headers.map((h,i)=>[h,r[i]??""])));
 }
 async function loadText(path){
-  const url=path===FILES.models?MODEL_DATA_URL:BASE+path;
-  const response=await fetch(url,{cache:"no-store"});
+  if(path===FILES.models){
+    try{
+      const remote=await fetch(MODEL_DATA_URL,{cache:"no-store"});
+      if(!remote.ok)throw new Error("HTTP "+remote.status);
+      return await remote.text();
+    }catch(remoteError){
+      const fallback=await fetch(BASE+path,{cache:"no-store"});
+      if(!fallback.ok)throw new Error("No se pudo cargar "+path+" desde Cloudflare R2 ("+remoteError.message+") ni desde public/data (HTTP "+fallback.status+").");
+      return fallback.text();
+    }
+  }
+  const response=await fetch(BASE+path,{cache:"no-store"});
   if(!response.ok) throw new Error("No se pudo cargar "+path+" (HTTP "+response.status+")");
   return response.text();
 }
 async function loadJSON(path){return JSON.parse(await loadText(path));}
 async function loadData(){
-  const [manifest,periods,monthly,provincial,ranking,intensity,brands,cross,models]=await Promise.all([
-    loadJSON(FILES.manifest),loadJSON(FILES.periods),loadText(FILES.monthly),loadText(FILES.provincial),loadText(FILES.ranking),loadText(FILES.intensity),loadJSON(FILES.brands),loadText(FILES.cross),loadText(FILES.models)
+  const [manifest,periods,monthly,provincial,ranking,intensity,brands,cross,models,capturesMat,capturesTrf]=await Promise.all([
+    loadJSON(FILES.manifest),loadJSON(FILES.periods),loadText(FILES.monthly),loadText(FILES.provincial),loadText(FILES.ranking),loadText(FILES.intensity),loadJSON(FILES.brands),loadText(FILES.cross),loadText(FILES.models),loadJSON(FILES.capturesMat),loadJSON(FILES.capturesTrf)
   ]);
   state.manifest=manifest;state.periods=periods.periodos_disponibles||[];
+  const captureDates=[capturesMat.ultima_captura_utc,capturesTrf.ultima_captura_utc].filter(Boolean).sort();
+  state.latestCapture=captureDates[captureDates.length-1]||null;
   state.monthly=parseCSV(monthly);state.provincial=parseCSV(provincial);
   state.ranking=parseCSV(ranking);state.intensity=parseCSV(intensity);state.brands=brands.observaciones||[];state.cross=parseCSV(cross);state.models=parseCSV(models);
   if(!state.periods.length) throw new Error("El inventario no contiene periodos disponibles.");
@@ -237,7 +251,8 @@ async function loadData(){
   const files=(manifest.archivos||[]).length;
   el("status").className="status";
   el("status").textContent="Datos MATRABA cargados correctamente · "+files+" capturas fuente verificadas en el manifiesto · "+state.periods.length+" periodos disponibles.";
-  el("manifestInfo").textContent="Manifiesto: "+files+" ZIP fuente, con hash SHA-256 y metadatos de proceso. Última captura registrada: "+(manifest.ultima_captura_utc||"fecha no indicada")+".";
+  const captureLabel=state.latestCapture?new Date(state.latestCapture).toLocaleString("es-ES",{timeZone:"Europe/Madrid"}):"fecha no indicada";
+  el("manifestInfo").textContent="Manifiesto: "+files+" ZIP fuente, con hash SHA-256 y metadatos de proceso. Última captura registrada: "+captureLabel+".";
 }
 function populateFilters(){
   const p=el("period");state.periods.forEach(v=>{const o=document.createElement("option");o.value=v;o.textContent=v;p.appendChild(o);});
