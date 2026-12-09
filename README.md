@@ -80,28 +80,31 @@ Si no existe una fuente válida para un periodo, la interfaz debe mostrar **Dato
 
 El workflow `.github/workflows/actualizar-matraba.yml` se ejecuta manualmente desde GitHub Actions y ofrece dos modos:
 
-- `piloto` (predeterminado): descarga, archiva y procesa las fuentes; adjunta los resultados al Release, pero no sustituye los agregados publicados.
+- `piloto` (predeterminado): descarga, archiva y procesa las fuentes; adjunta los resultados al GitHub Release y genera un artefacto de auditoría, pero no sustituye los agregados publicados.
 - `actualizar`: además publica los CSV y JSON generados en `public/data`.
 
-Admite una lista opcional de meses separados por comas; por ejemplo, `2026-07,2026-08,2026-09`. Si se deja vacío, consulta el mes actual y el anterior.
+Admite una lista opcional de meses separados por comas; por ejemplo, `2026-07,2026-08,2026-09`. Si se deja vacío, consulta el mes actual y el anterior, tanto para matriculaciones como para transferencias.
 
-El workflow incorpora un calendario para los días 1, 8, 15, 22 y 28 de cada mes a las 05:25 UTC. GitHub Actions solo ejecutará ese calendario cuando esta versión esté integrada en la rama predeterminada `main`. Las ejecuciones programadas publicarán automáticamente los agregados en la rama desde la que se ejecuten. La hora corresponde a UTC: 06:25 en horario peninsular de invierno y 07:25 en horario de verano.
+El calendario está configurado como **barrido diario a las 05:25 UTC**. No es un calendario de publicación mensual en días fijos: el barrido diario permite detectar la primera disponibilidad de cada fichero mensual de la DGT. Las ejecuciones programadas publican los agregados si el procesamiento termina correctamente. GitHub Actions puede iniciar una ejecución con retraso respecto a la hora del cron.
 
-### Estado de verificación de la automatización (11-11-2026)
+### Estado de verificación de la automatización (08-12-2026)
 
 **Verificado en GitHub Actions y en los datos publicados:**
 
-- La batería de pruebas del workflow MATRABA terminó correctamente en las ejecuciones revisadas. La ejecución del 10-11-2026 incluyó 41 pruebas unitarias, todas superadas.
-- El workflow se ejecutó manualmente en `main` en modo de publicación (`actualizar`) y finalizó con éxito en las ejecuciones [42870781861](https://github.com/salmontotheiron-max/motocicletas/actions/runs/42870781861) y [42873221287](https://github.com/salmontotheiron-max/motocicletas/actions/runs/42873221287).
-- Se procesaron nueve periodos disponibles de 2026, de enero a septiembre, con una versión válida seleccionada por mes.
-- Los ZIP originales de enero a septiembre están archivados como activos de GitHub Releases. Los nombres incluyen el SHA-256 y el procesador vuelve a comprobarlo antes de generar los agregados.
-- Las ejecuciones publicaron los agregados en `public/data` y generaron el informe territorial integrado.
+- La ejecución programada más reciente revisada es la [run #68 del 08-12-2026](https://github.com/salmontotheiron-max/motocicletas/actions/runs/48111518348). Terminó con conclusión `success`.
+- En esa ejecución terminaron correctamente las pruebas unitarias, las descargas y validaciones de matriculaciones y transferencias, la recuperación y archivo de ZIP históricos, el procesamiento, la generación de rankings e indicadores territoriales, el informe de dispersión, el informe territorial integrado y la publicación de agregados.
+- El inventario y el manifiesto publicados contienen **20 capturas válidas procesadas: 10 de matriculaciones y 10 de transferencias**, correspondientes a enero-octubre de 2026. Se conserva una versión válida seleccionada por periodo y fuente.
+- El informe territorial integrado publicado tiene fecha de corte 31-10-2026. Para motocicletas nuevas de códigos 50 y 51 recoge 244.618 matriculaciones y concilia el cruce provincial con el agregado independiente, con diferencia de cero registros.
+- En el barrido del 08-12-2026, noviembre y diciembre de 2026 devolvieron HTTP 404 tanto para matriculaciones como para transferencias. Ambos periodos permanecen como `no_disponible_en_barrido`; no deben interpretarse como meses con cero operaciones.
+- Los inventarios `public/data/capturas_mensuales.json` y `public/data/capturas_transferencias_mensuales.json` registran la fecha de cada barrido, periodos consultados, estado de descarga, URL, tamaño, número de registros y SHA-256 cuando la fuente está disponible.
+- El manifiesto `public/data/manifest.json` identifica las fuentes seleccionadas y sus hashes. Los ZIP originales se conservan como activos de GitHub Releases.
+- La ejecución programada publica los agregados y el informe territorial integrado en `main`. El modo manual `piloto` no sustituye los agregados publicados; el modo manual `actualizar` sí lo hace.
 
-**Pendiente de verificación operativa:**
+**Comprobaciones pendientes:**
 
-- El calendario está configurado para los días 1, 8, 15, 22 y 28 a las 05:25 UTC. La primera ejecución programada posterior a esta revisión está prevista para el 15-11-2026; debe comprobarse que GitHub Actions la inicia y que termina correctamente.
-- En los barridos del 10-11-2026, octubre y noviembre de 2026 devolvieron HTTP 404 y quedaron registrados como `no_disponible_en_barrido`. No deben interpretarse como meses con cero matriculaciones. Se debe repetir la consulta en los siguientes barridos hasta que DGT publique las capturas.
-- Tras cada ejecución programada, revisar el estado del workflow, el inventario, los hashes, el manifiesto y la publicación de agregados e informe.
+- Repetir los barridos hasta que la DGT publique los ficheros de noviembre y diciembre de 2026.
+- Verificar los nuevos periodos después de su captura y comprobar que las conciliaciones y los totales se mantienen.
+- Revisar en el dashboard el comportamiento de los datos no disponibles y la carga de recursos externos (atlas provincial y CSV de marca/modelo alojado en Cloudflare R2).
 
 ## Dashboard conectado a MATRABA
 
