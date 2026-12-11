@@ -1,6 +1,6 @@
 {
   "esquema": 1,
-  "ultima_captura_utc": "2026-12-10T21:00:22.611238+00:00",
+  "ultima_captura_utc": "2026-12-11T22:07:33.111859+00:00",
   "ejecuciones": [
     {
       "fecha_captura_utc": "2026-11-13T16:13:26.609710+00:00",
@@ -1075,6 +1075,27 @@
     },
     {
       "fecha_captura_utc": "2026-12-10T21:00:22.611238+00:00",
+      "periodos_consultados": [
+        "2026-11",
+        "2026-12"
+      ],
+      "capturas": [
+        {
+          "periodo": "2026-11",
+          "estado": "no_disponible_en_barrido",
+          "http_status": 404,
+          "url": "https://www.dgt.es/microdatos/salida/2026/11/vehiculos/transferencias/export_mensual_trf_202611.zip"
+        },
+        {
+          "periodo": "2026-12",
+          "estado": "no_disponible_en_barrido",
+          "http_status": 404,
+          "url": "https://www.dgt.es/microdatos/salida/2026/12/vehiculos/transferencias/export_mensual_trf_202612.zip"
+        }
+      ]
+    },
+    {
+      "fecha_captura_utc": "2026-12-11T22:07:33.111859+00:00",
       "periodos_consultados": [
         "2026-11",
         "2026-12"
