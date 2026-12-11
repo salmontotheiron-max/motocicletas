@@ -1,3 +1,8 @@
-# Exclude the 38.5 MiB model aggregate from the Worker static asset bundle.
-# The dashboard fetches it separately from GitHub Raw until the R2 bucket is configured.
+# Publica solo el dashboard y sus datos agregados.
+# Evita subir scripts, informes, evidencias y archivos de desarrollo.
+*
+!index.html
+!public/
+!public/**
+# El CSV de 38,5 MiB se sirve desde Cloudflare R2, no desde el paquete estático.
 /public/data/matriculaciones_marca_modelo_segmento.csv
