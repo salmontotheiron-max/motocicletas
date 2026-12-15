@@ -96,5 +96,23 @@ class DashboardMotorcycleFilterTests(unittest.TestCase):
         self.assertNotIn('"Usada · cambio de titularidad"', self.html)
 
 
+    def test_model_csv_has_local_fallback_when_r2_is_unavailable(self):
+        start = self.html.index("async function loadText(path){")
+        end = self.html.index("\nasync function loadJSON(path)", start)
+        loader = self.html[start:end]
+        self.assertIn("fetch(MODEL_DATA_URL", loader)
+        self.assertIn("catch(remoteError)", loader)
+        self.assertIn("fetch(BASE+path", loader)
+
+    def test_latest_capture_date_comes_from_both_capture_inventories(self):
+        start = self.html.index("async function loadData(){")
+        end = self.html.index("\nfunction populateFilters()", start)
+        loader = self.html[start:end]
+        self.assertIn('loadJSON(FILES.capturesMat)', loader)
+        self.assertIn('loadJSON(FILES.capturesTrf)', loader)
+        self.assertIn("state.latestCapture=captureDates[captureDates.length-1]||null;", loader)
+        self.assertIn('new Date(state.latestCapture).toLocaleString("es-ES"', loader)
+
+
 if __name__ == "__main__":
     unittest.main()
