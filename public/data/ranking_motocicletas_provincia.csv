@@ -1,105 +1,105 @@
 ﻿ambito_provincial,COD_PROVINCIA,provincia,recuento,peso_porcentual,puesto,periodos_con_datos
-matriculacion,B,Barcelona,42586,17.4092,1,10
-matriculacion,M,Madrid,28086,11.4816,2,10
-matriculacion,MA,Málaga,16100,6.5817,3,10
-matriculacion,V,Valencia/València,13507,5.5217,4,10
-matriculacion,CA,Cádiz,11903,4.866,5,10
-matriculacion,A,Alicante/Alacant,10420,4.2597,6,10
-matriculacion,SG,Segovia,9964,4.0733,7,10
-matriculacion,IB,Illes Balears,9563,3.9094,8,10
-matriculacion,SE,Sevilla,8451,3.4548,9,10
-matriculacion,CO,Córdoba,8071,3.2994,10,10
-matriculacion,MU,Murcia,7695,3.1457,11,10
-matriculacion,GC,Las Palmas,7292,2.981,12,10
-matriculacion,TF,Santa Cruz de Tenerife,5242,2.1429,13,10
-matriculacion,GR,Granada,4684,1.9148,14,10
-matriculacion,T,Tarragona,4532,1.8527,15,10
-matriculacion,Z,Zaragoza,4416,1.8053,16,10
-matriculacion,PO,Pontevedra,4237,1.7321,17,10
-matriculacion,GI,Girona,4187,1.7116,18,10
-matriculacion,O,Asturias,3788,1.5485,19,10
-matriculacion,BI,Bizkaia,3348,1.3687,20,10
-matriculacion,J,Jaén,3263,1.3339,21,10
-matriculacion,SS,Gipuzkoa,2836,1.1594,22,10
-matriculacion,S,Cantabria,2476,1.0122,23,10
-matriculacion,H,Huelva,2356,0.9631,24,10
-matriculacion,AL,Almería,2133,0.872,25,10
-matriculacion,NA,Navarra,1926,0.7874,26,10
-matriculacion,VA,Valladolid,1910,0.7808,27,10
-matriculacion,CS,Castellón/Castelló,1757,0.7183,28,10
-matriculacion,BA,Badajoz,1714,0.7007,29,10
-matriculacion,C,A Coruña,1694,0.6925,30,10
-matriculacion,AB,Albacete,1679,0.6864,31,10
-matriculacion,L,Lleida,1314,0.5372,32,10
-matriculacion,TO,Toledo,1165,0.4763,33,10
-matriculacion,LE,León,1094,0.4472,34,10
-matriculacion,VI,Araba/Álava,1085,0.4435,35,10
-matriculacion,CE,Ceuta,922,0.3769,36,10
-matriculacion,CC,Cáceres,863,0.3528,37,10
-matriculacion,BU,Burgos,834,0.3409,38,10
-matriculacion,LO,La Rioja,834,0.3409,38,10
-matriculacion,CR,Ciudad Real,718,0.2935,40,10
-matriculacion,ML,Melilla,681,0.2784,41,10
-matriculacion,SA,Salamanca,669,0.2735,42,10
-matriculacion,GU,Guadalajara,633,0.2588,43,10
-matriculacion,LU,Lugo,492,0.2011,44,10
-matriculacion,TE,Teruel,311,0.1271,45,10
-matriculacion,OU,Ourense,302,0.1235,46,10
-matriculacion,P,Palencia,277,0.1132,47,10
-matriculacion,HU,Huesca,218,0.0891,48,10
-matriculacion,CU,Cuenca,144,0.0589,49,10
-matriculacion,ZA,Zamora,110,0.045,50,10
-matriculacion,SO,Soria,89,0.0364,51,10
-matriculacion,AV,Ávila,47,0.0192,52,10
-domicilio_vehiculo,A,Alicante/Alacant,461,13.4756,1,10
-domicilio_vehiculo,M,Madrid,387,11.3125,2,10
-domicilio_vehiculo,B,Barcelona,354,10.3479,3,10
-domicilio_vehiculo,MA,Málaga,218,6.3724,4,10
-domicilio_vehiculo,MU,Murcia,181,5.2909,5,10
-domicilio_vehiculo,V,Valencia/València,156,4.5601,6,10
-domicilio_vehiculo,IB,Illes Balears,155,4.5308,7,10
-domicilio_vehiculo,TF,Santa Cruz de Tenerife,112,3.2739,8,10
-domicilio_vehiculo,AL,Almería,83,2.4262,9,10
-domicilio_vehiculo,GI,Girona,83,2.4262,9,10
-domicilio_vehiculo,SE,Sevilla,80,2.3385,11,10
-domicilio_vehiculo,PO,Pontevedra,71,2.0754,12,10
-domicilio_vehiculo,C,A Coruña,70,2.0462,13,10
-domicilio_vehiculo,CA,Cádiz,70,2.0462,13,10
-domicilio_vehiculo,GR,Granada,70,2.0462,13,10
-domicilio_vehiculo,T,Tarragona,69,2.017,16,10
-domicilio_vehiculo,GC,Las Palmas,54,1.5785,17,10
-domicilio_vehiculo,NA,Navarra,53,1.5493,18,10
-domicilio_vehiculo,S,Cantabria,51,1.4908,19,9
-domicilio_vehiculo,SS,Gipuzkoa,48,1.4031,20,10
-domicilio_vehiculo,O,Asturias,42,1.2277,21,9
-domicilio_vehiculo,BI,Bizkaia,36,1.0523,22,10
-domicilio_vehiculo,CS,Castellón/Castelló,33,0.9646,23,10
-domicilio_vehiculo,TO,Toledo,32,0.9354,24,9
-domicilio_vehiculo,LE,León,30,0.8769,25,10
-domicilio_vehiculo,VA,Valladolid,28,0.8185,26,9
-domicilio_vehiculo,L,Lleida,27,0.7892,27,10
-domicilio_vehiculo,OU,Ourense,27,0.7892,27,9
-domicilio_vehiculo,Z,Zaragoza,27,0.7892,27,10
-domicilio_vehiculo,H,Huelva,26,0.76,30,9
-domicilio_vehiculo,BA,Badajoz,24,0.7015,31,9
-domicilio_vehiculo,LU,Lugo,24,0.7015,31,8
-domicilio_vehiculo,CO,Córdoba,22,0.6431,33,10
-domicilio_vehiculo,AB,Albacete,21,0.6139,34,9
-domicilio_vehiculo,CR,Ciudad Real,21,0.6139,34,8
-domicilio_vehiculo,CC,Cáceres,21,0.6139,34,9
-domicilio_vehiculo,LO,La Rioja,20,0.5846,37,8
-domicilio_vehiculo,BU,Burgos,19,0.5554,38,8
-domicilio_vehiculo,SA,Salamanca,18,0.5262,39,7
-domicilio_vehiculo,J,Jaén,14,0.4092,40,8
-domicilio_vehiculo,SG,Segovia,14,0.4092,40,6
-domicilio_vehiculo,VI,Araba/Álava,11,0.3215,42,7
-domicilio_vehiculo,AV,Ávila,11,0.3215,42,5
-domicilio_vehiculo,HU,Huesca,10,0.2923,44,6
-domicilio_vehiculo,CU,Cuenca,8,0.2338,45,6
-domicilio_vehiculo,GU,Guadalajara,7,0.2046,46,6
-domicilio_vehiculo,P,Palencia,7,0.2046,46,6
-domicilio_vehiculo,ZA,Zamora,6,0.1754,48,5
-domicilio_vehiculo,CE,Ceuta,4,0.1169,49,4
-domicilio_vehiculo,ML,Melilla,3,0.0877,50,2
-domicilio_vehiculo,SO,Soria,1,0.0292,51,1
-domicilio_vehiculo,TE,Teruel,1,0.0292,51,1
+matriculacion,B,Barcelona,46408,17.5246,1,11
+matriculacion,M,Madrid,30538,11.5318,2,11
+matriculacion,MA,Málaga,17260,6.5177,3,11
+matriculacion,V,Valencia/València,14675,5.5416,4,11
+matriculacion,CA,Cádiz,12747,4.8135,5,11
+matriculacion,A,Alicante/Alacant,11407,4.3075,6,11
+matriculacion,SG,Segovia,10686,4.0353,7,11
+matriculacion,IB,Illes Balears,10171,3.8408,8,11
+matriculacion,SE,Sevilla,9188,3.4696,9,11
+matriculacion,CO,Córdoba,8663,3.2713,10,11
+matriculacion,MU,Murcia,8461,3.195,11,11
+matriculacion,GC,Las Palmas,7984,3.0149,12,11
+matriculacion,TF,Santa Cruz de Tenerife,5708,2.1555,13,11
+matriculacion,GR,Granada,5075,1.9164,14,11
+matriculacion,T,Tarragona,4869,1.8386,15,11
+matriculacion,Z,Zaragoza,4816,1.8186,16,11
+matriculacion,PO,Pontevedra,4527,1.7095,17,11
+matriculacion,GI,Girona,4463,1.6853,18,11
+matriculacion,O,Asturias,4028,1.5211,19,11
+matriculacion,BI,Bizkaia,3592,1.3564,20,11
+matriculacion,J,Jaén,3560,1.3443,21,11
+matriculacion,SS,Gipuzkoa,3035,1.1461,22,11
+matriculacion,S,Cantabria,2644,0.9984,23,11
+matriculacion,H,Huelva,2557,0.9656,24,11
+matriculacion,AL,Almería,2315,0.8742,25,11
+matriculacion,VA,Valladolid,2091,0.7896,26,11
+matriculacion,NA,Navarra,2073,0.7828,27,11
+matriculacion,CS,Castellón/Castelló,1902,0.7182,28,11
+matriculacion,BA,Badajoz,1846,0.6971,29,11
+matriculacion,AB,Albacete,1843,0.696,30,11
+matriculacion,C,A Coruña,1808,0.6827,31,11
+matriculacion,L,Lleida,1400,0.5287,32,11
+matriculacion,TO,Toledo,1244,0.4698,33,11
+matriculacion,VI,Araba/Álava,1191,0.4497,34,11
+matriculacion,LE,León,1166,0.4403,35,11
+matriculacion,CE,Ceuta,1022,0.3859,36,11
+matriculacion,CC,Cáceres,931,0.3516,37,11
+matriculacion,LO,La Rioja,922,0.3482,38,11
+matriculacion,BU,Burgos,880,0.3323,39,11
+matriculacion,CR,Ciudad Real,787,0.2972,40,11
+matriculacion,ML,Melilla,755,0.2851,41,11
+matriculacion,SA,Salamanca,716,0.2704,42,11
+matriculacion,GU,Guadalajara,690,0.2606,43,11
+matriculacion,LU,Lugo,527,0.199,44,11
+matriculacion,TE,Teruel,342,0.1291,45,11
+matriculacion,OU,Ourense,326,0.1231,46,11
+matriculacion,P,Palencia,297,0.1122,47,11
+matriculacion,HU,Huesca,245,0.0925,48,11
+matriculacion,CU,Cuenca,157,0.0593,49,11
+matriculacion,ZA,Zamora,129,0.0487,50,11
+matriculacion,SO,Soria,100,0.0378,51,11
+matriculacion,AV,Ávila,49,0.0185,52,11
+domicilio_vehiculo,A,Alicante/Alacant,517,13.6917,1,11
+domicilio_vehiculo,M,Madrid,429,11.3612,2,11
+domicilio_vehiculo,B,Barcelona,390,10.3284,3,11
+domicilio_vehiculo,MA,Málaga,242,6.4089,4,11
+domicilio_vehiculo,MU,Murcia,196,5.1907,5,11
+domicilio_vehiculo,IB,Illes Balears,184,4.8729,6,11
+domicilio_vehiculo,V,Valencia/València,168,4.4492,7,11
+domicilio_vehiculo,TF,Santa Cruz de Tenerife,125,3.3104,8,11
+domicilio_vehiculo,GI,Girona,94,2.4894,9,11
+domicilio_vehiculo,AL,Almería,91,2.41,10,11
+domicilio_vehiculo,SE,Sevilla,91,2.41,10,11
+domicilio_vehiculo,PO,Pontevedra,79,2.0922,12,11
+domicilio_vehiculo,T,Tarragona,78,2.0657,13,11
+domicilio_vehiculo,C,A Coruña,76,2.0127,14,11
+domicilio_vehiculo,CA,Cádiz,75,1.9862,15,11
+domicilio_vehiculo,GR,Granada,74,1.9597,16,11
+domicilio_vehiculo,GC,Las Palmas,57,1.5095,17,11
+domicilio_vehiculo,NA,Navarra,54,1.4301,18,11
+domicilio_vehiculo,S,Cantabria,53,1.4036,19,10
+domicilio_vehiculo,O,Asturias,49,1.2977,20,10
+domicilio_vehiculo,SS,Gipuzkoa,49,1.2977,20,11
+domicilio_vehiculo,BI,Bizkaia,38,1.0064,22,11
+domicilio_vehiculo,CS,Castellón/Castelló,35,0.9269,23,11
+domicilio_vehiculo,TO,Toledo,34,0.9004,24,10
+domicilio_vehiculo,LE,León,32,0.8475,25,11
+domicilio_vehiculo,OU,Ourense,31,0.821,26,10
+domicilio_vehiculo,VA,Valladolid,31,0.821,26,10
+domicilio_vehiculo,L,Lleida,30,0.7945,28,11
+domicilio_vehiculo,Z,Zaragoza,29,0.768,29,11
+domicilio_vehiculo,H,Huelva,27,0.715,30,10
+domicilio_vehiculo,BA,Badajoz,26,0.6886,31,10
+domicilio_vehiculo,CO,Córdoba,25,0.6621,32,11
+domicilio_vehiculo,LU,Lugo,24,0.6356,33,8
+domicilio_vehiculo,BU,Burgos,23,0.6091,34,9
+domicilio_vehiculo,CC,Cáceres,23,0.6091,34,10
+domicilio_vehiculo,AB,Albacete,22,0.5826,36,10
+domicilio_vehiculo,CR,Ciudad Real,22,0.5826,36,9
+domicilio_vehiculo,LO,La Rioja,22,0.5826,36,9
+domicilio_vehiculo,SA,Salamanca,19,0.5032,39,8
+domicilio_vehiculo,J,Jaén,16,0.4237,40,9
+domicilio_vehiculo,VI,Araba/Álava,15,0.3972,41,8
+domicilio_vehiculo,HU,Huesca,15,0.3972,41,7
+domicilio_vehiculo,SG,Segovia,14,0.3708,43,6
+domicilio_vehiculo,AV,Ávila,11,0.2913,44,5
+domicilio_vehiculo,GU,Guadalajara,9,0.2383,45,7
+domicilio_vehiculo,CU,Cuenca,8,0.2119,46,6
+domicilio_vehiculo,P,Palencia,7,0.1854,47,6
+domicilio_vehiculo,ZA,Zamora,7,0.1854,47,6
+domicilio_vehiculo,CE,Ceuta,4,0.1059,49,4
+domicilio_vehiculo,ML,Melilla,3,0.0794,50,2
+domicilio_vehiculo,SO,Soria,2,0.053,51,2
+domicilio_vehiculo,TE,Teruel,1,0.0265,52,1

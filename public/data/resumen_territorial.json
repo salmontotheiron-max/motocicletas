@@ -9,7 +9,8 @@
     "2026-07",
     "2026-08",
     "2026-09",
-    "2026-10"
+    "2026-10",
+    "2026-11"
   ],
   "criterio_geografico": {
     "matriculacion": "Provincia de matriculación del vehículo nuevo (COD_PROVINCIA_MAT).",
@@ -17,20 +18,20 @@
   },
   "totales_y_concentracion": {
     "matriculacion": {
-      "total": 244618,
+      "total": 264816,
       "provincias": 52,
-      "top_5_recuento": 112182,
-      "top_5_porcentaje": 45.8601,
-      "top_10_recuento": 158651,
-      "top_10_porcentaje": 64.8566
+      "top_5_recuento": 121628,
+      "top_5_porcentaje": 45.9292,
+      "top_10_recuento": 171743,
+      "top_10_porcentaje": 64.8537
     },
     "domicilio_vehiculo": {
-      "total": 3421,
+      "total": 3776,
       "provincias": 52,
-      "top_5_recuento": 1601,
-      "top_5_porcentaje": 46.7992,
-      "top_10_recuento": 2190,
-      "top_10_porcentaje": 64.0164
+      "top_5_recuento": 1774,
+      "top_5_porcentaje": 46.9809,
+      "top_10_recuento": 2436,
+      "top_10_porcentaje": 64.5127
     }
   },
   "codigos_provinciales_vacios": [],

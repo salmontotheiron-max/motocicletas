@@ -196,7 +196,7 @@
 2026-03,50,AL,Almería,transferencia_sin_clasificar,480
 2026-03,50,AV,Ávila,transferencia_sin_clasificar,107
 2026-03,50,B,Barcelona,subasta,19
-2026-03,50,B,Barcelona,transferencia_sin_clasificar,6104
+2026-03,50,B,Barcelona,transferencia_sin_clasificar,6105
 2026-03,50,BA,Badajoz,transferencia_sin_clasificar,446
 2026-03,50,BI,Bizkaia,subasta,2
 2026-03,50,BI,Bizkaia,transferencia_sin_clasificar,656
@@ -213,7 +213,7 @@
 2026-03,50,CR,Ciudad Real,transferencia_sin_clasificar,292
 2026-03,50,CS,Castellón/Castelló,transferencia_sin_clasificar,404
 2026-03,50,CU,Cuenca,transferencia_sin_clasificar,101
-2026-03,50,GC,Las Palmas,transferencia_sin_clasificar,895
+2026-03,50,GC,Las Palmas,transferencia_sin_clasificar,896
 2026-03,50,GI,Girona,subasta,3
 2026-03,50,GI,Girona,transferencia_sin_clasificar,806
 2026-03,50,GR,Granada,subasta,1
@@ -315,7 +315,7 @@
 2026-04,50,CS,Castellón/Castelló,transferencia_sin_clasificar,416
 2026-04,50,CU,Cuenca,transferencia_sin_clasificar,122
 2026-04,50,GC,Las Palmas,subasta,1
-2026-04,50,GC,Las Palmas,transferencia_sin_clasificar,830
+2026-04,50,GC,Las Palmas,transferencia_sin_clasificar,831
 2026-04,50,GI,Girona,subasta,1
 2026-04,50,GI,Girona,transferencia_sin_clasificar,881
 2026-04,50,GR,Granada,transferencia_sin_clasificar,954
@@ -323,7 +323,7 @@
 2026-04,50,H,Huelva,transferencia_sin_clasificar,379
 2026-04,50,HU,Huesca,transferencia_sin_clasificar,124
 2026-04,50,IB,Illes Balears,subasta,6
-2026-04,50,IB,Illes Balears,transferencia_sin_clasificar,1533
+2026-04,50,IB,Illes Balears,transferencia_sin_clasificar,1534
 2026-04,50,J,Jaén,transferencia_sin_clasificar,487
 2026-04,50,L,Lleida,transferencia_sin_clasificar,290
 2026-04,50,LE,León,subasta,1
@@ -331,7 +331,7 @@
 2026-04,50,LO,La Rioja,transferencia_sin_clasificar,196
 2026-04,50,LU,Lugo,transferencia_sin_clasificar,188
 2026-04,50,M,Madrid,subasta,10
-2026-04,50,M,Madrid,transferencia_sin_clasificar,4100
+2026-04,50,M,Madrid,transferencia_sin_clasificar,4101
 2026-04,50,MA,Málaga,subasta,6
 2026-04,50,MA,Málaga,transferencia_sin_clasificar,1904
 2026-04,50,ML,Melilla,subasta,1
@@ -392,7 +392,7 @@
 2026-05,50,AL,Almería,transferencia_sin_clasificar,444
 2026-05,50,AV,Ávila,transferencia_sin_clasificar,102
 2026-05,50,B,Barcelona,subasta,12
-2026-05,50,B,Barcelona,transferencia_sin_clasificar,5687
+2026-05,50,B,Barcelona,transferencia_sin_clasificar,5689
 2026-05,50,BA,Badajoz,transferencia_sin_clasificar,459
 2026-05,50,BI,Bizkaia,transferencia_sin_clasificar,939
 2026-05,50,BU,Burgos,transferencia_sin_clasificar,208
@@ -425,7 +425,7 @@
 2026-05,50,LO,La Rioja,transferencia_sin_clasificar,189
 2026-05,50,LU,Lugo,transferencia_sin_clasificar,193
 2026-05,50,M,Madrid,subasta,12
-2026-05,50,M,Madrid,transferencia_sin_clasificar,4219
+2026-05,50,M,Madrid,transferencia_sin_clasificar,4222
 2026-05,50,MA,Málaga,subasta,7
 2026-05,50,MA,Málaga,transferencia_sin_clasificar,1919
 2026-05,50,ML,Melilla,transferencia_sin_clasificar,91
@@ -443,7 +443,7 @@
 2026-05,50,S,Cantabria,transferencia_sin_clasificar,449
 2026-05,50,SA,Salamanca,transferencia_sin_clasificar,207
 2026-05,50,SE,Sevilla,subasta,3
-2026-05,50,SE,Sevilla,transferencia_sin_clasificar,1512
+2026-05,50,SE,Sevilla,transferencia_sin_clasificar,1513
 2026-05,50,SG,Segovia,transferencia_sin_clasificar,95
 2026-05,50,SO,Soria,transferencia_sin_clasificar,54
 2026-05,50,SS,Gipuzkoa,transferencia_sin_clasificar,587
@@ -481,20 +481,20 @@
 2026-05,51,V,Valencia/València,transferencia_sin_clasificar,5
 2026-05,51,VA,Valladolid,transferencia_sin_clasificar,1
 2026-06,50,A,Alicante/Alacant,subasta,5
-2026-06,50,A,Alicante/Alacant,transferencia_sin_clasificar,1874
+2026-06,50,A,Alicante/Alacant,transferencia_sin_clasificar,1875
 2026-06,50,AB,Albacete,subasta,1
 2026-06,50,AB,Albacete,transferencia_sin_clasificar,282
 2026-06,50,AL,Almería,transferencia_sin_clasificar,446
 2026-06,50,AV,Ávila,transferencia_sin_clasificar,127
 2026-06,50,B,Barcelona,subasta,13
-2026-06,50,B,Barcelona,transferencia_sin_clasificar,6136
+2026-06,50,B,Barcelona,transferencia_sin_clasificar,6138
 2026-06,50,BA,Badajoz,transferencia_sin_clasificar,407
 2026-06,50,BI,Bizkaia,subasta,1
 2026-06,50,BI,Bizkaia,transferencia_sin_clasificar,905
 2026-06,50,BU,Burgos,subasta,1
 2026-06,50,BU,Burgos,transferencia_sin_clasificar,217
 2026-06,50,C,A Coruña,subasta,1
-2026-06,50,C,A Coruña,transferencia_sin_clasificar,817
+2026-06,50,C,A Coruña,transferencia_sin_clasificar,818
 2026-06,50,CA,Cádiz,subasta,2
 2026-06,50,CA,Cádiz,transferencia_sin_clasificar,1217
 2026-06,50,CC,Cáceres,subasta,1
@@ -510,7 +510,7 @@
 2026-06,50,GI,Girona,subasta,2
 2026-06,50,GI,Girona,transferencia_sin_clasificar,949
 2026-06,50,GR,Granada,subasta,2
-2026-06,50,GR,Granada,transferencia_sin_clasificar,1005
+2026-06,50,GR,Granada,transferencia_sin_clasificar,1006
 2026-06,50,GU,Guadalajara,transferencia_sin_clasificar,212
 2026-06,50,H,Huelva,subasta,1
 2026-06,50,H,Huelva,transferencia_sin_clasificar,434
@@ -525,7 +525,7 @@
 2026-06,50,LO,La Rioja,transferencia_sin_clasificar,191
 2026-06,50,LU,Lugo,transferencia_sin_clasificar,207
 2026-06,50,M,Madrid,subasta,9
-2026-06,50,M,Madrid,transferencia_sin_clasificar,4588
+2026-06,50,M,Madrid,transferencia_sin_clasificar,4589
 2026-06,50,MA,Málaga,subasta,7
 2026-06,50,MA,Málaga,transferencia_sin_clasificar,1935
 2026-06,50,ML,Melilla,transferencia_sin_clasificar,113
@@ -543,17 +543,17 @@
 2026-06,50,SA,Salamanca,subasta,1
 2026-06,50,SA,Salamanca,transferencia_sin_clasificar,231
 2026-06,50,SE,Sevilla,subasta,3
-2026-06,50,SE,Sevilla,transferencia_sin_clasificar,1497
+2026-06,50,SE,Sevilla,transferencia_sin_clasificar,1498
 2026-06,50,SG,Segovia,transferencia_sin_clasificar,119
 2026-06,50,SO,Soria,transferencia_sin_clasificar,66
 2026-06,50,SS,Gipuzkoa,transferencia_sin_clasificar,719
 2026-06,50,T,Tarragona,transferencia_sin_clasificar,898
 2026-06,50,TE,Teruel,transferencia_sin_clasificar,110
-2026-06,50,TF,Santa Cruz de Tenerife,transferencia_sin_clasificar,1007
+2026-06,50,TF,Santa Cruz de Tenerife,transferencia_sin_clasificar,1008
 2026-06,50,TO,Toledo,subasta,3
 2026-06,50,TO,Toledo,transferencia_sin_clasificar,551
 2026-06,50,V,Valencia/València,subasta,6
-2026-06,50,V,Valencia/València,transferencia_sin_clasificar,2203
+2026-06,50,V,Valencia/València,transferencia_sin_clasificar,2205
 2026-06,50,VA,Valladolid,transferencia_sin_clasificar,366
 2026-06,50,VI,Araba/Álava,subasta,1
 2026-06,50,VI,Araba/Álava,transferencia_sin_clasificar,170
@@ -590,21 +590,21 @@
 2026-07,50,AL,Almería,transferencia_sin_clasificar,451
 2026-07,50,AV,Ávila,transferencia_sin_clasificar,107
 2026-07,50,B,Barcelona,subasta,21
-2026-07,50,B,Barcelona,transferencia_sin_clasificar,6376
+2026-07,50,B,Barcelona,transferencia_sin_clasificar,6380
 2026-07,50,BA,Badajoz,subasta,1
-2026-07,50,BA,Badajoz,transferencia_sin_clasificar,370
+2026-07,50,BA,Badajoz,transferencia_sin_clasificar,371
 2026-07,50,BI,Bizkaia,transferencia_sin_clasificar,874
 2026-07,50,BU,Burgos,transferencia_sin_clasificar,230
 2026-07,50,C,A Coruña,transferencia_sin_clasificar,770
 2026-07,50,CA,Cádiz,subasta,1
-2026-07,50,CA,Cádiz,transferencia_sin_clasificar,1151
-2026-07,50,CC,Cáceres,transferencia_sin_clasificar,236
+2026-07,50,CA,Cádiz,transferencia_sin_clasificar,1152
+2026-07,50,CC,Cáceres,transferencia_sin_clasificar,237
 2026-07,50,CE,Ceuta,transferencia_sin_clasificar,169
 2026-07,50,CO,Córdoba,subasta,2
 2026-07,50,CO,Córdoba,transferencia_sin_clasificar,577
 2026-07,50,CR,Ciudad Real,transferencia_sin_clasificar,353
 2026-07,50,CS,Castellón/Castelló,subasta,1
-2026-07,50,CS,Castellón/Castelló,transferencia_sin_clasificar,506
+2026-07,50,CS,Castellón/Castelló,transferencia_sin_clasificar,507
 2026-07,50,CU,Cuenca,transferencia_sin_clasificar,121
 2026-07,50,GC,Las Palmas,transferencia_sin_clasificar,955
 2026-07,50,GI,Girona,subasta,2
@@ -620,17 +620,17 @@
 2026-07,50,J,Jaén,transferencia_sin_clasificar,492
 2026-07,50,L,Lleida,subasta,1
 2026-07,50,L,Lleida,transferencia_sin_clasificar,336
-2026-07,50,LE,León,transferencia_sin_clasificar,297
+2026-07,50,LE,León,transferencia_sin_clasificar,298
 2026-07,50,LO,La Rioja,transferencia_sin_clasificar,193
 2026-07,50,LU,Lugo,subasta,1
 2026-07,50,LU,Lugo,transferencia_sin_clasificar,240
 2026-07,50,M,Madrid,subasta,17
-2026-07,50,M,Madrid,transferencia_sin_clasificar,4346
+2026-07,50,M,Madrid,transferencia_sin_clasificar,4348
 2026-07,50,MA,Málaga,subasta,5
-2026-07,50,MA,Málaga,transferencia_sin_clasificar,2024
+2026-07,50,MA,Málaga,transferencia_sin_clasificar,2025
 2026-07,50,ML,Melilla,transferencia_sin_clasificar,120
 2026-07,50,MU,Murcia,subasta,1
-2026-07,50,MU,Murcia,transferencia_sin_clasificar,1111
+2026-07,50,MU,Murcia,transferencia_sin_clasificar,1113
 2026-07,50,NA,Navarra,transferencia_sin_clasificar,387
 2026-07,50,O,Asturias,transferencia_sin_clasificar,887
 2026-07,50,OU,Ourense,transferencia_sin_clasificar,221
@@ -651,9 +651,9 @@
 2026-07,50,TE,Teruel,transferencia_sin_clasificar,76
 2026-07,50,TF,Santa Cruz de Tenerife,transferencia_sin_clasificar,1120
 2026-07,50,TO,Toledo,subasta,1
-2026-07,50,TO,Toledo,transferencia_sin_clasificar,525
+2026-07,50,TO,Toledo,transferencia_sin_clasificar,526
 2026-07,50,V,Valencia/València,subasta,4
-2026-07,50,V,Valencia/València,transferencia_sin_clasificar,2260
+2026-07,50,V,Valencia/València,transferencia_sin_clasificar,2264
 2026-07,50,VA,Valladolid,subasta,1
 2026-07,50,VA,Valladolid,transferencia_sin_clasificar,337
 2026-07,50,VI,Araba/Álava,transferencia_sin_clasificar,231
@@ -685,13 +685,13 @@
 2026-07,51,V,Valencia/València,transferencia_sin_clasificar,4
 2026-07,51,VA,Valladolid,transferencia_sin_clasificar,1
 2026-08,50,A,Alicante/Alacant,subasta,2
-2026-08,50,A,Alicante/Alacant,transferencia_sin_clasificar,1491
+2026-08,50,A,Alicante/Alacant,transferencia_sin_clasificar,1492
 2026-08,50,AB,Albacete,subasta,1
-2026-08,50,AB,Albacete,transferencia_sin_clasificar,202
+2026-08,50,AB,Albacete,transferencia_sin_clasificar,203
 2026-08,50,AL,Almería,transferencia_sin_clasificar,368
 2026-08,50,AV,Ávila,transferencia_sin_clasificar,97
 2026-08,50,B,Barcelona,subasta,5
-2026-08,50,B,Barcelona,transferencia_sin_clasificar,3901
+2026-08,50,B,Barcelona,transferencia_sin_clasificar,3908
 2026-08,50,BA,Badajoz,subasta,1
 2026-08,50,BA,Badajoz,transferencia_sin_clasificar,386
 2026-08,50,BI,Bizkaia,subasta,1
@@ -728,15 +728,15 @@
 2026-08,50,LU,Lugo,subasta,1
 2026-08,50,LU,Lugo,transferencia_sin_clasificar,175
 2026-08,50,M,Madrid,subasta,9
-2026-08,50,M,Madrid,transferencia_sin_clasificar,2971
+2026-08,50,M,Madrid,transferencia_sin_clasificar,2973
 2026-08,50,MA,Málaga,subasta,4
 2026-08,50,MA,Málaga,transferencia_sin_clasificar,1714
 2026-08,50,ML,Melilla,transferencia_sin_clasificar,80
-2026-08,50,MU,Murcia,transferencia_sin_clasificar,802
+2026-08,50,MU,Murcia,transferencia_sin_clasificar,804
 2026-08,50,NA,Navarra,transferencia_sin_clasificar,410
 2026-08,50,O,Asturias,subasta,2
 2026-08,50,O,Asturias,transferencia_sin_clasificar,696
-2026-08,50,OU,Ourense,transferencia_sin_clasificar,180
+2026-08,50,OU,Ourense,transferencia_sin_clasificar,181
 2026-08,50,P,Palencia,transferencia_sin_clasificar,67
 2026-08,50,PO,Pontevedra,subasta,4
 2026-08,50,PO,Pontevedra,transferencia_sin_clasificar,763
@@ -751,12 +751,12 @@
 2026-08,50,T,Tarragona,subasta,1
 2026-08,50,T,Tarragona,transferencia_sin_clasificar,722
 2026-08,50,TE,Teruel,transferencia_sin_clasificar,55
-2026-08,50,TF,Santa Cruz de Tenerife,transferencia_sin_clasificar,897
+2026-08,50,TF,Santa Cruz de Tenerife,transferencia_sin_clasificar,898
 2026-08,50,TO,Toledo,transferencia_sin_clasificar,424
 2026-08,50,V,Valencia/València,subasta,4
-2026-08,50,V,Valencia/València,transferencia_sin_clasificar,1636
+2026-08,50,V,Valencia/València,transferencia_sin_clasificar,1637
 2026-08,50,VA,Valladolid,transferencia_sin_clasificar,248
-2026-08,50,VI,Araba/Álava,transferencia_sin_clasificar,136
+2026-08,50,VI,Araba/Álava,transferencia_sin_clasificar,137
 2026-08,50,Z,Zaragoza,subasta,1
 2026-08,50,Z,Zaragoza,transferencia_sin_clasificar,379
 2026-08,50,ZA,Zamora,transferencia_sin_clasificar,81
@@ -787,63 +787,63 @@
 2026-09,50,A,Alicante/Alacant,transferencia_sin_clasificar,1894
 2026-09,50,AB,Albacete,transferencia_sin_clasificar,214
 2026-09,50,AL,Almería,subasta,2
-2026-09,50,AL,Almería,transferencia_sin_clasificar,475
+2026-09,50,AL,Almería,transferencia_sin_clasificar,478
 2026-09,50,AV,Ávila,transferencia_sin_clasificar,92
 2026-09,50,B,Barcelona,subasta,8
-2026-09,50,B,Barcelona,transferencia_sin_clasificar,5538
+2026-09,50,B,Barcelona,transferencia_sin_clasificar,5557
 2026-09,50,BA,Badajoz,subasta,1
 2026-09,50,BA,Badajoz,transferencia_sin_clasificar,385
-2026-09,50,BI,Bizkaia,transferencia_sin_clasificar,674
+2026-09,50,BI,Bizkaia,transferencia_sin_clasificar,677
 2026-09,50,BU,Burgos,transferencia_sin_clasificar,185
 2026-09,50,C,A Coruña,subasta,1
-2026-09,50,C,A Coruña,transferencia_sin_clasificar,699
+2026-09,50,C,A Coruña,transferencia_sin_clasificar,700
 2026-09,50,CA,Cádiz,subasta,3
-2026-09,50,CA,Cádiz,transferencia_sin_clasificar,1221
+2026-09,50,CA,Cádiz,transferencia_sin_clasificar,1225
 2026-09,50,CC,Cáceres,transferencia_sin_clasificar,232
 2026-09,50,CE,Ceuta,transferencia_sin_clasificar,122
 2026-09,50,CO,Córdoba,transferencia_sin_clasificar,581
 2026-09,50,CR,Ciudad Real,transferencia_sin_clasificar,275
-2026-09,50,CS,Castellón/Castelló,transferencia_sin_clasificar,383
+2026-09,50,CS,Castellón/Castelló,transferencia_sin_clasificar,388
 2026-09,50,CU,Cuenca,subasta,2
 2026-09,50,CU,Cuenca,transferencia_sin_clasificar,110
 2026-09,50,GC,Las Palmas,transferencia_sin_clasificar,922
 2026-09,50,GI,Girona,subasta,2
-2026-09,50,GI,Girona,transferencia_sin_clasificar,824
+2026-09,50,GI,Girona,transferencia_sin_clasificar,826
 2026-09,50,GR,Granada,subasta,1
 2026-09,50,GR,Granada,transferencia_sin_clasificar,966
-2026-09,50,GU,Guadalajara,transferencia_sin_clasificar,187
+2026-09,50,GU,Guadalajara,transferencia_sin_clasificar,188
 2026-09,50,H,Huelva,subasta,1
-2026-09,50,H,Huelva,transferencia_sin_clasificar,351
+2026-09,50,H,Huelva,transferencia_sin_clasificar,352
 2026-09,50,HU,Huesca,transferencia_sin_clasificar,122
 2026-09,50,IB,Illes Balears,subasta,2
-2026-09,50,IB,Illes Balears,transferencia_sin_clasificar,1499
+2026-09,50,IB,Illes Balears,transferencia_sin_clasificar,1507
 2026-09,50,J,Jaén,subasta,1
-2026-09,50,J,Jaén,transferencia_sin_clasificar,398
+2026-09,50,J,Jaén,transferencia_sin_clasificar,399
 2026-09,50,L,Lleida,transferencia_sin_clasificar,326
 2026-09,50,LE,León,subasta,1
 2026-09,50,LE,León,transferencia_sin_clasificar,232
 2026-09,50,LO,La Rioja,subasta,1
-2026-09,50,LO,La Rioja,transferencia_sin_clasificar,165
+2026-09,50,LO,La Rioja,transferencia_sin_clasificar,166
 2026-09,50,LU,Lugo,transferencia_sin_clasificar,195
 2026-09,50,M,Madrid,subasta,12
-2026-09,50,M,Madrid,transferencia_sin_clasificar,4053
+2026-09,50,M,Madrid,transferencia_sin_clasificar,4065
 2026-09,50,MA,Málaga,subasta,3
-2026-09,50,MA,Málaga,transferencia_sin_clasificar,2041
+2026-09,50,MA,Málaga,transferencia_sin_clasificar,2043
 2026-09,50,ML,Melilla,transferencia_sin_clasificar,123
 2026-09,50,MU,Murcia,subasta,3
-2026-09,50,MU,Murcia,transferencia_sin_clasificar,1103
+2026-09,50,MU,Murcia,transferencia_sin_clasificar,1106
 2026-09,50,NA,Navarra,subasta,1
-2026-09,50,NA,Navarra,transferencia_sin_clasificar,493
+2026-09,50,NA,Navarra,transferencia_sin_clasificar,495
 2026-09,50,O,Asturias,transferencia_sin_clasificar,750
 2026-09,50,OU,Ourense,subasta,1
 2026-09,50,OU,Ourense,transferencia_sin_clasificar,193
 2026-09,50,P,Palencia,transferencia_sin_clasificar,95
 2026-09,50,PO,Pontevedra,subasta,4
-2026-09,50,PO,Pontevedra,transferencia_sin_clasificar,828
-2026-09,50,S,Cantabria,transferencia_sin_clasificar,451
+2026-09,50,PO,Pontevedra,transferencia_sin_clasificar,829
+2026-09,50,S,Cantabria,transferencia_sin_clasificar,452
 2026-09,50,SA,Salamanca,transferencia_sin_clasificar,166
 2026-09,50,SE,Sevilla,subasta,2
-2026-09,50,SE,Sevilla,transferencia_sin_clasificar,1452
+2026-09,50,SE,Sevilla,transferencia_sin_clasificar,1453
 2026-09,50,SG,Segovia,transferencia_sin_clasificar,86
 2026-09,50,SO,Soria,transferencia_sin_clasificar,57
 2026-09,50,SS,Gipuzkoa,subasta,2
@@ -851,14 +851,14 @@
 2026-09,50,T,Tarragona,subasta,1
 2026-09,50,T,Tarragona,transferencia_sin_clasificar,845
 2026-09,50,TE,Teruel,transferencia_sin_clasificar,70
-2026-09,50,TF,Santa Cruz de Tenerife,transferencia_sin_clasificar,1055
+2026-09,50,TF,Santa Cruz de Tenerife,transferencia_sin_clasificar,1061
 2026-09,50,TO,Toledo,subasta,1
-2026-09,50,TO,Toledo,transferencia_sin_clasificar,524
+2026-09,50,TO,Toledo,transferencia_sin_clasificar,525
 2026-09,50,V,Valencia/València,subasta,4
-2026-09,50,V,Valencia/València,transferencia_sin_clasificar,2145
+2026-09,50,V,Valencia/València,transferencia_sin_clasificar,2156
 2026-09,50,VA,Valladolid,transferencia_sin_clasificar,311
 2026-09,50,VI,Araba/Álava,transferencia_sin_clasificar,190
-2026-09,50,Z,Zaragoza,transferencia_sin_clasificar,567
+2026-09,50,Z,Zaragoza,transferencia_sin_clasificar,571
 2026-09,50,ZA,Zamora,transferencia_sin_clasificar,83
 2026-09,51,B,Barcelona,transferencia_sin_clasificar,5
 2026-09,51,BI,Bizkaia,transferencia_sin_clasificar,1
@@ -866,7 +866,7 @@
 2026-09,51,CR,Ciudad Real,transferencia_sin_clasificar,1
 2026-09,51,CS,Castellón/Castelló,transferencia_sin_clasificar,2
 2026-09,51,GC,Las Palmas,transferencia_sin_clasificar,1
-2026-09,51,GI,Girona,transferencia_sin_clasificar,2
+2026-09,51,GI,Girona,transferencia_sin_clasificar,3
 2026-09,51,GR,Granada,transferencia_sin_clasificar,1
 2026-09,51,H,Huelva,transferencia_sin_clasificar,2
 2026-09,51,IB,Illes Balears,transferencia_sin_clasificar,5
@@ -885,85 +885,86 @@
 2026-09,51,VA,Valladolid,transferencia_sin_clasificar,1
 2026-09,51,VI,Araba/Álava,transferencia_sin_clasificar,1
 2026-10,50,A,Alicante/Alacant,subasta,4
-2026-10,50,A,Alicante/Alacant,transferencia_sin_clasificar,1645
+2026-10,50,A,Alicante/Alacant,transferencia_sin_clasificar,1744
 2026-10,50,AB,Albacete,subasta,1
-2026-10,50,AB,Albacete,transferencia_sin_clasificar,193
+2026-10,50,AB,Albacete,transferencia_sin_clasificar,202
 2026-10,50,AL,Almería,subasta,2
-2026-10,50,AL,Almería,transferencia_sin_clasificar,452
-2026-10,50,AV,Ávila,transferencia_sin_clasificar,82
+2026-10,50,AL,Almería,transferencia_sin_clasificar,470
+2026-10,50,AV,Ávila,transferencia_sin_clasificar,87
 2026-10,50,B,Barcelona,subasta,21
-2026-10,50,B,Barcelona,transferencia_sin_clasificar,4949
+2026-10,50,B,Barcelona,transferencia_sin_clasificar,5395
 2026-10,50,BA,Badajoz,subasta,3
-2026-10,50,BA,Badajoz,transferencia_sin_clasificar,397
-2026-10,50,BI,Bizkaia,transferencia_sin_clasificar,652
-2026-10,50,BU,Burgos,transferencia_sin_clasificar,153
-2026-10,50,C,A Coruña,transferencia_sin_clasificar,589
+2026-10,50,BA,Badajoz,transferencia_sin_clasificar,423
+2026-10,50,BI,Bizkaia,transferencia_sin_clasificar,676
+2026-10,50,BU,Burgos,transferencia_sin_clasificar,161
+2026-10,50,C,A Coruña,transferencia_sin_clasificar,620
 2026-10,50,CA,Cádiz,subasta,3
-2026-10,50,CA,Cádiz,transferencia_sin_clasificar,1087
-2026-10,50,CC,Cáceres,transferencia_sin_clasificar,195
-2026-10,50,CE,Ceuta,transferencia_sin_clasificar,154
-2026-10,50,CO,Córdoba,transferencia_sin_clasificar,566
-2026-10,50,CR,Ciudad Real,transferencia_sin_clasificar,242
-2026-10,50,CS,Castellón/Castelló,transferencia_sin_clasificar,344
-2026-10,50,CU,Cuenca,transferencia_sin_clasificar,102
-2026-10,50,GC,Las Palmas,transferencia_sin_clasificar,913
+2026-10,50,CA,Cádiz,transferencia_sin_clasificar,1141
+2026-10,50,CC,Cáceres,transferencia_sin_clasificar,212
+2026-10,50,CE,Ceuta,transferencia_sin_clasificar,171
+2026-10,50,CO,Córdoba,transferencia_sin_clasificar,600
+2026-10,50,CR,Ciudad Real,transferencia_sin_clasificar,266
+2026-10,50,CS,Castellón/Castelló,transferencia_sin_clasificar,368
+2026-10,50,CU,Cuenca,transferencia_sin_clasificar,106
+2026-10,50,GC,Las Palmas,transferencia_sin_clasificar,935
 2026-10,50,GI,Girona,subasta,2
-2026-10,50,GI,Girona,transferencia_sin_clasificar,686
-2026-10,50,GR,Granada,transferencia_sin_clasificar,831
-2026-10,50,GU,Guadalajara,transferencia_sin_clasificar,174
-2026-10,50,H,Huelva,transferencia_sin_clasificar,348
-2026-10,50,HU,Huesca,transferencia_sin_clasificar,95
+2026-10,50,GI,Girona,transferencia_sin_clasificar,743
+2026-10,50,GR,Granada,transferencia_sin_clasificar,883
+2026-10,50,GU,Guadalajara,transferencia_sin_clasificar,186
+2026-10,50,H,Huelva,transferencia_sin_clasificar,367
+2026-10,50,HU,Huesca,transferencia_sin_clasificar,115
 2026-10,50,IB,Illes Balears,subasta,3
-2026-10,50,IB,Illes Balears,transferencia_sin_clasificar,1323
-2026-10,50,J,Jaén,subasta,2
-2026-10,50,J,Jaén,transferencia_sin_clasificar,413
+2026-10,50,IB,Illes Balears,transferencia_sin_clasificar,1397
+2026-10,50,J,Jaén,subasta,3
+2026-10,50,J,Jaén,transferencia_sin_clasificar,437
 2026-10,50,L,Lleida,subasta,1
-2026-10,50,L,Lleida,transferencia_sin_clasificar,291
-2026-10,50,LE,León,transferencia_sin_clasificar,204
-2026-10,50,LO,La Rioja,transferencia_sin_clasificar,175
-2026-10,50,LU,Lugo,transferencia_sin_clasificar,137
+2026-10,50,L,Lleida,transferencia_sin_clasificar,308
+2026-10,50,LE,León,transferencia_sin_clasificar,226
+2026-10,50,LO,La Rioja,transferencia_sin_clasificar,183
+2026-10,50,LU,Lugo,transferencia_sin_clasificar,146
 2026-10,50,M,Madrid,subasta,6
-2026-10,50,M,Madrid,transferencia_sin_clasificar,3851
+2026-10,50,M,Madrid,transferencia_sin_clasificar,4164
 2026-10,50,MA,Málaga,subasta,9
-2026-10,50,MA,Málaga,transferencia_sin_clasificar,1870
-2026-10,50,ML,Melilla,transferencia_sin_clasificar,106
-2026-10,50,MU,Murcia,transferencia_sin_clasificar,1055
+2026-10,50,MA,Málaga,transferencia_sin_clasificar,1998
+2026-10,50,ML,Melilla,transferencia_sin_clasificar,109
+2026-10,50,MU,Murcia,transferencia_sin_clasificar,1139
 2026-10,50,NA,Navarra,subasta,1
-2026-10,50,NA,Navarra,transferencia_sin_clasificar,382
+2026-10,50,NA,Navarra,transferencia_sin_clasificar,404
 2026-10,50,O,Asturias,subasta,2
-2026-10,50,O,Asturias,transferencia_sin_clasificar,659
-2026-10,50,OU,Ourense,transferencia_sin_clasificar,167
-2026-10,50,P,Palencia,transferencia_sin_clasificar,77
+2026-10,50,O,Asturias,transferencia_sin_clasificar,689
+2026-10,50,OU,Ourense,transferencia_sin_clasificar,175
+2026-10,50,P,Palencia,transferencia_sin_clasificar,84
 2026-10,50,PO,Pontevedra,subasta,2
-2026-10,50,PO,Pontevedra,transferencia_sin_clasificar,720
-2026-10,50,S,Cantabria,transferencia_sin_clasificar,376
-2026-10,50,SA,Salamanca,transferencia_sin_clasificar,188
+2026-10,50,PO,Pontevedra,transferencia_sin_clasificar,765
+2026-10,50,S,Cantabria,transferencia_sin_clasificar,420
+2026-10,50,SA,Salamanca,transferencia_sin_clasificar,198
 2026-10,50,SE,Sevilla,subasta,2
-2026-10,50,SE,Sevilla,transferencia_sin_clasificar,1571
-2026-10,50,SG,Segovia,transferencia_sin_clasificar,82
-2026-10,50,SO,Soria,transferencia_sin_clasificar,36
+2026-10,50,SE,Sevilla,transferencia_sin_clasificar,1653
+2026-10,50,SG,Segovia,transferencia_sin_clasificar,88
+2026-10,50,SO,Soria,transferencia_sin_clasificar,37
 2026-10,50,SS,Gipuzkoa,subasta,1
-2026-10,50,SS,Gipuzkoa,transferencia_sin_clasificar,519
+2026-10,50,SS,Gipuzkoa,transferencia_sin_clasificar,546
 2026-10,50,T,Tarragona,subasta,2
-2026-10,50,T,Tarragona,transferencia_sin_clasificar,750
-2026-10,50,TE,Teruel,transferencia_sin_clasificar,70
+2026-10,50,T,Tarragona,transferencia_sin_clasificar,809
+2026-10,50,TE,Teruel,transferencia_sin_clasificar,75
 2026-10,50,TF,Santa Cruz de Tenerife,subasta,2
-2026-10,50,TF,Santa Cruz de Tenerife,transferencia_sin_clasificar,925
+2026-10,50,TF,Santa Cruz de Tenerife,transferencia_sin_clasificar,967
 2026-10,50,TO,Toledo,subasta,1
-2026-10,50,TO,Toledo,transferencia_sin_clasificar,435
+2026-10,50,TO,Toledo,transferencia_sin_clasificar,476
 2026-10,50,V,Valencia/València,subasta,4
-2026-10,50,V,Valencia/València,transferencia_sin_clasificar,1833
+2026-10,50,V,Valencia/València,transferencia_sin_clasificar,2051
 2026-10,50,VA,Valladolid,subasta,1
-2026-10,50,VA,Valladolid,transferencia_sin_clasificar,291
-2026-10,50,VI,Araba/Álava,transferencia_sin_clasificar,178
-2026-10,50,Z,Zaragoza,transferencia_sin_clasificar,517
-2026-10,50,ZA,Zamora,transferencia_sin_clasificar,88
+2026-10,50,VA,Valladolid,transferencia_sin_clasificar,309
+2026-10,50,VI,Araba/Álava,transferencia_sin_clasificar,187
+2026-10,50,Z,Zaragoza,transferencia_sin_clasificar,552
+2026-10,50,ZA,Zamora,transferencia_sin_clasificar,96
 2026-10,51,AL,Almería,transferencia_sin_clasificar,4
 2026-10,51,B,Barcelona,transferencia_sin_clasificar,7
 2026-10,51,BA,Badajoz,transferencia_sin_clasificar,1
 2026-10,51,C,A Coruña,transferencia_sin_clasificar,1
 2026-10,51,CA,Cádiz,transferencia_sin_clasificar,1
 2026-10,51,CR,Ciudad Real,transferencia_sin_clasificar,1
+2026-10,51,CS,Castellón/Castelló,transferencia_sin_clasificar,1
 2026-10,51,GI,Girona,transferencia_sin_clasificar,1
 2026-10,51,GR,Granada,transferencia_sin_clasificar,2
 2026-10,51,H,Huelva,transferencia_sin_clasificar,2
@@ -980,3 +981,102 @@
 2026-10,51,V,Valencia/València,transferencia_sin_clasificar,1
 2026-10,51,VA,Valladolid,transferencia_sin_clasificar,2
 2026-10,51,VI,Araba/Álava,transferencia_sin_clasificar,1
+2026-11,50,A,Alicante/Alacant,subasta,4
+2026-11,50,A,Alicante/Alacant,transferencia_sin_clasificar,1521
+2026-11,50,AB,Albacete,transferencia_sin_clasificar,187
+2026-11,50,AL,Almería,subasta,1
+2026-11,50,AL,Almería,transferencia_sin_clasificar,400
+2026-11,50,AV,Ávila,subasta,1
+2026-11,50,AV,Ávila,transferencia_sin_clasificar,74
+2026-11,50,B,Barcelona,subasta,8
+2026-11,50,B,Barcelona,transferencia_sin_clasificar,4635
+2026-11,50,BA,Badajoz,subasta,1
+2026-11,50,BA,Badajoz,transferencia_sin_clasificar,313
+2026-11,50,BI,Bizkaia,transferencia_sin_clasificar,585
+2026-11,50,BU,Burgos,transferencia_sin_clasificar,110
+2026-11,50,C,A Coruña,transferencia_sin_clasificar,463
+2026-11,50,CA,Cádiz,subasta,1
+2026-11,50,CA,Cádiz,transferencia_sin_clasificar,904
+2026-11,50,CC,Cáceres,transferencia_sin_clasificar,176
+2026-11,50,CE,Ceuta,transferencia_sin_clasificar,126
+2026-11,50,CO,Córdoba,subasta,1
+2026-11,50,CO,Córdoba,transferencia_sin_clasificar,519
+2026-11,50,CR,Ciudad Real,transferencia_sin_clasificar,245
+2026-11,50,CS,Castellón/Castelló,transferencia_sin_clasificar,346
+2026-11,50,CU,Cuenca,transferencia_sin_clasificar,100
+2026-11,50,GC,Las Palmas,subasta,1
+2026-11,50,GC,Las Palmas,transferencia_sin_clasificar,801
+2026-11,50,GI,Girona,subasta,1
+2026-11,50,GI,Girona,transferencia_sin_clasificar,612
+2026-11,50,GR,Granada,subasta,1
+2026-11,50,GR,Granada,transferencia_sin_clasificar,714
+2026-11,50,GU,Guadalajara,transferencia_sin_clasificar,160
+2026-11,50,H,Huelva,transferencia_sin_clasificar,317
+2026-11,50,HU,Huesca,transferencia_sin_clasificar,91
+2026-11,50,IB,Illes Balears,subasta,1
+2026-11,50,IB,Illes Balears,transferencia_sin_clasificar,1245
+2026-11,50,J,Jaén,subasta,2
+2026-11,50,J,Jaén,transferencia_sin_clasificar,364
+2026-11,50,L,Lleida,transferencia_sin_clasificar,212
+2026-11,50,LE,León,transferencia_sin_clasificar,196
+2026-11,50,LO,La Rioja,transferencia_sin_clasificar,138
+2026-11,50,LU,Lugo,transferencia_sin_clasificar,141
+2026-11,50,M,Madrid,subasta,6
+2026-11,50,M,Madrid,transferencia_sin_clasificar,3101
+2026-11,50,MA,Málaga,subasta,3
+2026-11,50,MA,Málaga,transferencia_sin_clasificar,1569
+2026-11,50,ML,Melilla,transferencia_sin_clasificar,91
+2026-11,50,MU,Murcia,subasta,2
+2026-11,50,MU,Murcia,transferencia_sin_clasificar,1007
+2026-11,50,NA,Navarra,subasta,1
+2026-11,50,NA,Navarra,transferencia_sin_clasificar,333
+2026-11,50,O,Asturias,transferencia_sin_clasificar,498
+2026-11,50,OU,Ourense,subasta,1
+2026-11,50,OU,Ourense,transferencia_sin_clasificar,140
+2026-11,50,P,Palencia,transferencia_sin_clasificar,72
+2026-11,50,PO,Pontevedra,subasta,3
+2026-11,50,PO,Pontevedra,transferencia_sin_clasificar,630
+2026-11,50,S,Cantabria,transferencia_sin_clasificar,341
+2026-11,50,SA,Salamanca,transferencia_sin_clasificar,148
+2026-11,50,SE,Sevilla,subasta,2
+2026-11,50,SE,Sevilla,transferencia_sin_clasificar,1268
+2026-11,50,SG,Segovia,transferencia_sin_clasificar,54
+2026-11,50,SO,Soria,transferencia_sin_clasificar,31
+2026-11,50,SS,Gipuzkoa,transferencia_sin_clasificar,441
+2026-11,50,T,Tarragona,transferencia_sin_clasificar,687
+2026-11,50,TE,Teruel,transferencia_sin_clasificar,69
+2026-11,50,TF,Santa Cruz de Tenerife,transferencia_sin_clasificar,859
+2026-11,50,TO,Toledo,subasta,1
+2026-11,50,TO,Toledo,transferencia_sin_clasificar,443
+2026-11,50,V,Valencia/València,subasta,4
+2026-11,50,V,Valencia/València,transferencia_sin_clasificar,1707
+2026-11,50,VA,Valladolid,transferencia_sin_clasificar,251
+2026-11,50,VI,Araba/Álava,subasta,1
+2026-11,50,VI,Araba/Álava,transferencia_sin_clasificar,148
+2026-11,50,Z,Zaragoza,subasta,1
+2026-11,50,Z,Zaragoza,transferencia_sin_clasificar,430
+2026-11,50,ZA,Zamora,transferencia_sin_clasificar,68
+2026-11,51,A,Alicante/Alacant,transferencia_sin_clasificar,4
+2026-11,51,AL,Almería,transferencia_sin_clasificar,2
+2026-11,51,B,Barcelona,transferencia_sin_clasificar,4
+2026-11,51,CA,Cádiz,transferencia_sin_clasificar,2
+2026-11,51,CE,Ceuta,transferencia_sin_clasificar,1
+2026-11,51,GC,Las Palmas,transferencia_sin_clasificar,1
+2026-11,51,GI,Girona,transferencia_sin_clasificar,1
+2026-11,51,GU,Guadalajara,transferencia_sin_clasificar,1
+2026-11,51,IB,Illes Balears,subasta,2
+2026-11,51,IB,Illes Balears,transferencia_sin_clasificar,5
+2026-11,51,LU,Lugo,transferencia_sin_clasificar,1
+2026-11,51,M,Madrid,subasta,1
+2026-11,51,M,Madrid,transferencia_sin_clasificar,163
+2026-11,51,MA,Málaga,transferencia_sin_clasificar,1
+2026-11,51,O,Asturias,transferencia_sin_clasificar,1
+2026-11,51,P,Palencia,transferencia_sin_clasificar,1
+2026-11,51,PO,Pontevedra,transferencia_sin_clasificar,1
+2026-11,51,SE,Sevilla,transferencia_sin_clasificar,1
+2026-11,51,SS,Gipuzkoa,transferencia_sin_clasificar,1
+2026-11,51,T,Tarragona,transferencia_sin_clasificar,1
+2026-11,51,V,Valencia/València,transferencia_sin_clasificar,3
+2026-11,51,VA,Valladolid,transferencia_sin_clasificar,1
+2026-11,51,Z,Zaragoza,transferencia_sin_clasificar,1
+2026-11,51,ZA,Zamora,transferencia_sin_clasificar,1

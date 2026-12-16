@@ -1074,3 +1074,108 @@
 2026-10,matriculacion,VI,Araba/Álava,50,Nuevo,111
 2026-10,matriculacion,Z,Zaragoza,50,Nuevo,515
 2026-10,matriculacion,ZA,Zamora,50,Nuevo,14
+2026-11,domicilio_vehiculo,A,Alicante/Alacant,50,Usado,56
+2026-11,domicilio_vehiculo,AB,Albacete,50,Usado,1
+2026-11,domicilio_vehiculo,AL,Almería,50,Usado,8
+2026-11,domicilio_vehiculo,B,Barcelona,50,Usado,35
+2026-11,domicilio_vehiculo,B,Barcelona,51,Usado,1
+2026-11,domicilio_vehiculo,BA,Badajoz,50,Usado,2
+2026-11,domicilio_vehiculo,BI,Bizkaia,50,Usado,2
+2026-11,domicilio_vehiculo,BU,Burgos,50,Usado,4
+2026-11,domicilio_vehiculo,C,A Coruña,50,Usado,6
+2026-11,domicilio_vehiculo,CA,Cádiz,50,Usado,5
+2026-11,domicilio_vehiculo,CC,Cáceres,50,Usado,2
+2026-11,domicilio_vehiculo,CO,Córdoba,50,Usado,3
+2026-11,domicilio_vehiculo,CR,Ciudad Real,50,Usado,1
+2026-11,domicilio_vehiculo,CS,Castellón/Castelló,50,Usado,2
+2026-11,domicilio_vehiculo,GC,Las Palmas,50,Usado,3
+2026-11,domicilio_vehiculo,GI,Girona,50,Usado,11
+2026-11,domicilio_vehiculo,GR,Granada,50,Usado,3
+2026-11,domicilio_vehiculo,GR,Granada,51,Usado,1
+2026-11,domicilio_vehiculo,GU,Guadalajara,50,Usado,2
+2026-11,domicilio_vehiculo,H,Huelva,50,Usado,1
+2026-11,domicilio_vehiculo,HU,Huesca,50,Usado,5
+2026-11,domicilio_vehiculo,IB,Illes Balears,50,Usado,29
+2026-11,domicilio_vehiculo,J,Jaén,50,Usado,2
+2026-11,domicilio_vehiculo,L,Lleida,50,Usado,3
+2026-11,domicilio_vehiculo,LE,León,50,Usado,2
+2026-11,domicilio_vehiculo,LO,La Rioja,50,Usado,2
+2026-11,domicilio_vehiculo,M,Madrid,50,Usado,42
+2026-11,domicilio_vehiculo,MA,Málaga,50,Usado,24
+2026-11,domicilio_vehiculo,MU,Murcia,50,Usado,15
+2026-11,domicilio_vehiculo,NA,Navarra,50,Usado,1
+2026-11,domicilio_vehiculo,O,Asturias,50,Usado,7
+2026-11,domicilio_vehiculo,OU,Ourense,50,Usado,4
+2026-11,domicilio_vehiculo,PO,Pontevedra,50,Usado,8
+2026-11,domicilio_vehiculo,S,Cantabria,50,Usado,2
+2026-11,domicilio_vehiculo,SA,Salamanca,50,Usado,1
+2026-11,domicilio_vehiculo,SE,Sevilla,50,Usado,11
+2026-11,domicilio_vehiculo,SO,Soria,50,Usado,1
+2026-11,domicilio_vehiculo,SS,Gipuzkoa,50,Usado,1
+2026-11,domicilio_vehiculo,T,Tarragona,50,Usado,9
+2026-11,domicilio_vehiculo,TF,Santa Cruz de Tenerife,50,Usado,13
+2026-11,domicilio_vehiculo,TO,Toledo,50,Usado,2
+2026-11,domicilio_vehiculo,V,Valencia/València,50,Usado,12
+2026-11,domicilio_vehiculo,VA,Valladolid,50,Usado,2
+2026-11,domicilio_vehiculo,VA,Valladolid,51,Usado,1
+2026-11,domicilio_vehiculo,VI,Araba/Álava,50,Usado,3
+2026-11,domicilio_vehiculo,VI,Araba/Álava,51,Usado,1
+2026-11,domicilio_vehiculo,Z,Zaragoza,50,Usado,2
+2026-11,domicilio_vehiculo,ZA,Zamora,50,Usado,1
+2026-11,matriculacion,A,Alicante/Alacant,50,Nuevo,971
+2026-11,matriculacion,A,Alicante/Alacant,51,Nuevo,16
+2026-11,matriculacion,AB,Albacete,50,Nuevo,164
+2026-11,matriculacion,AL,Almería,50,Nuevo,182
+2026-11,matriculacion,AV,Ávila,50,Nuevo,2
+2026-11,matriculacion,B,Barcelona,50,Nuevo,3822
+2026-11,matriculacion,BA,Badajoz,50,Nuevo,132
+2026-11,matriculacion,BI,Bizkaia,50,Nuevo,244
+2026-11,matriculacion,BU,Burgos,50,Nuevo,46
+2026-11,matriculacion,C,A Coruña,50,Nuevo,114
+2026-11,matriculacion,CA,Cádiz,50,Nuevo,844
+2026-11,matriculacion,CC,Cáceres,50,Nuevo,68
+2026-11,matriculacion,CE,Ceuta,50,Nuevo,100
+2026-11,matriculacion,CO,Córdoba,50,Nuevo,592
+2026-11,matriculacion,CR,Ciudad Real,50,Nuevo,69
+2026-11,matriculacion,CS,Castellón/Castelló,50,Nuevo,144
+2026-11,matriculacion,CS,Castellón/Castelló,51,Nuevo,1
+2026-11,matriculacion,CU,Cuenca,50,Nuevo,13
+2026-11,matriculacion,GC,Las Palmas,50,Nuevo,692
+2026-11,matriculacion,GI,Girona,50,Nuevo,276
+2026-11,matriculacion,GR,Granada,50,Nuevo,391
+2026-11,matriculacion,GU,Guadalajara,50,Nuevo,57
+2026-11,matriculacion,H,Huelva,50,Nuevo,201
+2026-11,matriculacion,HU,Huesca,50,Nuevo,27
+2026-11,matriculacion,IB,Illes Balears,50,Nuevo,608
+2026-11,matriculacion,J,Jaén,50,Nuevo,297
+2026-11,matriculacion,L,Lleida,50,Nuevo,86
+2026-11,matriculacion,LE,León,50,Nuevo,71
+2026-11,matriculacion,LE,León,51,Nuevo,1
+2026-11,matriculacion,LO,La Rioja,50,Nuevo,88
+2026-11,matriculacion,LU,Lugo,50,Nuevo,35
+2026-11,matriculacion,M,Madrid,50,Nuevo,2393
+2026-11,matriculacion,M,Madrid,51,Nuevo,59
+2026-11,matriculacion,MA,Málaga,50,Nuevo,1160
+2026-11,matriculacion,ML,Melilla,50,Nuevo,74
+2026-11,matriculacion,MU,Murcia,50,Nuevo,766
+2026-11,matriculacion,NA,Navarra,50,Nuevo,147
+2026-11,matriculacion,O,Asturias,50,Nuevo,240
+2026-11,matriculacion,OU,Ourense,50,Nuevo,24
+2026-11,matriculacion,P,Palencia,50,Nuevo,20
+2026-11,matriculacion,PO,Pontevedra,50,Nuevo,290
+2026-11,matriculacion,S,Cantabria,50,Nuevo,168
+2026-11,matriculacion,SA,Salamanca,50,Nuevo,47
+2026-11,matriculacion,SE,Sevilla,50,Nuevo,737
+2026-11,matriculacion,SG,Segovia,50,Nuevo,722
+2026-11,matriculacion,SO,Soria,50,Nuevo,11
+2026-11,matriculacion,SS,Gipuzkoa,50,Nuevo,199
+2026-11,matriculacion,T,Tarragona,50,Nuevo,337
+2026-11,matriculacion,TE,Teruel,50,Nuevo,31
+2026-11,matriculacion,TF,Santa Cruz de Tenerife,50,Nuevo,466
+2026-11,matriculacion,TO,Toledo,50,Nuevo,79
+2026-11,matriculacion,V,Valencia/València,50,Nuevo,1160
+2026-11,matriculacion,V,Valencia/València,51,Nuevo,8
+2026-11,matriculacion,VA,Valladolid,50,Nuevo,181
+2026-11,matriculacion,VI,Araba/Álava,50,Nuevo,106
+2026-11,matriculacion,Z,Zaragoza,50,Nuevo,400
+2026-11,matriculacion,ZA,Zamora,50,Nuevo,19

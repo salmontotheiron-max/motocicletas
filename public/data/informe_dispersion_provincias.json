@@ -9,23 +9,24 @@
     "2026-07",
     "2026-08",
     "2026-09",
-    "2026-10"
+    "2026-10",
+    "2026-11"
   ],
   "ambito": "Matriculaciones nuevas de motocicletas, COD_TIPO 50 y 51, operación 1 y FEC_MATRICULA válida",
-  "total_matriculaciones": 244618,
-  "misma_provincia": 182288,
-  "otra_provincia": 62330,
+  "total_matriculaciones": 264816,
+  "misma_provincia": 197437,
+  "otra_provincia": 67379,
   "domicilio_no_informado": 0,
-  "porcentaje_misma_provincia": 74.5195,
-  "porcentaje_interprovincial_sobre_domicilios_conocidos": 25.4805,
+  "porcentaje_misma_provincia": 74.5563,
+  "porcentaje_interprovincial_sobre_domicilios_conocidos": 25.4437,
   "provincias_matriculacion": 52,
   "provincias_domicilio": 52,
   "matriz_filas": 2704,
   "validacion": {
     "agregado_provincial_coincide": true,
     "diferencias": 0,
-    "total_cruce": 244618,
-    "total_agregado_provincial": 244618
+    "total_cruce": 264816,
+    "total_agregado_provincial": 264816
   },
   "evolucion_mensual": [
     {
@@ -107,464 +108,472 @@
       "otra_provincia": 6209,
       "domicilio_no_informado": 0,
       "porcentaje_interprovincial_sobre_domicilios_conocidos": 24.7835
+    },
+    {
+      "periodo": "2026-11",
+      "total": 20198,
+      "misma_provincia": 15149,
+      "otra_provincia": 5049,
+      "domicilio_no_informado": 0,
+      "porcentaje_interprovincial_sobre_domicilios_conocidos": 24.9975
     }
   ],
   "ranking_provincial": [
     {
       "COD_PROVINCIA_MAT": "SG",
       "provincia_matriculacion": "Segovia",
-      "matriculaciones": 9964,
-      "misma_provincia": 181,
-      "domicilio_otra_provincia": 9783,
+      "matriculaciones": 10686,
+      "misma_provincia": 190,
+      "domicilio_otra_provincia": 10496,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 98.1835
+      "porcentaje_domicilio_externo_sobre_conocidos": 98.222
     },
     {
       "COD_PROVINCIA_MAT": "CO",
       "provincia_matriculacion": "Córdoba",
-      "matriculaciones": 8071,
-      "misma_provincia": 2720,
-      "domicilio_otra_provincia": 5351,
+      "matriculaciones": 8663,
+      "misma_provincia": 2911,
+      "domicilio_otra_provincia": 5752,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 66.2991
+      "porcentaje_domicilio_externo_sobre_conocidos": 66.3973
     },
     {
       "COD_PROVINCIA_MAT": "M",
       "provincia_matriculacion": "Madrid",
-      "matriculaciones": 28086,
-      "misma_provincia": 14774,
-      "domicilio_otra_provincia": 13312,
+      "matriculaciones": 30538,
+      "misma_provincia": 16176,
+      "domicilio_otra_provincia": 14362,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 47.3973
+      "porcentaje_domicilio_externo_sobre_conocidos": 47.0299
     },
     {
       "COD_PROVINCIA_MAT": "J",
       "provincia_matriculacion": "Jaén",
-      "matriculaciones": 3263,
-      "misma_provincia": 1782,
-      "domicilio_otra_provincia": 1481,
+      "matriculaciones": 3560,
+      "misma_provincia": 1926,
+      "domicilio_otra_provincia": 1634,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 45.3877
+      "porcentaje_domicilio_externo_sobre_conocidos": 45.8989
     },
     {
       "COD_PROVINCIA_MAT": "P",
       "provincia_matriculacion": "Palencia",
-      "matriculaciones": 277,
-      "misma_provincia": 164,
-      "domicilio_otra_provincia": 113,
+      "matriculaciones": 297,
+      "misma_provincia": 178,
+      "domicilio_otra_provincia": 119,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 40.7942
-    },
-    {
-      "COD_PROVINCIA_MAT": "SE",
-      "provincia_matriculacion": "Sevilla",
-      "matriculaciones": 8451,
-      "misma_provincia": 5421,
-      "domicilio_otra_provincia": 3030,
-      "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 35.8537
+      "porcentaje_domicilio_externo_sobre_conocidos": 40.0673
     },
     {
       "COD_PROVINCIA_MAT": "TO",
       "provincia_matriculacion": "Toledo",
-      "matriculaciones": 1165,
-      "misma_provincia": 750,
-      "domicilio_otra_provincia": 415,
+      "matriculaciones": 1244,
+      "misma_provincia": 787,
+      "domicilio_otra_provincia": 457,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 35.6223
+      "porcentaje_domicilio_externo_sobre_conocidos": 36.7363
+    },
+    {
+      "COD_PROVINCIA_MAT": "SE",
+      "provincia_matriculacion": "Sevilla",
+      "matriculaciones": 9188,
+      "misma_provincia": 5886,
+      "domicilio_otra_provincia": 3302,
+      "domicilio_no_informado": 0,
+      "porcentaje_domicilio_externo_sobre_conocidos": 35.9382
     },
     {
       "COD_PROVINCIA_MAT": "BU",
       "provincia_matriculacion": "Burgos",
-      "matriculaciones": 834,
-      "misma_provincia": 543,
-      "domicilio_otra_provincia": 291,
+      "matriculaciones": 880,
+      "misma_provincia": 573,
+      "domicilio_otra_provincia": 307,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 34.8921
+      "porcentaje_domicilio_externo_sobre_conocidos": 34.8864
     },
     {
       "COD_PROVINCIA_MAT": "PO",
       "provincia_matriculacion": "Pontevedra",
-      "matriculaciones": 4237,
-      "misma_provincia": 2778,
-      "domicilio_otra_provincia": 1459,
+      "matriculaciones": 4527,
+      "misma_provincia": 2948,
+      "domicilio_otra_provincia": 1579,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 34.4347
+      "porcentaje_domicilio_externo_sobre_conocidos": 34.8796
     },
     {
       "COD_PROVINCIA_MAT": "VI",
       "provincia_matriculacion": "Araba/Álava",
-      "matriculaciones": 1085,
-      "misma_provincia": 721,
-      "domicilio_otra_provincia": 364,
+      "matriculaciones": 1191,
+      "misma_provincia": 786,
+      "domicilio_otra_provincia": 405,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 33.5484
+      "porcentaje_domicilio_externo_sobre_conocidos": 34.005
     },
     {
       "COD_PROVINCIA_MAT": "GU",
       "provincia_matriculacion": "Guadalajara",
-      "matriculaciones": 633,
-      "misma_provincia": 433,
-      "domicilio_otra_provincia": 200,
+      "matriculaciones": 690,
+      "misma_provincia": 468,
+      "domicilio_otra_provincia": 222,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 31.5956
+      "porcentaje_domicilio_externo_sobre_conocidos": 32.1739
     },
     {
       "COD_PROVINCIA_MAT": "CC",
       "provincia_matriculacion": "Cáceres",
-      "matriculaciones": 863,
-      "misma_provincia": 600,
-      "domicilio_otra_provincia": 263,
+      "matriculaciones": 931,
+      "misma_provincia": 644,
+      "domicilio_otra_provincia": 287,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 30.4751
+      "porcentaje_domicilio_externo_sobre_conocidos": 30.8271
     },
     {
       "COD_PROVINCIA_MAT": "GC",
       "provincia_matriculacion": "Las Palmas",
-      "matriculaciones": 7292,
-      "misma_provincia": 5187,
-      "domicilio_otra_provincia": 2105,
+      "matriculaciones": 7984,
+      "misma_provincia": 5724,
+      "domicilio_otra_provincia": 2260,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 28.8673
+      "porcentaje_domicilio_externo_sobre_conocidos": 28.3066
     },
     {
       "COD_PROVINCIA_MAT": "AB",
       "provincia_matriculacion": "Albacete",
-      "matriculaciones": 1679,
-      "misma_provincia": 1212,
-      "domicilio_otra_provincia": 467,
+      "matriculaciones": 1843,
+      "misma_provincia": 1335,
+      "domicilio_otra_provincia": 508,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 27.8142
+      "porcentaje_domicilio_externo_sobre_conocidos": 27.5638
     },
     {
       "COD_PROVINCIA_MAT": "LU",
       "provincia_matriculacion": "Lugo",
-      "matriculaciones": 492,
-      "misma_provincia": 359,
-      "domicilio_otra_provincia": 133,
+      "matriculaciones": 527,
+      "misma_provincia": 383,
+      "domicilio_otra_provincia": 144,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 27.0325
+      "porcentaje_domicilio_externo_sobre_conocidos": 27.3245
     },
     {
       "COD_PROVINCIA_MAT": "VA",
       "provincia_matriculacion": "Valladolid",
-      "matriculaciones": 1910,
-      "misma_provincia": 1394,
-      "domicilio_otra_provincia": 516,
+      "matriculaciones": 2091,
+      "misma_provincia": 1528,
+      "domicilio_otra_provincia": 563,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 27.0157
+      "porcentaje_domicilio_externo_sobre_conocidos": 26.9249
     },
     {
       "COD_PROVINCIA_MAT": "LO",
       "provincia_matriculacion": "La Rioja",
-      "matriculaciones": 834,
-      "misma_provincia": 610,
-      "domicilio_otra_provincia": 224,
+      "matriculaciones": 922,
+      "misma_provincia": 674,
+      "domicilio_otra_provincia": 248,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 26.8585
-    },
-    {
-      "COD_PROVINCIA_MAT": "Z",
-      "provincia_matriculacion": "Zaragoza",
-      "matriculaciones": 4416,
-      "misma_provincia": 3293,
-      "domicilio_otra_provincia": 1123,
-      "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 25.4303
-    },
-    {
-      "COD_PROVINCIA_MAT": "ZA",
-      "provincia_matriculacion": "Zamora",
-      "matriculaciones": 110,
-      "misma_provincia": 83,
-      "domicilio_otra_provincia": 27,
-      "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 24.5455
-    },
-    {
-      "COD_PROVINCIA_MAT": "SA",
-      "provincia_matriculacion": "Salamanca",
-      "matriculaciones": 669,
-      "misma_provincia": 508,
-      "domicilio_otra_provincia": 161,
-      "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 24.0658
-    },
-    {
-      "COD_PROVINCIA_MAT": "MU",
-      "provincia_matriculacion": "Murcia",
-      "matriculaciones": 7695,
-      "misma_provincia": 5889,
-      "domicilio_otra_provincia": 1806,
-      "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 23.4698
+      "porcentaje_domicilio_externo_sobre_conocidos": 26.898
     },
     {
       "COD_PROVINCIA_MAT": "AV",
       "provincia_matriculacion": "Ávila",
-      "matriculaciones": 47,
+      "matriculaciones": 49,
       "misma_provincia": 36,
-      "domicilio_otra_provincia": 11,
+      "domicilio_otra_provincia": 13,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 23.4043
+      "porcentaje_domicilio_externo_sobre_conocidos": 26.5306
+    },
+    {
+      "COD_PROVINCIA_MAT": "ZA",
+      "provincia_matriculacion": "Zamora",
+      "matriculaciones": 129,
+      "misma_provincia": 95,
+      "domicilio_otra_provincia": 34,
+      "domicilio_no_informado": 0,
+      "porcentaje_domicilio_externo_sobre_conocidos": 26.3566
+    },
+    {
+      "COD_PROVINCIA_MAT": "Z",
+      "provincia_matriculacion": "Zaragoza",
+      "matriculaciones": 4816,
+      "misma_provincia": 3565,
+      "domicilio_otra_provincia": 1251,
+      "domicilio_no_informado": 0,
+      "porcentaje_domicilio_externo_sobre_conocidos": 25.9759
+    },
+    {
+      "COD_PROVINCIA_MAT": "SA",
+      "provincia_matriculacion": "Salamanca",
+      "matriculaciones": 716,
+      "misma_provincia": 540,
+      "domicilio_otra_provincia": 176,
+      "domicilio_no_informado": 0,
+      "porcentaje_domicilio_externo_sobre_conocidos": 24.581
+    },
+    {
+      "COD_PROVINCIA_MAT": "MU",
+      "provincia_matriculacion": "Murcia",
+      "matriculaciones": 8461,
+      "misma_provincia": 6484,
+      "domicilio_otra_provincia": 1977,
+      "domicilio_no_informado": 0,
+      "porcentaje_domicilio_externo_sobre_conocidos": 23.366
     },
     {
       "COD_PROVINCIA_MAT": "NA",
       "provincia_matriculacion": "Navarra",
-      "matriculaciones": 1926,
-      "misma_provincia": 1504,
-      "domicilio_otra_provincia": 422,
+      "matriculaciones": 2073,
+      "misma_provincia": 1605,
+      "domicilio_otra_provincia": 468,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 21.9107
-    },
-    {
-      "COD_PROVINCIA_MAT": "TE",
-      "provincia_matriculacion": "Teruel",
-      "matriculaciones": 311,
-      "misma_provincia": 245,
-      "domicilio_otra_provincia": 66,
-      "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 21.2219
+      "porcentaje_domicilio_externo_sobre_conocidos": 22.576
     },
     {
       "COD_PROVINCIA_MAT": "GI",
       "provincia_matriculacion": "Girona",
-      "matriculaciones": 4187,
-      "misma_provincia": 3354,
-      "domicilio_otra_provincia": 833,
+      "matriculaciones": 4463,
+      "misma_provincia": 3572,
+      "domicilio_otra_provincia": 891,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 19.8949
+      "porcentaje_domicilio_externo_sobre_conocidos": 19.9641
     },
     {
-      "COD_PROVINCIA_MAT": "C",
-      "provincia_matriculacion": "A Coruña",
-      "matriculaciones": 1694,
-      "misma_provincia": 1383,
-      "domicilio_otra_provincia": 311,
+      "COD_PROVINCIA_MAT": "TE",
+      "provincia_matriculacion": "Teruel",
+      "matriculaciones": 342,
+      "misma_provincia": 275,
+      "domicilio_otra_provincia": 67,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 18.3589
-    },
-    {
-      "COD_PROVINCIA_MAT": "CR",
-      "provincia_matriculacion": "Ciudad Real",
-      "matriculaciones": 718,
-      "misma_provincia": 587,
-      "domicilio_otra_provincia": 131,
-      "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 18.2451
-    },
-    {
-      "COD_PROVINCIA_MAT": "HU",
-      "provincia_matriculacion": "Huesca",
-      "matriculaciones": 218,
-      "misma_provincia": 180,
-      "domicilio_otra_provincia": 38,
-      "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 17.4312
-    },
-    {
-      "COD_PROVINCIA_MAT": "GR",
-      "provincia_matriculacion": "Granada",
-      "matriculaciones": 4684,
-      "misma_provincia": 3884,
-      "domicilio_otra_provincia": 800,
-      "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 17.0794
-    },
-    {
-      "COD_PROVINCIA_MAT": "L",
-      "provincia_matriculacion": "Lleida",
-      "matriculaciones": 1314,
-      "misma_provincia": 1091,
-      "domicilio_otra_provincia": 223,
-      "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 16.9711
-    },
-    {
-      "COD_PROVINCIA_MAT": "V",
-      "provincia_matriculacion": "Valencia/València",
-      "matriculaciones": 13507,
-      "misma_provincia": 11323,
-      "domicilio_otra_provincia": 2184,
-      "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 16.1694
-    },
-    {
-      "COD_PROVINCIA_MAT": "LE",
-      "provincia_matriculacion": "León",
-      "matriculaciones": 1094,
-      "misma_provincia": 918,
-      "domicilio_otra_provincia": 176,
-      "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 16.0878
-    },
-    {
-      "COD_PROVINCIA_MAT": "H",
-      "provincia_matriculacion": "Huelva",
-      "matriculaciones": 2356,
-      "misma_provincia": 1990,
-      "domicilio_otra_provincia": 366,
-      "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 15.5348
-    },
-    {
-      "COD_PROVINCIA_MAT": "BA",
-      "provincia_matriculacion": "Badajoz",
-      "matriculaciones": 1714,
-      "misma_provincia": 1451,
-      "domicilio_otra_provincia": 263,
-      "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 15.3442
-    },
-    {
-      "COD_PROVINCIA_MAT": "CA",
-      "provincia_matriculacion": "Cádiz",
-      "matriculaciones": 11903,
-      "misma_provincia": 10088,
-      "domicilio_otra_provincia": 1815,
-      "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 15.2483
-    },
-    {
-      "COD_PROVINCIA_MAT": "T",
-      "provincia_matriculacion": "Tarragona",
-      "matriculaciones": 4532,
-      "misma_provincia": 3847,
-      "domicilio_otra_provincia": 685,
-      "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 15.1147
-    },
-    {
-      "COD_PROVINCIA_MAT": "B",
-      "provincia_matriculacion": "Barcelona",
-      "matriculaciones": 42586,
-      "misma_provincia": 36235,
-      "domicilio_otra_provincia": 6351,
-      "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 14.9134
-    },
-    {
-      "COD_PROVINCIA_MAT": "BI",
-      "provincia_matriculacion": "Bizkaia",
-      "matriculaciones": 3348,
-      "misma_provincia": 2890,
-      "domicilio_otra_provincia": 458,
-      "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 13.6798
-    },
-    {
-      "COD_PROVINCIA_MAT": "TF",
-      "provincia_matriculacion": "Santa Cruz de Tenerife",
-      "matriculaciones": 5242,
-      "misma_provincia": 4544,
-      "domicilio_otra_provincia": 698,
-      "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 13.3155
-    },
-    {
-      "COD_PROVINCIA_MAT": "OU",
-      "provincia_matriculacion": "Ourense",
-      "matriculaciones": 302,
-      "misma_provincia": 263,
-      "domicilio_otra_provincia": 39,
-      "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 12.9139
+      "porcentaje_domicilio_externo_sobre_conocidos": 19.5906
     },
     {
       "COD_PROVINCIA_MAT": "SO",
       "provincia_matriculacion": "Soria",
-      "matriculaciones": 89,
-      "misma_provincia": 78,
-      "domicilio_otra_provincia": 11,
+      "matriculaciones": 100,
+      "misma_provincia": 81,
+      "domicilio_otra_provincia": 19,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 12.3596
+      "porcentaje_domicilio_externo_sobre_conocidos": 19.0
     },
     {
-      "COD_PROVINCIA_MAT": "A",
-      "provincia_matriculacion": "Alicante/Alacant",
-      "matriculaciones": 10420,
-      "misma_provincia": 9278,
-      "domicilio_otra_provincia": 1142,
+      "COD_PROVINCIA_MAT": "CR",
+      "provincia_matriculacion": "Ciudad Real",
+      "matriculaciones": 787,
+      "misma_provincia": 640,
+      "domicilio_otra_provincia": 147,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 10.9597
+      "porcentaje_domicilio_externo_sobre_conocidos": 18.6785
+    },
+    {
+      "COD_PROVINCIA_MAT": "C",
+      "provincia_matriculacion": "A Coruña",
+      "matriculaciones": 1808,
+      "misma_provincia": 1482,
+      "domicilio_otra_provincia": 326,
+      "domicilio_no_informado": 0,
+      "porcentaje_domicilio_externo_sobre_conocidos": 18.031
+    },
+    {
+      "COD_PROVINCIA_MAT": "GR",
+      "provincia_matriculacion": "Granada",
+      "matriculaciones": 5075,
+      "misma_provincia": 4202,
+      "domicilio_otra_provincia": 873,
+      "domicilio_no_informado": 0,
+      "porcentaje_domicilio_externo_sobre_conocidos": 17.202
+    },
+    {
+      "COD_PROVINCIA_MAT": "HU",
+      "provincia_matriculacion": "Huesca",
+      "matriculaciones": 245,
+      "misma_provincia": 203,
+      "domicilio_otra_provincia": 42,
+      "domicilio_no_informado": 0,
+      "porcentaje_domicilio_externo_sobre_conocidos": 17.1429
+    },
+    {
+      "COD_PROVINCIA_MAT": "L",
+      "provincia_matriculacion": "Lleida",
+      "matriculaciones": 1400,
+      "misma_provincia": 1164,
+      "domicilio_otra_provincia": 236,
+      "domicilio_no_informado": 0,
+      "porcentaje_domicilio_externo_sobre_conocidos": 16.8571
+    },
+    {
+      "COD_PROVINCIA_MAT": "LE",
+      "provincia_matriculacion": "León",
+      "matriculaciones": 1166,
+      "misma_provincia": 976,
+      "domicilio_otra_provincia": 190,
+      "domicilio_no_informado": 0,
+      "porcentaje_domicilio_externo_sobre_conocidos": 16.295
+    },
+    {
+      "COD_PROVINCIA_MAT": "V",
+      "provincia_matriculacion": "Valencia/València",
+      "matriculaciones": 14675,
+      "misma_provincia": 12315,
+      "domicilio_otra_provincia": 2360,
+      "domicilio_no_informado": 0,
+      "porcentaje_domicilio_externo_sobre_conocidos": 16.0818
+    },
+    {
+      "COD_PROVINCIA_MAT": "H",
+      "provincia_matriculacion": "Huelva",
+      "matriculaciones": 2557,
+      "misma_provincia": 2160,
+      "domicilio_otra_provincia": 397,
+      "domicilio_no_informado": 0,
+      "porcentaje_domicilio_externo_sobre_conocidos": 15.526
+    },
+    {
+      "COD_PROVINCIA_MAT": "CA",
+      "provincia_matriculacion": "Cádiz",
+      "matriculaciones": 12747,
+      "misma_provincia": 10786,
+      "domicilio_otra_provincia": 1961,
+      "domicilio_no_informado": 0,
+      "porcentaje_domicilio_externo_sobre_conocidos": 15.384
+    },
+    {
+      "COD_PROVINCIA_MAT": "T",
+      "provincia_matriculacion": "Tarragona",
+      "matriculaciones": 4869,
+      "misma_provincia": 4136,
+      "domicilio_otra_provincia": 733,
+      "domicilio_no_informado": 0,
+      "porcentaje_domicilio_externo_sobre_conocidos": 15.0544
+    },
+    {
+      "COD_PROVINCIA_MAT": "BA",
+      "provincia_matriculacion": "Badajoz",
+      "matriculaciones": 1846,
+      "misma_provincia": 1569,
+      "domicilio_otra_provincia": 277,
+      "domicilio_no_informado": 0,
+      "porcentaje_domicilio_externo_sobre_conocidos": 15.0054
+    },
+    {
+      "COD_PROVINCIA_MAT": "B",
+      "provincia_matriculacion": "Barcelona",
+      "matriculaciones": 46408,
+      "misma_provincia": 39545,
+      "domicilio_otra_provincia": 6863,
+      "domicilio_no_informado": 0,
+      "porcentaje_domicilio_externo_sobre_conocidos": 14.7884
+    },
+    {
+      "COD_PROVINCIA_MAT": "OU",
+      "provincia_matriculacion": "Ourense",
+      "matriculaciones": 326,
+      "misma_provincia": 278,
+      "domicilio_otra_provincia": 48,
+      "domicilio_no_informado": 0,
+      "porcentaje_domicilio_externo_sobre_conocidos": 14.7239
+    },
+    {
+      "COD_PROVINCIA_MAT": "BI",
+      "provincia_matriculacion": "Bizkaia",
+      "matriculaciones": 3592,
+      "misma_provincia": 3095,
+      "domicilio_otra_provincia": 497,
+      "domicilio_no_informado": 0,
+      "porcentaje_domicilio_externo_sobre_conocidos": 13.8363
+    },
+    {
+      "COD_PROVINCIA_MAT": "TF",
+      "provincia_matriculacion": "Santa Cruz de Tenerife",
+      "matriculaciones": 5708,
+      "misma_provincia": 4945,
+      "domicilio_otra_provincia": 763,
+      "domicilio_no_informado": 0,
+      "porcentaje_domicilio_externo_sobre_conocidos": 13.3672
     },
     {
       "COD_PROVINCIA_MAT": "CU",
       "provincia_matriculacion": "Cuenca",
-      "matriculaciones": 144,
-      "misma_provincia": 130,
-      "domicilio_otra_provincia": 14,
+      "matriculaciones": 157,
+      "misma_provincia": 139,
+      "domicilio_otra_provincia": 18,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 9.7222
+      "porcentaje_domicilio_externo_sobre_conocidos": 11.465
+    },
+    {
+      "COD_PROVINCIA_MAT": "A",
+      "provincia_matriculacion": "Alicante/Alacant",
+      "matriculaciones": 11407,
+      "misma_provincia": 10158,
+      "domicilio_otra_provincia": 1249,
+      "domicilio_no_informado": 0,
+      "porcentaje_domicilio_externo_sobre_conocidos": 10.9494
     },
     {
       "COD_PROVINCIA_MAT": "S",
       "provincia_matriculacion": "Cantabria",
-      "matriculaciones": 2476,
-      "misma_provincia": 2239,
-      "domicilio_otra_provincia": 237,
+      "matriculaciones": 2644,
+      "misma_provincia": 2389,
+      "domicilio_otra_provincia": 255,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 9.5719
+      "porcentaje_domicilio_externo_sobre_conocidos": 9.6445
     },
     {
       "COD_PROVINCIA_MAT": "O",
       "provincia_matriculacion": "Asturias",
-      "matriculaciones": 3788,
-      "misma_provincia": 3454,
-      "domicilio_otra_provincia": 334,
+      "matriculaciones": 4028,
+      "misma_provincia": 3674,
+      "domicilio_otra_provincia": 354,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 8.8173
+      "porcentaje_domicilio_externo_sobre_conocidos": 8.7885
     },
     {
       "COD_PROVINCIA_MAT": "CS",
       "provincia_matriculacion": "Castellón/Castelló",
-      "matriculaciones": 1757,
-      "misma_provincia": 1604,
-      "domicilio_otra_provincia": 153,
+      "matriculaciones": 1902,
+      "misma_provincia": 1740,
+      "domicilio_otra_provincia": 162,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 8.708
+      "porcentaje_domicilio_externo_sobre_conocidos": 8.5174
     },
     {
       "COD_PROVINCIA_MAT": "MA",
       "provincia_matriculacion": "Málaga",
-      "matriculaciones": 16100,
-      "misma_provincia": 14753,
-      "domicilio_otra_provincia": 1347,
+      "matriculaciones": 17260,
+      "misma_provincia": 15804,
+      "domicilio_otra_provincia": 1456,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 8.3665
+      "porcentaje_domicilio_externo_sobre_conocidos": 8.4357
     },
     {
       "COD_PROVINCIA_MAT": "AL",
       "provincia_matriculacion": "Almería",
-      "matriculaciones": 2133,
-      "misma_provincia": 1970,
-      "domicilio_otra_provincia": 163,
+      "matriculaciones": 2315,
+      "misma_provincia": 2141,
+      "domicilio_otra_provincia": 174,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 7.6418
+      "porcentaje_domicilio_externo_sobre_conocidos": 7.5162
     },
     {
       "COD_PROVINCIA_MAT": "SS",
       "provincia_matriculacion": "Gipuzkoa",
-      "matriculaciones": 2836,
-      "misma_provincia": 2675,
-      "domicilio_otra_provincia": 161,
+      "matriculaciones": 3035,
+      "misma_provincia": 2862,
+      "domicilio_otra_provincia": 173,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 5.677
+      "porcentaje_domicilio_externo_sobre_conocidos": 5.7002
     },
     {
       "COD_PROVINCIA_MAT": "IB",
       "provincia_matriculacion": "Illes Balears",
-      "matriculaciones": 9563,
-      "misma_provincia": 9289,
-      "domicilio_otra_provincia": 274,
+      "matriculaciones": 10171,
+      "misma_provincia": 9887,
+      "domicilio_otra_provincia": 284,
       "domicilio_no_informado": 0,
-      "porcentaje_domicilio_externo_sobre_conocidos": 2.8652
+      "porcentaje_domicilio_externo_sobre_conocidos": 2.7923
     },
     {
       "COD_PROVINCIA_MAT": "CE",
       "provincia_matriculacion": "Ceuta",
-      "matriculaciones": 922,
-      "misma_provincia": 922,
+      "matriculaciones": 1022,
+      "misma_provincia": 1022,
       "domicilio_otra_provincia": 0,
       "domicilio_no_informado": 0,
       "porcentaje_domicilio_externo_sobre_conocidos": 0.0
@@ -572,8 +581,8 @@
     {
       "COD_PROVINCIA_MAT": "ML",
       "provincia_matriculacion": "Melilla",
-      "matriculaciones": 681,
-      "misma_provincia": 681,
+      "matriculaciones": 755,
+      "misma_provincia": 755,
       "domicilio_otra_provincia": 0,
       "domicilio_no_informado": 0,
       "porcentaje_domicilio_externo_sobre_conocidos": 0.0
@@ -585,1117 +594,1117 @@
       "provincia_matriculacion": "Segovia",
       "COD_PROVINCIA_VEH": "M",
       "provincia_domicilio_vehiculo": "Madrid",
-      "recuento": 7573
+      "recuento": 8174
     },
     {
       "COD_PROVINCIA_MAT": "B",
       "provincia_matriculacion": "Barcelona",
       "COD_PROVINCIA_VEH": "GI",
       "provincia_domicilio_vehiculo": "Girona",
-      "recuento": 2400
-    },
-    {
-      "COD_PROVINCIA_MAT": "CO",
-      "provincia_matriculacion": "Córdoba",
-      "COD_PROVINCIA_VEH": "SE",
-      "provincia_domicilio_vehiculo": "Sevilla",
-      "recuento": 2249
+      "recuento": 2551
     },
     {
       "COD_PROVINCIA_MAT": "M",
       "provincia_matriculacion": "Madrid",
       "COD_PROVINCIA_VEH": "B",
       "provincia_domicilio_vehiculo": "Barcelona",
-      "recuento": 2240
+      "recuento": 2441
+    },
+    {
+      "COD_PROVINCIA_MAT": "CO",
+      "provincia_matriculacion": "Córdoba",
+      "COD_PROVINCIA_VEH": "SE",
+      "provincia_domicilio_vehiculo": "Sevilla",
+      "recuento": 2400
     },
     {
       "COD_PROVINCIA_MAT": "GC",
       "provincia_matriculacion": "Las Palmas",
       "COD_PROVINCIA_VEH": "TF",
       "provincia_domicilio_vehiculo": "Santa Cruz de Tenerife",
-      "recuento": 2104
-    },
-    {
-      "COD_PROVINCIA_MAT": "CA",
-      "provincia_matriculacion": "Cádiz",
-      "COD_PROVINCIA_VEH": "SE",
-      "provincia_domicilio_vehiculo": "Sevilla",
-      "recuento": 1256
+      "recuento": 2259
     },
     {
       "COD_PROVINCIA_MAT": "MU",
       "provincia_matriculacion": "Murcia",
       "COD_PROVINCIA_VEH": "A",
       "provincia_domicilio_vehiculo": "Alicante/Alacant",
-      "recuento": 1248
+      "recuento": 1376
+    },
+    {
+      "COD_PROVINCIA_MAT": "CA",
+      "provincia_matriculacion": "Cádiz",
+      "COD_PROVINCIA_VEH": "SE",
+      "provincia_domicilio_vehiculo": "Sevilla",
+      "recuento": 1362
     },
     {
       "COD_PROVINCIA_MAT": "J",
       "provincia_matriculacion": "Jaén",
       "COD_PROVINCIA_VEH": "GR",
       "provincia_domicilio_vehiculo": "Granada",
-      "recuento": 1168
-    },
-    {
-      "COD_PROVINCIA_MAT": "CO",
-      "provincia_matriculacion": "Córdoba",
-      "COD_PROVINCIA_VEH": "M",
-      "provincia_domicilio_vehiculo": "Madrid",
-      "recuento": 982
+      "recuento": 1283
     },
     {
       "COD_PROVINCIA_MAT": "M",
       "provincia_matriculacion": "Madrid",
       "COD_PROVINCIA_VEH": "IB",
       "provincia_domicilio_vehiculo": "Illes Balears",
-      "recuento": 948
+      "recuento": 1041
     },
     {
-      "COD_PROVINCIA_MAT": "B",
-      "provincia_matriculacion": "Barcelona",
+      "COD_PROVINCIA_MAT": "CO",
+      "provincia_matriculacion": "Córdoba",
       "COD_PROVINCIA_VEH": "M",
       "provincia_domicilio_vehiculo": "Madrid",
-      "recuento": 928
+      "recuento": 1016
     },
     {
       "COD_PROVINCIA_MAT": "B",
       "provincia_matriculacion": "Barcelona",
       "COD_PROVINCIA_VEH": "IB",
       "provincia_domicilio_vehiculo": "Illes Balears",
-      "recuento": 884
+      "recuento": 1004
+    },
+    {
+      "COD_PROVINCIA_MAT": "B",
+      "provincia_matriculacion": "Barcelona",
+      "COD_PROVINCIA_VEH": "M",
+      "provincia_domicilio_vehiculo": "Madrid",
+      "recuento": 962
+    },
+    {
+      "COD_PROVINCIA_MAT": "SE",
+      "provincia_matriculacion": "Sevilla",
+      "COD_PROVINCIA_VEH": "MA",
+      "provincia_domicilio_vehiculo": "Málaga",
+      "recuento": 953
     },
     {
       "COD_PROVINCIA_MAT": "PO",
       "provincia_matriculacion": "Pontevedra",
       "COD_PROVINCIA_VEH": "C",
       "provincia_domicilio_vehiculo": "A Coruña",
-      "recuento": 877
+      "recuento": 952
     },
     {
       "COD_PROVINCIA_MAT": "SE",
       "provincia_matriculacion": "Sevilla",
       "COD_PROVINCIA_VEH": "AL",
       "provincia_domicilio_vehiculo": "Almería",
-      "recuento": 862
-    },
-    {
-      "COD_PROVINCIA_MAT": "SE",
-      "provincia_matriculacion": "Sevilla",
-      "COD_PROVINCIA_VEH": "MA",
-      "provincia_domicilio_vehiculo": "Málaga",
-      "recuento": 857
+      "recuento": 932
     },
     {
       "COD_PROVINCIA_MAT": "M",
       "provincia_matriculacion": "Madrid",
       "COD_PROVINCIA_VEH": "TO",
       "provincia_domicilio_vehiculo": "Toledo",
-      "recuento": 847
+      "recuento": 917
     },
     {
       "COD_PROVINCIA_MAT": "GI",
       "provincia_matriculacion": "Girona",
       "COD_PROVINCIA_VEH": "B",
       "provincia_domicilio_vehiculo": "Barcelona",
-      "recuento": 734
+      "recuento": 782
     },
     {
       "COD_PROVINCIA_MAT": "TF",
       "provincia_matriculacion": "Santa Cruz de Tenerife",
       "COD_PROVINCIA_VEH": "GC",
       "provincia_domicilio_vehiculo": "Las Palmas",
-      "recuento": 698
-    },
-    {
-      "COD_PROVINCIA_MAT": "V",
-      "provincia_matriculacion": "Valencia/València",
-      "COD_PROVINCIA_VEH": "A",
-      "provincia_domicilio_vehiculo": "Alicante/Alacant",
-      "recuento": 694
+      "recuento": 763
     },
     {
       "COD_PROVINCIA_MAT": "M",
       "provincia_matriculacion": "Madrid",
       "COD_PROVINCIA_VEH": "V",
       "provincia_domicilio_vehiculo": "Valencia/València",
-      "recuento": 693
+      "recuento": 761
     },
     {
       "COD_PROVINCIA_MAT": "B",
       "provincia_matriculacion": "Barcelona",
       "COD_PROVINCIA_VEH": "T",
       "provincia_domicilio_vehiculo": "Tarragona",
-      "recuento": 670
+      "recuento": 741
     },
     {
-      "COD_PROVINCIA_MAT": "M",
-      "provincia_matriculacion": "Madrid",
+      "COD_PROVINCIA_MAT": "V",
+      "provincia_matriculacion": "Valencia/València",
       "COD_PROVINCIA_VEH": "A",
       "provincia_domicilio_vehiculo": "Alicante/Alacant",
-      "recuento": 551
+      "recuento": 741
     },
     {
       "COD_PROVINCIA_MAT": "CO",
       "provincia_matriculacion": "Córdoba",
       "COD_PROVINCIA_VEH": "CA",
       "provincia_domicilio_vehiculo": "Cádiz",
-      "recuento": 503
+      "recuento": 598
+    },
+    {
+      "COD_PROVINCIA_MAT": "M",
+      "provincia_matriculacion": "Madrid",
+      "COD_PROVINCIA_VEH": "A",
+      "provincia_domicilio_vehiculo": "Alicante/Alacant",
+      "recuento": 587
     },
     {
       "COD_PROVINCIA_MAT": "V",
       "provincia_matriculacion": "Valencia/València",
       "COD_PROVINCIA_VEH": "CS",
       "provincia_domicilio_vehiculo": "Castellón/Castelló",
-      "recuento": 491
+      "recuento": 528
     },
     {
       "COD_PROVINCIA_MAT": "A",
       "provincia_matriculacion": "Alicante/Alacant",
       "COD_PROVINCIA_VEH": "V",
       "provincia_domicilio_vehiculo": "Valencia/València",
-      "recuento": 455
+      "recuento": 500
     },
     {
       "COD_PROVINCIA_MAT": "M",
       "provincia_matriculacion": "Madrid",
       "COD_PROVINCIA_VEH": "GU",
       "provincia_domicilio_vehiculo": "Guadalajara",
-      "recuento": 429
+      "recuento": 457
     },
     {
       "COD_PROVINCIA_MAT": "M",
       "provincia_matriculacion": "Madrid",
       "COD_PROVINCIA_VEH": "MA",
       "provincia_domicilio_vehiculo": "Málaga",
-      "recuento": 414
+      "recuento": 445
     },
     {
       "COD_PROVINCIA_MAT": "M",
       "provincia_matriculacion": "Madrid",
       "COD_PROVINCIA_VEH": "MU",
       "provincia_domicilio_vehiculo": "Murcia",
-      "recuento": 390
+      "recuento": 416
     },
     {
       "COD_PROVINCIA_MAT": "PO",
       "provincia_matriculacion": "Pontevedra",
       "COD_PROVINCIA_VEH": "OU",
       "provincia_domicilio_vehiculo": "Ourense",
-      "recuento": 367
+      "recuento": 392
     },
     {
       "COD_PROVINCIA_MAT": "M",
       "provincia_matriculacion": "Madrid",
       "COD_PROVINCIA_VEH": "SE",
       "provincia_domicilio_vehiculo": "Sevilla",
-      "recuento": 356
+      "recuento": 383
     }
   ],
   "balance_interprovincial_por_provincia": [
     {
       "COD_PROVINCIA": "SG",
       "provincia": "Segovia",
-      "matriculaciones": 9964,
-      "salidas_interprovinciales": 9783,
-      "entradas_interprovinciales": 186,
-      "saldo_neto_entradas_menos_salidas": -9597,
-      "salidas_sobre_matriculaciones_pct": 98.1835,
-      "entradas_sobre_matriculaciones_pct": 1.8667,
-      "saldo_neto_sobre_matriculaciones_pct": -96.3167
+      "matriculaciones": 10686,
+      "salidas_interprovinciales": 10496,
+      "entradas_interprovinciales": 195,
+      "saldo_neto_entradas_menos_salidas": -10301,
+      "salidas_sobre_matriculaciones_pct": 98.222,
+      "entradas_sobre_matriculaciones_pct": 1.8248,
+      "saldo_neto_sobre_matriculaciones_pct": -96.3972
     },
     {
       "COD_PROVINCIA": "CO",
       "provincia": "Córdoba",
-      "matriculaciones": 8071,
-      "salidas_interprovinciales": 5351,
-      "entradas_interprovinciales": 784,
-      "saldo_neto_entradas_menos_salidas": -4567,
-      "salidas_sobre_matriculaciones_pct": 66.2991,
-      "entradas_sobre_matriculaciones_pct": 9.7138,
-      "saldo_neto_sobre_matriculaciones_pct": -56.5853
+      "matriculaciones": 8663,
+      "salidas_interprovinciales": 5752,
+      "entradas_interprovinciales": 866,
+      "saldo_neto_entradas_menos_salidas": -4886,
+      "salidas_sobre_matriculaciones_pct": 66.3973,
+      "entradas_sobre_matriculaciones_pct": 9.9965,
+      "saldo_neto_sobre_matriculaciones_pct": -56.4008
     },
     {
       "COD_PROVINCIA": "B",
       "provincia": "Barcelona",
-      "matriculaciones": 42586,
-      "salidas_interprovinciales": 6351,
-      "entradas_interprovinciales": 4054,
-      "saldo_neto_entradas_menos_salidas": -2297,
-      "salidas_sobre_matriculaciones_pct": 14.9134,
-      "entradas_sobre_matriculaciones_pct": 9.5196,
-      "saldo_neto_sobre_matriculaciones_pct": -5.3938
+      "matriculaciones": 46408,
+      "salidas_interprovinciales": 6863,
+      "entradas_interprovinciales": 4367,
+      "saldo_neto_entradas_menos_salidas": -2496,
+      "salidas_sobre_matriculaciones_pct": 14.7884,
+      "entradas_sobre_matriculaciones_pct": 9.41,
+      "saldo_neto_sobre_matriculaciones_pct": -5.3784
     },
     {
       "COD_PROVINCIA": "M",
       "provincia": "Madrid",
-      "matriculaciones": 28086,
-      "salidas_interprovinciales": 13312,
-      "entradas_interprovinciales": 11482,
-      "saldo_neto_entradas_menos_salidas": -1830,
-      "salidas_sobre_matriculaciones_pct": 47.3973,
-      "entradas_sobre_matriculaciones_pct": 40.8816,
-      "saldo_neto_sobre_matriculaciones_pct": -6.5157
+      "matriculaciones": 30538,
+      "salidas_interprovinciales": 14362,
+      "entradas_interprovinciales": 12343,
+      "saldo_neto_entradas_menos_salidas": -2019,
+      "salidas_sobre_matriculaciones_pct": 47.0299,
+      "entradas_sobre_matriculaciones_pct": 40.4185,
+      "saldo_neto_sobre_matriculaciones_pct": -6.6114
     },
     {
       "COD_PROVINCIA": "GC",
       "provincia": "Las Palmas",
-      "matriculaciones": 7292,
-      "salidas_interprovinciales": 2105,
-      "entradas_interprovinciales": 712,
-      "saldo_neto_entradas_menos_salidas": -1393,
-      "salidas_sobre_matriculaciones_pct": 28.8673,
-      "entradas_sobre_matriculaciones_pct": 9.7641,
-      "saldo_neto_sobre_matriculaciones_pct": -19.1031
+      "matriculaciones": 7984,
+      "salidas_interprovinciales": 2260,
+      "entradas_interprovinciales": 780,
+      "saldo_neto_entradas_menos_salidas": -1480,
+      "salidas_sobre_matriculaciones_pct": 28.3066,
+      "entradas_sobre_matriculaciones_pct": 9.7695,
+      "saldo_neto_sobre_matriculaciones_pct": -18.5371
     },
     {
       "COD_PROVINCIA": "MU",
       "provincia": "Murcia",
-      "matriculaciones": 7695,
-      "salidas_interprovinciales": 1806,
-      "entradas_interprovinciales": 964,
-      "saldo_neto_entradas_menos_salidas": -842,
-      "salidas_sobre_matriculaciones_pct": 23.4698,
-      "entradas_sobre_matriculaciones_pct": 12.5276,
-      "saldo_neto_sobre_matriculaciones_pct": -10.9422
+      "matriculaciones": 8461,
+      "salidas_interprovinciales": 1977,
+      "entradas_interprovinciales": 1035,
+      "saldo_neto_entradas_menos_salidas": -942,
+      "salidas_sobre_matriculaciones_pct": 23.366,
+      "entradas_sobre_matriculaciones_pct": 12.2326,
+      "saldo_neto_sobre_matriculaciones_pct": -11.1334
     },
     {
       "COD_PROVINCIA": "J",
       "provincia": "Jaén",
-      "matriculaciones": 3263,
-      "salidas_interprovinciales": 1481,
-      "entradas_interprovinciales": 685,
-      "saldo_neto_entradas_menos_salidas": -796,
-      "salidas_sobre_matriculaciones_pct": 45.3877,
-      "entradas_sobre_matriculaciones_pct": 20.993,
-      "saldo_neto_sobre_matriculaciones_pct": -24.3947
+      "matriculaciones": 3560,
+      "salidas_interprovinciales": 1634,
+      "entradas_interprovinciales": 737,
+      "saldo_neto_entradas_menos_salidas": -897,
+      "salidas_sobre_matriculaciones_pct": 45.8989,
+      "entradas_sobre_matriculaciones_pct": 20.7022,
+      "saldo_neto_sobre_matriculaciones_pct": -25.1966
     },
     {
       "COD_PROVINCIA": "Z",
       "provincia": "Zaragoza",
-      "matriculaciones": 4416,
-      "salidas_interprovinciales": 1123,
-      "entradas_interprovinciales": 521,
-      "saldo_neto_entradas_menos_salidas": -602,
-      "salidas_sobre_matriculaciones_pct": 25.4303,
-      "entradas_sobre_matriculaciones_pct": 11.798,
-      "saldo_neto_sobre_matriculaciones_pct": -13.6322
+      "matriculaciones": 4816,
+      "salidas_interprovinciales": 1251,
+      "entradas_interprovinciales": 565,
+      "saldo_neto_entradas_menos_salidas": -686,
+      "salidas_sobre_matriculaciones_pct": 25.9759,
+      "entradas_sobre_matriculaciones_pct": 11.7317,
+      "saldo_neto_sobre_matriculaciones_pct": -14.2442
     },
     {
       "COD_PROVINCIA": "PO",
       "provincia": "Pontevedra",
-      "matriculaciones": 4237,
-      "salidas_interprovinciales": 1459,
-      "entradas_interprovinciales": 863,
-      "saldo_neto_entradas_menos_salidas": -596,
-      "salidas_sobre_matriculaciones_pct": 34.4347,
-      "entradas_sobre_matriculaciones_pct": 20.3682,
-      "saldo_neto_sobre_matriculaciones_pct": -14.0666
+      "matriculaciones": 4527,
+      "salidas_interprovinciales": 1579,
+      "entradas_interprovinciales": 921,
+      "saldo_neto_entradas_menos_salidas": -658,
+      "salidas_sobre_matriculaciones_pct": 34.8796,
+      "entradas_sobre_matriculaciones_pct": 20.3446,
+      "saldo_neto_sobre_matriculaciones_pct": -14.535
     },
     {
       "COD_PROVINCIA": "V",
       "provincia": "Valencia/València",
-      "matriculaciones": 13507,
-      "salidas_interprovinciales": 2184,
-      "entradas_interprovinciales": 1816,
-      "saldo_neto_entradas_menos_salidas": -368,
-      "salidas_sobre_matriculaciones_pct": 16.1694,
-      "entradas_sobre_matriculaciones_pct": 13.4449,
-      "saldo_neto_sobre_matriculaciones_pct": -2.7245
+      "matriculaciones": 14675,
+      "salidas_interprovinciales": 2360,
+      "entradas_interprovinciales": 1982,
+      "saldo_neto_entradas_menos_salidas": -378,
+      "salidas_sobre_matriculaciones_pct": 16.0818,
+      "entradas_sobre_matriculaciones_pct": 13.506,
+      "saldo_neto_sobre_matriculaciones_pct": -2.5758
     },
     {
       "COD_PROVINCIA": "CA",
       "provincia": "Cádiz",
-      "matriculaciones": 11903,
-      "salidas_interprovinciales": 1815,
-      "entradas_interprovinciales": 1599,
-      "saldo_neto_entradas_menos_salidas": -216,
-      "salidas_sobre_matriculaciones_pct": 15.2483,
-      "entradas_sobre_matriculaciones_pct": 13.4336,
-      "saldo_neto_sobre_matriculaciones_pct": -1.8147
+      "matriculaciones": 12747,
+      "salidas_interprovinciales": 1961,
+      "entradas_interprovinciales": 1794,
+      "saldo_neto_entradas_menos_salidas": -167,
+      "salidas_sobre_matriculaciones_pct": 15.384,
+      "entradas_sobre_matriculaciones_pct": 14.0739,
+      "saldo_neto_sobre_matriculaciones_pct": -1.3101
     },
     {
       "COD_PROVINCIA": "AB",
       "provincia": "Albacete",
-      "matriculaciones": 1679,
-      "salidas_interprovinciales": 467,
-      "entradas_interprovinciales": 332,
-      "saldo_neto_entradas_menos_salidas": -135,
-      "salidas_sobre_matriculaciones_pct": 27.8142,
-      "entradas_sobre_matriculaciones_pct": 19.7737,
-      "saldo_neto_sobre_matriculaciones_pct": -8.0405
+      "matriculaciones": 1843,
+      "salidas_interprovinciales": 508,
+      "entradas_interprovinciales": 355,
+      "saldo_neto_entradas_menos_salidas": -153,
+      "salidas_sobre_matriculaciones_pct": 27.5638,
+      "entradas_sobre_matriculaciones_pct": 19.2621,
+      "saldo_neto_sobre_matriculaciones_pct": -8.3017
     },
     {
       "COD_PROVINCIA": "VA",
       "provincia": "Valladolid",
-      "matriculaciones": 1910,
-      "salidas_interprovinciales": 516,
-      "entradas_interprovinciales": 390,
-      "saldo_neto_entradas_menos_salidas": -126,
-      "salidas_sobre_matriculaciones_pct": 27.0157,
-      "entradas_sobre_matriculaciones_pct": 20.4188,
-      "saldo_neto_sobre_matriculaciones_pct": -6.5969
+      "matriculaciones": 2091,
+      "salidas_interprovinciales": 563,
+      "entradas_interprovinciales": 420,
+      "saldo_neto_entradas_menos_salidas": -143,
+      "salidas_sobre_matriculaciones_pct": 26.9249,
+      "entradas_sobre_matriculaciones_pct": 20.0861,
+      "saldo_neto_sobre_matriculaciones_pct": -6.8388
     },
     {
       "COD_PROVINCIA": "VI",
       "provincia": "Araba/Álava",
-      "matriculaciones": 1085,
-      "salidas_interprovinciales": 364,
-      "entradas_interprovinciales": 311,
-      "saldo_neto_entradas_menos_salidas": -53,
-      "salidas_sobre_matriculaciones_pct": 33.5484,
-      "entradas_sobre_matriculaciones_pct": 28.6636,
-      "saldo_neto_sobre_matriculaciones_pct": -4.8848
+      "matriculaciones": 1191,
+      "salidas_interprovinciales": 405,
+      "entradas_interprovinciales": 343,
+      "saldo_neto_entradas_menos_salidas": -62,
+      "salidas_sobre_matriculaciones_pct": 34.005,
+      "entradas_sobre_matriculaciones_pct": 28.7993,
+      "saldo_neto_sobre_matriculaciones_pct": -5.2057
     },
     {
       "COD_PROVINCIA": "CE",
       "provincia": "Ceuta",
-      "matriculaciones": 922,
+      "matriculaciones": 1022,
       "salidas_interprovinciales": 0,
-      "entradas_interprovinciales": 3,
-      "saldo_neto_entradas_menos_salidas": 3,
+      "entradas_interprovinciales": 4,
+      "saldo_neto_entradas_menos_salidas": 4,
       "salidas_sobre_matriculaciones_pct": 0.0,
-      "entradas_sobre_matriculaciones_pct": 0.3254,
-      "saldo_neto_sobre_matriculaciones_pct": 0.3254
+      "entradas_sobre_matriculaciones_pct": 0.3914,
+      "saldo_neto_sobre_matriculaciones_pct": 0.3914
     },
     {
       "COD_PROVINCIA": "ML",
       "provincia": "Melilla",
-      "matriculaciones": 681,
+      "matriculaciones": 755,
       "salidas_interprovinciales": 0,
-      "entradas_interprovinciales": 7,
-      "saldo_neto_entradas_menos_salidas": 7,
+      "entradas_interprovinciales": 9,
+      "saldo_neto_entradas_menos_salidas": 9,
       "salidas_sobre_matriculaciones_pct": 0.0,
-      "entradas_sobre_matriculaciones_pct": 1.0279,
-      "saldo_neto_sobre_matriculaciones_pct": 1.0279
+      "entradas_sobre_matriculaciones_pct": 1.1921,
+      "saldo_neto_sobre_matriculaciones_pct": 1.1921
     },
     {
       "COD_PROVINCIA": "BU",
       "provincia": "Burgos",
-      "matriculaciones": 834,
-      "salidas_interprovinciales": 291,
-      "entradas_interprovinciales": 386,
-      "saldo_neto_entradas_menos_salidas": 95,
-      "salidas_sobre_matriculaciones_pct": 34.8921,
-      "entradas_sobre_matriculaciones_pct": 46.283,
-      "saldo_neto_sobre_matriculaciones_pct": 11.3909
+      "matriculaciones": 880,
+      "salidas_interprovinciales": 307,
+      "entradas_interprovinciales": 411,
+      "saldo_neto_entradas_menos_salidas": 104,
+      "salidas_sobre_matriculaciones_pct": 34.8864,
+      "entradas_sobre_matriculaciones_pct": 46.7045,
+      "saldo_neto_sobre_matriculaciones_pct": 11.8182
     },
     {
       "COD_PROVINCIA": "SO",
       "provincia": "Soria",
-      "matriculaciones": 89,
-      "salidas_interprovinciales": 11,
-      "entradas_interprovinciales": 138,
-      "saldo_neto_entradas_menos_salidas": 127,
-      "salidas_sobre_matriculaciones_pct": 12.3596,
-      "entradas_sobre_matriculaciones_pct": 155.0562,
-      "saldo_neto_sobre_matriculaciones_pct": 142.6966
-    },
-    {
-      "COD_PROVINCIA": "TE",
-      "provincia": "Teruel",
-      "matriculaciones": 311,
-      "salidas_interprovinciales": 66,
-      "entradas_interprovinciales": 197,
-      "saldo_neto_entradas_menos_salidas": 131,
-      "salidas_sobre_matriculaciones_pct": 21.2219,
-      "entradas_sobre_matriculaciones_pct": 63.3441,
-      "saldo_neto_sobre_matriculaciones_pct": 42.1222
+      "matriculaciones": 100,
+      "salidas_interprovinciales": 19,
+      "entradas_interprovinciales": 147,
+      "saldo_neto_entradas_menos_salidas": 128,
+      "salidas_sobre_matriculaciones_pct": 19.0,
+      "entradas_sobre_matriculaciones_pct": 147.0,
+      "saldo_neto_sobre_matriculaciones_pct": 128.0
     },
     {
       "COD_PROVINCIA": "LU",
       "provincia": "Lugo",
-      "matriculaciones": 492,
-      "salidas_interprovinciales": 133,
-      "entradas_interprovinciales": 266,
-      "saldo_neto_entradas_menos_salidas": 133,
-      "salidas_sobre_matriculaciones_pct": 27.0325,
-      "entradas_sobre_matriculaciones_pct": 54.065,
-      "saldo_neto_sobre_matriculaciones_pct": 27.0325
+      "matriculaciones": 527,
+      "salidas_interprovinciales": 144,
+      "entradas_interprovinciales": 287,
+      "saldo_neto_entradas_menos_salidas": 143,
+      "salidas_sobre_matriculaciones_pct": 27.3245,
+      "entradas_sobre_matriculaciones_pct": 54.4592,
+      "saldo_neto_sobre_matriculaciones_pct": 27.1347
+    },
+    {
+      "COD_PROVINCIA": "TE",
+      "provincia": "Teruel",
+      "matriculaciones": 342,
+      "salidas_interprovinciales": 67,
+      "entradas_interprovinciales": 213,
+      "saldo_neto_entradas_menos_salidas": 146,
+      "salidas_sobre_matriculaciones_pct": 19.5906,
+      "entradas_sobre_matriculaciones_pct": 62.2807,
+      "saldo_neto_sobre_matriculaciones_pct": 42.6901
     },
     {
       "COD_PROVINCIA": "P",
       "provincia": "Palencia",
-      "matriculaciones": 277,
-      "salidas_interprovinciales": 113,
-      "entradas_interprovinciales": 265,
-      "saldo_neto_entradas_menos_salidas": 152,
-      "salidas_sobre_matriculaciones_pct": 40.7942,
-      "entradas_sobre_matriculaciones_pct": 95.6679,
-      "saldo_neto_sobre_matriculaciones_pct": 54.8736
+      "matriculaciones": 297,
+      "salidas_interprovinciales": 119,
+      "entradas_interprovinciales": 281,
+      "saldo_neto_entradas_menos_salidas": 162,
+      "salidas_sobre_matriculaciones_pct": 40.0673,
+      "entradas_sobre_matriculaciones_pct": 94.6128,
+      "saldo_neto_sobre_matriculaciones_pct": 54.5455
     },
     {
       "COD_PROVINCIA": "NA",
       "provincia": "Navarra",
-      "matriculaciones": 1926,
-      "salidas_interprovinciales": 422,
-      "entradas_interprovinciales": 596,
+      "matriculaciones": 2073,
+      "salidas_interprovinciales": 468,
+      "entradas_interprovinciales": 642,
       "saldo_neto_entradas_menos_salidas": 174,
-      "salidas_sobre_matriculaciones_pct": 21.9107,
-      "entradas_sobre_matriculaciones_pct": 30.945,
-      "saldo_neto_sobre_matriculaciones_pct": 9.0343
+      "salidas_sobre_matriculaciones_pct": 22.576,
+      "entradas_sobre_matriculaciones_pct": 30.9696,
+      "saldo_neto_sobre_matriculaciones_pct": 8.3936
     },
     {
       "COD_PROVINCIA": "SA",
       "provincia": "Salamanca",
-      "matriculaciones": 669,
-      "salidas_interprovinciales": 161,
-      "entradas_interprovinciales": 366,
-      "saldo_neto_entradas_menos_salidas": 205,
-      "salidas_sobre_matriculaciones_pct": 24.0658,
-      "entradas_sobre_matriculaciones_pct": 54.7085,
-      "saldo_neto_sobre_matriculaciones_pct": 30.6428
-    },
-    {
-      "COD_PROVINCIA": "H",
-      "provincia": "Huelva",
-      "matriculaciones": 2356,
-      "salidas_interprovinciales": 366,
-      "entradas_interprovinciales": 596,
-      "saldo_neto_entradas_menos_salidas": 230,
-      "salidas_sobre_matriculaciones_pct": 15.5348,
-      "entradas_sobre_matriculaciones_pct": 25.2971,
-      "saldo_neto_sobre_matriculaciones_pct": 9.7623
+      "matriculaciones": 716,
+      "salidas_interprovinciales": 176,
+      "entradas_interprovinciales": 395,
+      "saldo_neto_entradas_menos_salidas": 219,
+      "salidas_sobre_matriculaciones_pct": 24.581,
+      "entradas_sobre_matriculaciones_pct": 55.1676,
+      "saldo_neto_sobre_matriculaciones_pct": 30.5866
     },
     {
       "COD_PROVINCIA": "CC",
       "provincia": "Cáceres",
-      "matriculaciones": 863,
-      "salidas_interprovinciales": 263,
-      "entradas_interprovinciales": 501,
-      "saldo_neto_entradas_menos_salidas": 238,
-      "salidas_sobre_matriculaciones_pct": 30.4751,
-      "entradas_sobre_matriculaciones_pct": 58.0533,
-      "saldo_neto_sobre_matriculaciones_pct": 27.5782
+      "matriculaciones": 931,
+      "salidas_interprovinciales": 287,
+      "entradas_interprovinciales": 533,
+      "saldo_neto_entradas_menos_salidas": 246,
+      "salidas_sobre_matriculaciones_pct": 30.8271,
+      "entradas_sobre_matriculaciones_pct": 57.2503,
+      "saldo_neto_sobre_matriculaciones_pct": 26.4232
+    },
+    {
+      "COD_PROVINCIA": "H",
+      "provincia": "Huelva",
+      "matriculaciones": 2557,
+      "salidas_interprovinciales": 397,
+      "entradas_interprovinciales": 644,
+      "saldo_neto_entradas_menos_salidas": 247,
+      "salidas_sobre_matriculaciones_pct": 15.526,
+      "entradas_sobre_matriculaciones_pct": 25.1858,
+      "saldo_neto_sobre_matriculaciones_pct": 9.6598
     },
     {
       "COD_PROVINCIA": "O",
       "provincia": "Asturias",
-      "matriculaciones": 3788,
-      "salidas_interprovinciales": 334,
-      "entradas_interprovinciales": 589,
-      "saldo_neto_entradas_menos_salidas": 255,
-      "salidas_sobre_matriculaciones_pct": 8.8173,
-      "entradas_sobre_matriculaciones_pct": 15.5491,
-      "saldo_neto_sobre_matriculaciones_pct": 6.7318
+      "matriculaciones": 4028,
+      "salidas_interprovinciales": 354,
+      "entradas_interprovinciales": 623,
+      "saldo_neto_entradas_menos_salidas": 269,
+      "salidas_sobre_matriculaciones_pct": 8.7885,
+      "entradas_sobre_matriculaciones_pct": 15.4667,
+      "saldo_neto_sobre_matriculaciones_pct": 6.6783
     },
     {
       "COD_PROVINCIA": "LO",
       "provincia": "La Rioja",
-      "matriculaciones": 834,
-      "salidas_interprovinciales": 224,
-      "entradas_interprovinciales": 506,
-      "saldo_neto_entradas_menos_salidas": 282,
-      "salidas_sobre_matriculaciones_pct": 26.8585,
-      "entradas_sobre_matriculaciones_pct": 60.6715,
-      "saldo_neto_sobre_matriculaciones_pct": 33.8129
+      "matriculaciones": 922,
+      "salidas_interprovinciales": 248,
+      "entradas_interprovinciales": 548,
+      "saldo_neto_entradas_menos_salidas": 300,
+      "salidas_sobre_matriculaciones_pct": 26.898,
+      "entradas_sobre_matriculaciones_pct": 59.436,
+      "saldo_neto_sobre_matriculaciones_pct": 32.538
     },
     {
       "COD_PROVINCIA": "ZA",
       "provincia": "Zamora",
-      "matriculaciones": 110,
-      "salidas_interprovinciales": 27,
-      "entradas_interprovinciales": 341,
-      "saldo_neto_entradas_menos_salidas": 314,
-      "salidas_sobre_matriculaciones_pct": 24.5455,
-      "entradas_sobre_matriculaciones_pct": 310.0,
-      "saldo_neto_sobre_matriculaciones_pct": 285.4545
+      "matriculaciones": 129,
+      "salidas_interprovinciales": 34,
+      "entradas_interprovinciales": 366,
+      "saldo_neto_entradas_menos_salidas": 332,
+      "salidas_sobre_matriculaciones_pct": 26.3566,
+      "entradas_sobre_matriculaciones_pct": 283.7209,
+      "saldo_neto_sobre_matriculaciones_pct": 257.3643
     },
     {
       "COD_PROVINCIA": "AV",
       "provincia": "Ávila",
-      "matriculaciones": 47,
-      "salidas_interprovinciales": 11,
-      "entradas_interprovinciales": 325,
-      "saldo_neto_entradas_menos_salidas": 314,
-      "salidas_sobre_matriculaciones_pct": 23.4043,
-      "entradas_sobre_matriculaciones_pct": 691.4894,
-      "saldo_neto_sobre_matriculaciones_pct": 668.0851
+      "matriculaciones": 49,
+      "salidas_interprovinciales": 13,
+      "entradas_interprovinciales": 351,
+      "saldo_neto_entradas_menos_salidas": 338,
+      "salidas_sobre_matriculaciones_pct": 26.5306,
+      "entradas_sobre_matriculaciones_pct": 716.3265,
+      "saldo_neto_sobre_matriculaciones_pct": 689.7959
     },
     {
       "COD_PROVINCIA": "CR",
       "provincia": "Ciudad Real",
-      "matriculaciones": 718,
-      "salidas_interprovinciales": 131,
-      "entradas_interprovinciales": 449,
-      "saldo_neto_entradas_menos_salidas": 318,
-      "salidas_sobre_matriculaciones_pct": 18.2451,
-      "entradas_sobre_matriculaciones_pct": 62.5348,
-      "saldo_neto_sobre_matriculaciones_pct": 44.2897
+      "matriculaciones": 787,
+      "salidas_interprovinciales": 147,
+      "entradas_interprovinciales": 488,
+      "saldo_neto_entradas_menos_salidas": 341,
+      "salidas_sobre_matriculaciones_pct": 18.6785,
+      "entradas_sobre_matriculaciones_pct": 62.0076,
+      "saldo_neto_sobre_matriculaciones_pct": 43.3291
     },
     {
       "COD_PROVINCIA": "CU",
       "provincia": "Cuenca",
-      "matriculaciones": 144,
-      "salidas_interprovinciales": 14,
-      "entradas_interprovinciales": 380,
-      "saldo_neto_entradas_menos_salidas": 366,
-      "salidas_sobre_matriculaciones_pct": 9.7222,
-      "entradas_sobre_matriculaciones_pct": 263.8889,
-      "saldo_neto_sobre_matriculaciones_pct": 254.1667
+      "matriculaciones": 157,
+      "salidas_interprovinciales": 18,
+      "entradas_interprovinciales": 410,
+      "saldo_neto_entradas_menos_salidas": 392,
+      "salidas_sobre_matriculaciones_pct": 11.465,
+      "entradas_sobre_matriculaciones_pct": 261.1465,
+      "saldo_neto_sobre_matriculaciones_pct": 249.6815
     },
     {
       "COD_PROVINCIA": "LE",
       "provincia": "León",
-      "matriculaciones": 1094,
-      "salidas_interprovinciales": 176,
-      "entradas_interprovinciales": 563,
-      "saldo_neto_entradas_menos_salidas": 387,
-      "salidas_sobre_matriculaciones_pct": 16.0878,
-      "entradas_sobre_matriculaciones_pct": 51.4625,
-      "saldo_neto_sobre_matriculaciones_pct": 35.3748
+      "matriculaciones": 1166,
+      "salidas_interprovinciales": 190,
+      "entradas_interprovinciales": 601,
+      "saldo_neto_entradas_menos_salidas": 411,
+      "salidas_sobre_matriculaciones_pct": 16.295,
+      "entradas_sobre_matriculaciones_pct": 51.5437,
+      "saldo_neto_sobre_matriculaciones_pct": 35.2487
     },
     {
       "COD_PROVINCIA": "GU",
       "provincia": "Guadalajara",
-      "matriculaciones": 633,
-      "salidas_interprovinciales": 200,
-      "entradas_interprovinciales": 602,
-      "saldo_neto_entradas_menos_salidas": 402,
-      "salidas_sobre_matriculaciones_pct": 31.5956,
-      "entradas_sobre_matriculaciones_pct": 95.1027,
-      "saldo_neto_sobre_matriculaciones_pct": 63.5071
-    },
-    {
-      "COD_PROVINCIA": "HU",
-      "provincia": "Huesca",
-      "matriculaciones": 218,
-      "salidas_interprovinciales": 38,
-      "entradas_interprovinciales": 464,
-      "saldo_neto_entradas_menos_salidas": 426,
-      "salidas_sobre_matriculaciones_pct": 17.4312,
-      "entradas_sobre_matriculaciones_pct": 212.844,
-      "saldo_neto_sobre_matriculaciones_pct": 195.4128
+      "matriculaciones": 690,
+      "salidas_interprovinciales": 222,
+      "entradas_interprovinciales": 642,
+      "saldo_neto_entradas_menos_salidas": 420,
+      "salidas_sobre_matriculaciones_pct": 32.1739,
+      "entradas_sobre_matriculaciones_pct": 93.0435,
+      "saldo_neto_sobre_matriculaciones_pct": 60.8696
     },
     {
       "COD_PROVINCIA": "L",
       "provincia": "Lleida",
-      "matriculaciones": 1314,
-      "salidas_interprovinciales": 223,
-      "entradas_interprovinciales": 654,
-      "saldo_neto_entradas_menos_salidas": 431,
-      "salidas_sobre_matriculaciones_pct": 16.9711,
-      "entradas_sobre_matriculaciones_pct": 49.7717,
-      "saldo_neto_sobre_matriculaciones_pct": 32.8006
+      "matriculaciones": 1400,
+      "salidas_interprovinciales": 236,
+      "entradas_interprovinciales": 704,
+      "saldo_neto_entradas_menos_salidas": 468,
+      "salidas_sobre_matriculaciones_pct": 16.8571,
+      "entradas_sobre_matriculaciones_pct": 50.2857,
+      "saldo_neto_sobre_matriculaciones_pct": 33.4286
+    },
+    {
+      "COD_PROVINCIA": "HU",
+      "provincia": "Huesca",
+      "matriculaciones": 245,
+      "salidas_interprovinciales": 42,
+      "entradas_interprovinciales": 513,
+      "saldo_neto_entradas_menos_salidas": 471,
+      "salidas_sobre_matriculaciones_pct": 17.1429,
+      "entradas_sobre_matriculaciones_pct": 209.3878,
+      "saldo_neto_sobre_matriculaciones_pct": 192.2449
     },
     {
       "COD_PROVINCIA": "SS",
       "provincia": "Gipuzkoa",
-      "matriculaciones": 2836,
-      "salidas_interprovinciales": 161,
-      "entradas_interprovinciales": 616,
-      "saldo_neto_entradas_menos_salidas": 455,
-      "salidas_sobre_matriculaciones_pct": 5.677,
-      "entradas_sobre_matriculaciones_pct": 21.7207,
-      "saldo_neto_sobre_matriculaciones_pct": 16.0437
+      "matriculaciones": 3035,
+      "salidas_interprovinciales": 173,
+      "entradas_interprovinciales": 663,
+      "saldo_neto_entradas_menos_salidas": 490,
+      "salidas_sobre_matriculaciones_pct": 5.7002,
+      "entradas_sobre_matriculaciones_pct": 21.8451,
+      "saldo_neto_sobre_matriculaciones_pct": 16.145
     },
     {
       "COD_PROVINCIA": "T",
       "provincia": "Tarragona",
-      "matriculaciones": 4532,
-      "salidas_interprovinciales": 685,
-      "entradas_interprovinciales": 1142,
-      "saldo_neto_entradas_menos_salidas": 457,
-      "salidas_sobre_matriculaciones_pct": 15.1147,
-      "entradas_sobre_matriculaciones_pct": 25.1986,
-      "saldo_neto_sobre_matriculaciones_pct": 10.0838
+      "matriculaciones": 4869,
+      "salidas_interprovinciales": 733,
+      "entradas_interprovinciales": 1246,
+      "saldo_neto_entradas_menos_salidas": 513,
+      "salidas_sobre_matriculaciones_pct": 15.0544,
+      "entradas_sobre_matriculaciones_pct": 25.5905,
+      "saldo_neto_sobre_matriculaciones_pct": 10.536
     },
     {
       "COD_PROVINCIA": "BA",
       "provincia": "Badajoz",
-      "matriculaciones": 1714,
-      "salidas_interprovinciales": 263,
-      "entradas_interprovinciales": 743,
-      "saldo_neto_entradas_menos_salidas": 480,
-      "salidas_sobre_matriculaciones_pct": 15.3442,
-      "entradas_sobre_matriculaciones_pct": 43.3489,
-      "saldo_neto_sobre_matriculaciones_pct": 28.0047
+      "matriculaciones": 1846,
+      "salidas_interprovinciales": 277,
+      "entradas_interprovinciales": 824,
+      "saldo_neto_entradas_menos_salidas": 547,
+      "salidas_sobre_matriculaciones_pct": 15.0054,
+      "entradas_sobre_matriculaciones_pct": 44.6371,
+      "saldo_neto_sobre_matriculaciones_pct": 29.6316
     },
     {
       "COD_PROVINCIA": "BI",
       "provincia": "Bizkaia",
-      "matriculaciones": 3348,
-      "salidas_interprovinciales": 458,
-      "entradas_interprovinciales": 991,
-      "saldo_neto_entradas_menos_salidas": 533,
-      "salidas_sobre_matriculaciones_pct": 13.6798,
-      "entradas_sobre_matriculaciones_pct": 29.5998,
-      "saldo_neto_sobre_matriculaciones_pct": 15.92
+      "matriculaciones": 3592,
+      "salidas_interprovinciales": 497,
+      "entradas_interprovinciales": 1049,
+      "saldo_neto_entradas_menos_salidas": 552,
+      "salidas_sobre_matriculaciones_pct": 13.8363,
+      "entradas_sobre_matriculaciones_pct": 29.2038,
+      "saldo_neto_sobre_matriculaciones_pct": 15.3675
     },
     {
       "COD_PROVINCIA": "OU",
       "provincia": "Ourense",
-      "matriculaciones": 302,
-      "salidas_interprovinciales": 39,
-      "entradas_interprovinciales": 603,
-      "saldo_neto_entradas_menos_salidas": 564,
-      "salidas_sobre_matriculaciones_pct": 12.9139,
-      "entradas_sobre_matriculaciones_pct": 199.6689,
-      "saldo_neto_sobre_matriculaciones_pct": 186.755
+      "matriculaciones": 326,
+      "salidas_interprovinciales": 48,
+      "entradas_interprovinciales": 648,
+      "saldo_neto_entradas_menos_salidas": 600,
+      "salidas_sobre_matriculaciones_pct": 14.7239,
+      "entradas_sobre_matriculaciones_pct": 198.773,
+      "saldo_neto_sobre_matriculaciones_pct": 184.0491
     },
     {
       "COD_PROVINCIA": "S",
       "provincia": "Cantabria",
-      "matriculaciones": 2476,
-      "salidas_interprovinciales": 237,
-      "entradas_interprovinciales": 824,
-      "saldo_neto_entradas_menos_salidas": 587,
-      "salidas_sobre_matriculaciones_pct": 9.5719,
-      "entradas_sobre_matriculaciones_pct": 33.2795,
-      "saldo_neto_sobre_matriculaciones_pct": 23.7076
+      "matriculaciones": 2644,
+      "salidas_interprovinciales": 255,
+      "entradas_interprovinciales": 869,
+      "saldo_neto_entradas_menos_salidas": 614,
+      "salidas_sobre_matriculaciones_pct": 9.6445,
+      "entradas_sobre_matriculaciones_pct": 32.8669,
+      "saldo_neto_sobre_matriculaciones_pct": 23.2224
     },
     {
       "COD_PROVINCIA": "MA",
       "provincia": "Málaga",
-      "matriculaciones": 16100,
-      "salidas_interprovinciales": 1347,
-      "entradas_interprovinciales": 2138,
-      "saldo_neto_entradas_menos_salidas": 791,
-      "salidas_sobre_matriculaciones_pct": 8.3665,
-      "entradas_sobre_matriculaciones_pct": 13.2795,
-      "saldo_neto_sobre_matriculaciones_pct": 4.913
+      "matriculaciones": 17260,
+      "salidas_interprovinciales": 1456,
+      "entradas_interprovinciales": 2342,
+      "saldo_neto_entradas_menos_salidas": 886,
+      "salidas_sobre_matriculaciones_pct": 8.4357,
+      "entradas_sobre_matriculaciones_pct": 13.5689,
+      "saldo_neto_sobre_matriculaciones_pct": 5.1333
     },
     {
       "COD_PROVINCIA": "CS",
       "provincia": "Castellón/Castelló",
-      "matriculaciones": 1757,
-      "salidas_interprovinciales": 153,
-      "entradas_interprovinciales": 1001,
-      "saldo_neto_entradas_menos_salidas": 848,
-      "salidas_sobre_matriculaciones_pct": 8.708,
-      "entradas_sobre_matriculaciones_pct": 56.9721,
-      "saldo_neto_sobre_matriculaciones_pct": 48.2641
+      "matriculaciones": 1902,
+      "salidas_interprovinciales": 162,
+      "entradas_interprovinciales": 1082,
+      "saldo_neto_entradas_menos_salidas": 920,
+      "salidas_sobre_matriculaciones_pct": 8.5174,
+      "entradas_sobre_matriculaciones_pct": 56.8875,
+      "saldo_neto_sobre_matriculaciones_pct": 48.3701
     },
     {
       "COD_PROVINCIA": "TO",
       "provincia": "Toledo",
-      "matriculaciones": 1165,
-      "salidas_interprovinciales": 415,
-      "entradas_interprovinciales": 1273,
-      "saldo_neto_entradas_menos_salidas": 858,
-      "salidas_sobre_matriculaciones_pct": 35.6223,
-      "entradas_sobre_matriculaciones_pct": 109.2704,
-      "saldo_neto_sobre_matriculaciones_pct": 73.6481
+      "matriculaciones": 1244,
+      "salidas_interprovinciales": 457,
+      "entradas_interprovinciales": 1379,
+      "saldo_neto_entradas_menos_salidas": 922,
+      "salidas_sobre_matriculaciones_pct": 36.7363,
+      "entradas_sobre_matriculaciones_pct": 110.8521,
+      "saldo_neto_sobre_matriculaciones_pct": 74.1158
     },
     {
       "COD_PROVINCIA": "C",
       "provincia": "A Coruña",
-      "matriculaciones": 1694,
-      "salidas_interprovinciales": 311,
-      "entradas_interprovinciales": 1381,
-      "saldo_neto_entradas_menos_salidas": 1070,
-      "salidas_sobre_matriculaciones_pct": 18.3589,
-      "entradas_sobre_matriculaciones_pct": 81.523,
-      "saldo_neto_sobre_matriculaciones_pct": 63.1641
-    },
-    {
-      "COD_PROVINCIA": "AL",
-      "provincia": "Almería",
-      "matriculaciones": 2133,
-      "salidas_interprovinciales": 163,
-      "entradas_interprovinciales": 1585,
-      "saldo_neto_entradas_menos_salidas": 1422,
-      "salidas_sobre_matriculaciones_pct": 7.6418,
-      "entradas_sobre_matriculaciones_pct": 74.3085,
-      "saldo_neto_sobre_matriculaciones_pct": 66.6667
+      "matriculaciones": 1808,
+      "salidas_interprovinciales": 326,
+      "entradas_interprovinciales": 1500,
+      "saldo_neto_entradas_menos_salidas": 1174,
+      "salidas_sobre_matriculaciones_pct": 18.031,
+      "entradas_sobre_matriculaciones_pct": 82.9646,
+      "saldo_neto_sobre_matriculaciones_pct": 64.9336
     },
     {
       "COD_PROVINCIA": "TF",
       "provincia": "Santa Cruz de Tenerife",
-      "matriculaciones": 5242,
-      "salidas_interprovinciales": 698,
-      "entradas_interprovinciales": 2122,
-      "saldo_neto_entradas_menos_salidas": 1424,
-      "salidas_sobre_matriculaciones_pct": 13.3155,
-      "entradas_sobre_matriculaciones_pct": 40.4807,
-      "saldo_neto_sobre_matriculaciones_pct": 27.1652
+      "matriculaciones": 5708,
+      "salidas_interprovinciales": 763,
+      "entradas_interprovinciales": 2279,
+      "saldo_neto_entradas_menos_salidas": 1516,
+      "salidas_sobre_matriculaciones_pct": 13.3672,
+      "entradas_sobre_matriculaciones_pct": 39.9264,
+      "saldo_neto_sobre_matriculaciones_pct": 26.5592
+    },
+    {
+      "COD_PROVINCIA": "AL",
+      "provincia": "Almería",
+      "matriculaciones": 2315,
+      "salidas_interprovinciales": 174,
+      "entradas_interprovinciales": 1718,
+      "saldo_neto_entradas_menos_salidas": 1544,
+      "salidas_sobre_matriculaciones_pct": 7.5162,
+      "entradas_sobre_matriculaciones_pct": 74.2117,
+      "saldo_neto_sobre_matriculaciones_pct": 66.6955
     },
     {
       "COD_PROVINCIA": "GR",
       "provincia": "Granada",
-      "matriculaciones": 4684,
-      "salidas_interprovinciales": 800,
-      "entradas_interprovinciales": 2264,
-      "saldo_neto_entradas_menos_salidas": 1464,
-      "salidas_sobre_matriculaciones_pct": 17.0794,
-      "entradas_sobre_matriculaciones_pct": 48.3348,
-      "saldo_neto_sobre_matriculaciones_pct": 31.2553
+      "matriculaciones": 5075,
+      "salidas_interprovinciales": 873,
+      "entradas_interprovinciales": 2469,
+      "saldo_neto_entradas_menos_salidas": 1596,
+      "salidas_sobre_matriculaciones_pct": 17.202,
+      "entradas_sobre_matriculaciones_pct": 48.6502,
+      "saldo_neto_sobre_matriculaciones_pct": 31.4483
     },
     {
       "COD_PROVINCIA": "SE",
       "provincia": "Sevilla",
-      "matriculaciones": 8451,
-      "salidas_interprovinciales": 3030,
-      "entradas_interprovinciales": 4572,
-      "saldo_neto_entradas_menos_salidas": 1542,
-      "salidas_sobre_matriculaciones_pct": 35.8537,
-      "entradas_sobre_matriculaciones_pct": 54.1001,
-      "saldo_neto_sobre_matriculaciones_pct": 18.2464
+      "matriculaciones": 9188,
+      "salidas_interprovinciales": 3302,
+      "entradas_interprovinciales": 4930,
+      "saldo_neto_entradas_menos_salidas": 1628,
+      "salidas_sobre_matriculaciones_pct": 35.9382,
+      "entradas_sobre_matriculaciones_pct": 53.6569,
+      "saldo_neto_sobre_matriculaciones_pct": 17.7188
     },
     {
       "COD_PROVINCIA": "A",
       "provincia": "Alicante/Alacant",
-      "matriculaciones": 10420,
-      "salidas_interprovinciales": 1142,
-      "entradas_interprovinciales": 2864,
-      "saldo_neto_entradas_menos_salidas": 1722,
-      "salidas_sobre_matriculaciones_pct": 10.9597,
-      "entradas_sobre_matriculaciones_pct": 27.4856,
-      "saldo_neto_sobre_matriculaciones_pct": 16.5259
+      "matriculaciones": 11407,
+      "salidas_interprovinciales": 1249,
+      "entradas_interprovinciales": 3105,
+      "saldo_neto_entradas_menos_salidas": 1856,
+      "salidas_sobre_matriculaciones_pct": 10.9494,
+      "entradas_sobre_matriculaciones_pct": 27.2201,
+      "saldo_neto_sobre_matriculaciones_pct": 16.2707
     },
     {
       "COD_PROVINCIA": "GI",
       "provincia": "Girona",
-      "matriculaciones": 4187,
-      "salidas_interprovinciales": 833,
-      "entradas_interprovinciales": 2863,
-      "saldo_neto_entradas_menos_salidas": 2030,
-      "salidas_sobre_matriculaciones_pct": 19.8949,
-      "entradas_sobre_matriculaciones_pct": 68.3783,
-      "saldo_neto_sobre_matriculaciones_pct": 48.4834
+      "matriculaciones": 4463,
+      "salidas_interprovinciales": 891,
+      "entradas_interprovinciales": 3044,
+      "saldo_neto_entradas_menos_salidas": 2153,
+      "salidas_sobre_matriculaciones_pct": 19.9641,
+      "entradas_sobre_matriculaciones_pct": 68.2052,
+      "saldo_neto_sobre_matriculaciones_pct": 48.2411
     },
     {
       "COD_PROVINCIA": "IB",
       "provincia": "Illes Balears",
-      "matriculaciones": 9563,
-      "salidas_interprovinciales": 274,
-      "entradas_interprovinciales": 2455,
-      "saldo_neto_entradas_menos_salidas": 2181,
-      "salidas_sobre_matriculaciones_pct": 2.8652,
-      "entradas_sobre_matriculaciones_pct": 25.6719,
-      "saldo_neto_sobre_matriculaciones_pct": 22.8067
+      "matriculaciones": 10171,
+      "salidas_interprovinciales": 284,
+      "entradas_interprovinciales": 2717,
+      "saldo_neto_entradas_menos_salidas": 2433,
+      "salidas_sobre_matriculaciones_pct": 2.7923,
+      "entradas_sobre_matriculaciones_pct": 26.7132,
+      "saldo_neto_sobre_matriculaciones_pct": 23.921
     }
   ],
   "provincias_mayor_saldo_positivo": [
     {
       "COD_PROVINCIA": "IB",
       "provincia": "Illes Balears",
-      "matriculaciones": 9563,
-      "salidas_interprovinciales": 274,
-      "entradas_interprovinciales": 2455,
-      "saldo_neto_entradas_menos_salidas": 2181,
-      "salidas_sobre_matriculaciones_pct": 2.8652,
-      "entradas_sobre_matriculaciones_pct": 25.6719,
-      "saldo_neto_sobre_matriculaciones_pct": 22.8067
+      "matriculaciones": 10171,
+      "salidas_interprovinciales": 284,
+      "entradas_interprovinciales": 2717,
+      "saldo_neto_entradas_menos_salidas": 2433,
+      "salidas_sobre_matriculaciones_pct": 2.7923,
+      "entradas_sobre_matriculaciones_pct": 26.7132,
+      "saldo_neto_sobre_matriculaciones_pct": 23.921
     },
     {
       "COD_PROVINCIA": "GI",
       "provincia": "Girona",
-      "matriculaciones": 4187,
-      "salidas_interprovinciales": 833,
-      "entradas_interprovinciales": 2863,
-      "saldo_neto_entradas_menos_salidas": 2030,
-      "salidas_sobre_matriculaciones_pct": 19.8949,
-      "entradas_sobre_matriculaciones_pct": 68.3783,
-      "saldo_neto_sobre_matriculaciones_pct": 48.4834
+      "matriculaciones": 4463,
+      "salidas_interprovinciales": 891,
+      "entradas_interprovinciales": 3044,
+      "saldo_neto_entradas_menos_salidas": 2153,
+      "salidas_sobre_matriculaciones_pct": 19.9641,
+      "entradas_sobre_matriculaciones_pct": 68.2052,
+      "saldo_neto_sobre_matriculaciones_pct": 48.2411
     },
     {
       "COD_PROVINCIA": "A",
       "provincia": "Alicante/Alacant",
-      "matriculaciones": 10420,
-      "salidas_interprovinciales": 1142,
-      "entradas_interprovinciales": 2864,
-      "saldo_neto_entradas_menos_salidas": 1722,
-      "salidas_sobre_matriculaciones_pct": 10.9597,
-      "entradas_sobre_matriculaciones_pct": 27.4856,
-      "saldo_neto_sobre_matriculaciones_pct": 16.5259
+      "matriculaciones": 11407,
+      "salidas_interprovinciales": 1249,
+      "entradas_interprovinciales": 3105,
+      "saldo_neto_entradas_menos_salidas": 1856,
+      "salidas_sobre_matriculaciones_pct": 10.9494,
+      "entradas_sobre_matriculaciones_pct": 27.2201,
+      "saldo_neto_sobre_matriculaciones_pct": 16.2707
     },
     {
       "COD_PROVINCIA": "SE",
       "provincia": "Sevilla",
-      "matriculaciones": 8451,
-      "salidas_interprovinciales": 3030,
-      "entradas_interprovinciales": 4572,
-      "saldo_neto_entradas_menos_salidas": 1542,
-      "salidas_sobre_matriculaciones_pct": 35.8537,
-      "entradas_sobre_matriculaciones_pct": 54.1001,
-      "saldo_neto_sobre_matriculaciones_pct": 18.2464
+      "matriculaciones": 9188,
+      "salidas_interprovinciales": 3302,
+      "entradas_interprovinciales": 4930,
+      "saldo_neto_entradas_menos_salidas": 1628,
+      "salidas_sobre_matriculaciones_pct": 35.9382,
+      "entradas_sobre_matriculaciones_pct": 53.6569,
+      "saldo_neto_sobre_matriculaciones_pct": 17.7188
     },
     {
       "COD_PROVINCIA": "GR",
       "provincia": "Granada",
-      "matriculaciones": 4684,
-      "salidas_interprovinciales": 800,
-      "entradas_interprovinciales": 2264,
-      "saldo_neto_entradas_menos_salidas": 1464,
-      "salidas_sobre_matriculaciones_pct": 17.0794,
-      "entradas_sobre_matriculaciones_pct": 48.3348,
-      "saldo_neto_sobre_matriculaciones_pct": 31.2553
-    },
-    {
-      "COD_PROVINCIA": "TF",
-      "provincia": "Santa Cruz de Tenerife",
-      "matriculaciones": 5242,
-      "salidas_interprovinciales": 698,
-      "entradas_interprovinciales": 2122,
-      "saldo_neto_entradas_menos_salidas": 1424,
-      "salidas_sobre_matriculaciones_pct": 13.3155,
-      "entradas_sobre_matriculaciones_pct": 40.4807,
-      "saldo_neto_sobre_matriculaciones_pct": 27.1652
+      "matriculaciones": 5075,
+      "salidas_interprovinciales": 873,
+      "entradas_interprovinciales": 2469,
+      "saldo_neto_entradas_menos_salidas": 1596,
+      "salidas_sobre_matriculaciones_pct": 17.202,
+      "entradas_sobre_matriculaciones_pct": 48.6502,
+      "saldo_neto_sobre_matriculaciones_pct": 31.4483
     },
     {
       "COD_PROVINCIA": "AL",
       "provincia": "Almería",
-      "matriculaciones": 2133,
-      "salidas_interprovinciales": 163,
-      "entradas_interprovinciales": 1585,
-      "saldo_neto_entradas_menos_salidas": 1422,
-      "salidas_sobre_matriculaciones_pct": 7.6418,
-      "entradas_sobre_matriculaciones_pct": 74.3085,
-      "saldo_neto_sobre_matriculaciones_pct": 66.6667
+      "matriculaciones": 2315,
+      "salidas_interprovinciales": 174,
+      "entradas_interprovinciales": 1718,
+      "saldo_neto_entradas_menos_salidas": 1544,
+      "salidas_sobre_matriculaciones_pct": 7.5162,
+      "entradas_sobre_matriculaciones_pct": 74.2117,
+      "saldo_neto_sobre_matriculaciones_pct": 66.6955
+    },
+    {
+      "COD_PROVINCIA": "TF",
+      "provincia": "Santa Cruz de Tenerife",
+      "matriculaciones": 5708,
+      "salidas_interprovinciales": 763,
+      "entradas_interprovinciales": 2279,
+      "saldo_neto_entradas_menos_salidas": 1516,
+      "salidas_sobre_matriculaciones_pct": 13.3672,
+      "entradas_sobre_matriculaciones_pct": 39.9264,
+      "saldo_neto_sobre_matriculaciones_pct": 26.5592
     },
     {
       "COD_PROVINCIA": "C",
       "provincia": "A Coruña",
-      "matriculaciones": 1694,
-      "salidas_interprovinciales": 311,
-      "entradas_interprovinciales": 1381,
-      "saldo_neto_entradas_menos_salidas": 1070,
-      "salidas_sobre_matriculaciones_pct": 18.3589,
-      "entradas_sobre_matriculaciones_pct": 81.523,
-      "saldo_neto_sobre_matriculaciones_pct": 63.1641
+      "matriculaciones": 1808,
+      "salidas_interprovinciales": 326,
+      "entradas_interprovinciales": 1500,
+      "saldo_neto_entradas_menos_salidas": 1174,
+      "salidas_sobre_matriculaciones_pct": 18.031,
+      "entradas_sobre_matriculaciones_pct": 82.9646,
+      "saldo_neto_sobre_matriculaciones_pct": 64.9336
     },
     {
       "COD_PROVINCIA": "TO",
       "provincia": "Toledo",
-      "matriculaciones": 1165,
-      "salidas_interprovinciales": 415,
-      "entradas_interprovinciales": 1273,
-      "saldo_neto_entradas_menos_salidas": 858,
-      "salidas_sobre_matriculaciones_pct": 35.6223,
-      "entradas_sobre_matriculaciones_pct": 109.2704,
-      "saldo_neto_sobre_matriculaciones_pct": 73.6481
+      "matriculaciones": 1244,
+      "salidas_interprovinciales": 457,
+      "entradas_interprovinciales": 1379,
+      "saldo_neto_entradas_menos_salidas": 922,
+      "salidas_sobre_matriculaciones_pct": 36.7363,
+      "entradas_sobre_matriculaciones_pct": 110.8521,
+      "saldo_neto_sobre_matriculaciones_pct": 74.1158
     },
     {
       "COD_PROVINCIA": "CS",
       "provincia": "Castellón/Castelló",
-      "matriculaciones": 1757,
-      "salidas_interprovinciales": 153,
-      "entradas_interprovinciales": 1001,
-      "saldo_neto_entradas_menos_salidas": 848,
-      "salidas_sobre_matriculaciones_pct": 8.708,
-      "entradas_sobre_matriculaciones_pct": 56.9721,
-      "saldo_neto_sobre_matriculaciones_pct": 48.2641
+      "matriculaciones": 1902,
+      "salidas_interprovinciales": 162,
+      "entradas_interprovinciales": 1082,
+      "saldo_neto_entradas_menos_salidas": 920,
+      "salidas_sobre_matriculaciones_pct": 8.5174,
+      "entradas_sobre_matriculaciones_pct": 56.8875,
+      "saldo_neto_sobre_matriculaciones_pct": 48.3701
     }
   ],
   "provincias_mayor_saldo_negativo": [
     {
       "COD_PROVINCIA": "SG",
       "provincia": "Segovia",
-      "matriculaciones": 9964,
-      "salidas_interprovinciales": 9783,
-      "entradas_interprovinciales": 186,
-      "saldo_neto_entradas_menos_salidas": -9597,
-      "salidas_sobre_matriculaciones_pct": 98.1835,
-      "entradas_sobre_matriculaciones_pct": 1.8667,
-      "saldo_neto_sobre_matriculaciones_pct": -96.3167
+      "matriculaciones": 10686,
+      "salidas_interprovinciales": 10496,
+      "entradas_interprovinciales": 195,
+      "saldo_neto_entradas_menos_salidas": -10301,
+      "salidas_sobre_matriculaciones_pct": 98.222,
+      "entradas_sobre_matriculaciones_pct": 1.8248,
+      "saldo_neto_sobre_matriculaciones_pct": -96.3972
     },
     {
       "COD_PROVINCIA": "CO",
       "provincia": "Córdoba",
-      "matriculaciones": 8071,
-      "salidas_interprovinciales": 5351,
-      "entradas_interprovinciales": 784,
-      "saldo_neto_entradas_menos_salidas": -4567,
-      "salidas_sobre_matriculaciones_pct": 66.2991,
-      "entradas_sobre_matriculaciones_pct": 9.7138,
-      "saldo_neto_sobre_matriculaciones_pct": -56.5853
+      "matriculaciones": 8663,
+      "salidas_interprovinciales": 5752,
+      "entradas_interprovinciales": 866,
+      "saldo_neto_entradas_menos_salidas": -4886,
+      "salidas_sobre_matriculaciones_pct": 66.3973,
+      "entradas_sobre_matriculaciones_pct": 9.9965,
+      "saldo_neto_sobre_matriculaciones_pct": -56.4008
     },
     {
       "COD_PROVINCIA": "B",
       "provincia": "Barcelona",
-      "matriculaciones": 42586,
-      "salidas_interprovinciales": 6351,
-      "entradas_interprovinciales": 4054,
-      "saldo_neto_entradas_menos_salidas": -2297,
-      "salidas_sobre_matriculaciones_pct": 14.9134,
-      "entradas_sobre_matriculaciones_pct": 9.5196,
-      "saldo_neto_sobre_matriculaciones_pct": -5.3938
+      "matriculaciones": 46408,
+      "salidas_interprovinciales": 6863,
+      "entradas_interprovinciales": 4367,
+      "saldo_neto_entradas_menos_salidas": -2496,
+      "salidas_sobre_matriculaciones_pct": 14.7884,
+      "entradas_sobre_matriculaciones_pct": 9.41,
+      "saldo_neto_sobre_matriculaciones_pct": -5.3784
     },
     {
       "COD_PROVINCIA": "M",
       "provincia": "Madrid",
-      "matriculaciones": 28086,
-      "salidas_interprovinciales": 13312,
-      "entradas_interprovinciales": 11482,
-      "saldo_neto_entradas_menos_salidas": -1830,
-      "salidas_sobre_matriculaciones_pct": 47.3973,
-      "entradas_sobre_matriculaciones_pct": 40.8816,
-      "saldo_neto_sobre_matriculaciones_pct": -6.5157
+      "matriculaciones": 30538,
+      "salidas_interprovinciales": 14362,
+      "entradas_interprovinciales": 12343,
+      "saldo_neto_entradas_menos_salidas": -2019,
+      "salidas_sobre_matriculaciones_pct": 47.0299,
+      "entradas_sobre_matriculaciones_pct": 40.4185,
+      "saldo_neto_sobre_matriculaciones_pct": -6.6114
     },
     {
       "COD_PROVINCIA": "GC",
       "provincia": "Las Palmas",
-      "matriculaciones": 7292,
-      "salidas_interprovinciales": 2105,
-      "entradas_interprovinciales": 712,
-      "saldo_neto_entradas_menos_salidas": -1393,
-      "salidas_sobre_matriculaciones_pct": 28.8673,
-      "entradas_sobre_matriculaciones_pct": 9.7641,
-      "saldo_neto_sobre_matriculaciones_pct": -19.1031
+      "matriculaciones": 7984,
+      "salidas_interprovinciales": 2260,
+      "entradas_interprovinciales": 780,
+      "saldo_neto_entradas_menos_salidas": -1480,
+      "salidas_sobre_matriculaciones_pct": 28.3066,
+      "entradas_sobre_matriculaciones_pct": 9.7695,
+      "saldo_neto_sobre_matriculaciones_pct": -18.5371
     },
     {
       "COD_PROVINCIA": "MU",
       "provincia": "Murcia",
-      "matriculaciones": 7695,
-      "salidas_interprovinciales": 1806,
-      "entradas_interprovinciales": 964,
-      "saldo_neto_entradas_menos_salidas": -842,
-      "salidas_sobre_matriculaciones_pct": 23.4698,
-      "entradas_sobre_matriculaciones_pct": 12.5276,
-      "saldo_neto_sobre_matriculaciones_pct": -10.9422
+      "matriculaciones": 8461,
+      "salidas_interprovinciales": 1977,
+      "entradas_interprovinciales": 1035,
+      "saldo_neto_entradas_menos_salidas": -942,
+      "salidas_sobre_matriculaciones_pct": 23.366,
+      "entradas_sobre_matriculaciones_pct": 12.2326,
+      "saldo_neto_sobre_matriculaciones_pct": -11.1334
     },
     {
       "COD_PROVINCIA": "J",
       "provincia": "Jaén",
-      "matriculaciones": 3263,
-      "salidas_interprovinciales": 1481,
-      "entradas_interprovinciales": 685,
-      "saldo_neto_entradas_menos_salidas": -796,
-      "salidas_sobre_matriculaciones_pct": 45.3877,
-      "entradas_sobre_matriculaciones_pct": 20.993,
-      "saldo_neto_sobre_matriculaciones_pct": -24.3947
+      "matriculaciones": 3560,
+      "salidas_interprovinciales": 1634,
+      "entradas_interprovinciales": 737,
+      "saldo_neto_entradas_menos_salidas": -897,
+      "salidas_sobre_matriculaciones_pct": 45.8989,
+      "entradas_sobre_matriculaciones_pct": 20.7022,
+      "saldo_neto_sobre_matriculaciones_pct": -25.1966
     },
     {
       "COD_PROVINCIA": "Z",
       "provincia": "Zaragoza",
-      "matriculaciones": 4416,
-      "salidas_interprovinciales": 1123,
-      "entradas_interprovinciales": 521,
-      "saldo_neto_entradas_menos_salidas": -602,
-      "salidas_sobre_matriculaciones_pct": 25.4303,
-      "entradas_sobre_matriculaciones_pct": 11.798,
-      "saldo_neto_sobre_matriculaciones_pct": -13.6322
+      "matriculaciones": 4816,
+      "salidas_interprovinciales": 1251,
+      "entradas_interprovinciales": 565,
+      "saldo_neto_entradas_menos_salidas": -686,
+      "salidas_sobre_matriculaciones_pct": 25.9759,
+      "entradas_sobre_matriculaciones_pct": 11.7317,
+      "saldo_neto_sobre_matriculaciones_pct": -14.2442
     },
     {
       "COD_PROVINCIA": "PO",
       "provincia": "Pontevedra",
-      "matriculaciones": 4237,
-      "salidas_interprovinciales": 1459,
-      "entradas_interprovinciales": 863,
-      "saldo_neto_entradas_menos_salidas": -596,
-      "salidas_sobre_matriculaciones_pct": 34.4347,
-      "entradas_sobre_matriculaciones_pct": 20.3682,
-      "saldo_neto_sobre_matriculaciones_pct": -14.0666
+      "matriculaciones": 4527,
+      "salidas_interprovinciales": 1579,
+      "entradas_interprovinciales": 921,
+      "saldo_neto_entradas_menos_salidas": -658,
+      "salidas_sobre_matriculaciones_pct": 34.8796,
+      "entradas_sobre_matriculaciones_pct": 20.3446,
+      "saldo_neto_sobre_matriculaciones_pct": -14.535
     },
     {
       "COD_PROVINCIA": "V",
       "provincia": "Valencia/València",
-      "matriculaciones": 13507,
-      "salidas_interprovinciales": 2184,
-      "entradas_interprovinciales": 1816,
-      "saldo_neto_entradas_menos_salidas": -368,
-      "salidas_sobre_matriculaciones_pct": 16.1694,
-      "entradas_sobre_matriculaciones_pct": 13.4449,
-      "saldo_neto_sobre_matriculaciones_pct": -2.7245
+      "matriculaciones": 14675,
+      "salidas_interprovinciales": 2360,
+      "entradas_interprovinciales": 1982,
+      "saldo_neto_entradas_menos_salidas": -378,
+      "salidas_sobre_matriculaciones_pct": 16.0818,
+      "entradas_sobre_matriculaciones_pct": 13.506,
+      "saldo_neto_sobre_matriculaciones_pct": -2.5758
     }
   ],
   "segovia": {
-    "matriculaciones": 9964,
-    "domicilio_segovia": 181,
-    "domicilio_otra_provincia": 9783,
-    "domicilio_madrid": 7573,
-    "porcentaje_domicilio_externo_sobre_conocidos": 98.1835,
-    "porcentaje_domicilio_madrid_sobre_total": 76.0036,
+    "matriculaciones": 10686,
+    "domicilio_segovia": 190,
+    "domicilio_otra_provincia": 10496,
+    "domicilio_madrid": 8174,
+    "porcentaje_domicilio_externo_sobre_conocidos": 98.222,
+    "porcentaje_domicilio_madrid_sobre_total": 76.4926,
     "destinos": [
       {
         "COD_PROVINCIA_VEH": "M",
         "provincia": "Madrid",
-        "recuento": 7573
+        "recuento": 8174
       },
       {
         "COD_PROVINCIA_VEH": "B",
         "provincia": "Barcelona",
-        "recuento": 342
+        "recuento": 359
       },
       {
         "COD_PROVINCIA_VEH": "TO",
         "provincia": "Toledo",
-        "recuento": 204
+        "recuento": 219
       },
       {
         "COD_PROVINCIA_VEH": "SG",
         "provincia": "Segovia",
-        "recuento": 181
+        "recuento": 190
       },
       {
         "COD_PROVINCIA_VEH": "V",
         "provincia": "Valencia/València",
-        "recuento": 125
+        "recuento": 129
       },
       {
         "COD_PROVINCIA_VEH": "A",
         "provincia": "Alicante/Alacant",
-        "recuento": 105
+        "recuento": 107
       },
       {
         "COD_PROVINCIA_VEH": "GU",
         "provincia": "Guadalajara",
-        "recuento": 99
+        "recuento": 104
       },
       {
         "COD_PROVINCIA_VEH": "MA",
         "provincia": "Málaga",
-        "recuento": 99
+        "recuento": 100
       },
       {
         "COD_PROVINCIA_VEH": "AV",
         "provincia": "Ávila",
-        "recuento": 77
+        "recuento": 82
       },
       {
         "COD_PROVINCIA_VEH": "SE",
         "provincia": "Sevilla",
-        "recuento": 73
+        "recuento": 80
       },
       {
         "COD_PROVINCIA_VEH": "Z",
         "provincia": "Zaragoza",
-        "recuento": 69
+        "recuento": 73
       },
       {
         "COD_PROVINCIA_VEH": "IB",
         "provincia": "Illes Balears",
-        "recuento": 61
+        "recuento": 64
       },
       {
         "COD_PROVINCIA_VEH": "MU",
         "provincia": "Murcia",
-        "recuento": 53
+        "recuento": 54
       },
       {
         "COD_PROVINCIA_VEH": "BI",
         "provincia": "Bizkaia",
-        "recuento": 47
+        "recuento": 53
       },
       {
         "COD_PROVINCIA_VEH": "C",
         "provincia": "A Coruña",
-        "recuento": 45
+        "recuento": 47
       },
       {
         "COD_PROVINCIA_VEH": "CA",
         "provincia": "Cádiz",
-        "recuento": 45
+        "recuento": 46
       },
       {
         "COD_PROVINCIA_VEH": "CR",
         "provincia": "Ciudad Real",
-        "recuento": 44
-      },
-      {
-        "COD_PROVINCIA_VEH": "VA",
-        "provincia": "Valladolid",
-        "recuento": 41
-      },
-      {
-        "COD_PROVINCIA_VEH": "PO",
-        "provincia": "Pontevedra",
-        "recuento": 39
+        "recuento": 46
       },
       {
         "COD_PROVINCIA_VEH": "GR",
         "provincia": "Granada",
-        "recuento": 38
+        "recuento": 42
+      },
+      {
+        "COD_PROVINCIA_VEH": "VA",
+        "provincia": "Valladolid",
+        "recuento": 42
+      },
+      {
+        "COD_PROVINCIA_VEH": "PO",
+        "provincia": "Pontevedra",
+        "recuento": 40
       }
     ],
     "evolucion_mensual": [
@@ -1788,6 +1797,15 @@
         "domicilio_otras_provincias": 203,
         "domicilio_no_informado": 0,
         "porcentaje_madrid": 80.1136
+      },
+      {
+        "periodo": "2026-11",
+        "matriculaciones": 722,
+        "domicilio_segovia": 9,
+        "domicilio_madrid": 601,
+        "domicilio_otras_provincias": 112,
+        "domicilio_no_informado": 0,
+        "porcentaje_madrid": 83.241
       }
     ]
   },

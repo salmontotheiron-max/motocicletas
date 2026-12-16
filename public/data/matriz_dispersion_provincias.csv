@@ -1,72 +1,72 @@
 ﻿COD_PROVINCIA_MAT,provincia_matriculacion,COD_PROVINCIA_VEH,provincia_domicilio_vehiculo,recuento
-A,Alicante/Alacant,A,Alicante/Alacant,9278
-A,Alicante/Alacant,AB,Albacete,49
-A,Alicante/Alacant,AL,Almería,10
+A,Alicante/Alacant,A,Alicante/Alacant,10158
+A,Alicante/Alacant,AB,Albacete,50
+A,Alicante/Alacant,AL,Almería,11
 A,Alicante/Alacant,AV,Ávila,3
-A,Alicante/Alacant,B,Barcelona,25
+A,Alicante/Alacant,B,Barcelona,29
 A,Alicante/Alacant,BA,Badajoz,4
-A,Alicante/Alacant,BI,Bizkaia,7
+A,Alicante/Alacant,BI,Bizkaia,8
 A,Alicante/Alacant,BU,Burgos,6
-A,Alicante/Alacant,C,A Coruña,1
-A,Alicante/Alacant,CA,Cádiz,19
+A,Alicante/Alacant,C,A Coruña,2
+A,Alicante/Alacant,CA,Cádiz,24
 A,Alicante/Alacant,CC,Cáceres,2
 A,Alicante/Alacant,CE,Ceuta,0
-A,Alicante/Alacant,CO,Córdoba,7
-A,Alicante/Alacant,CR,Ciudad Real,12
-A,Alicante/Alacant,CS,Castellón/Castelló,12
-A,Alicante/Alacant,CU,Cuenca,5
+A,Alicante/Alacant,CO,Córdoba,10
+A,Alicante/Alacant,CR,Ciudad Real,15
+A,Alicante/Alacant,CS,Castellón/Castelló,14
+A,Alicante/Alacant,CU,Cuenca,6
 A,Alicante/Alacant,GC,Las Palmas,0
 A,Alicante/Alacant,GI,Girona,4
-A,Alicante/Alacant,GR,Granada,11
+A,Alicante/Alacant,GR,Granada,13
 A,Alicante/Alacant,GU,Guadalajara,9
-A,Alicante/Alacant,H,Huelva,5
+A,Alicante/Alacant,H,Huelva,7
 A,Alicante/Alacant,HU,Huesca,1
-A,Alicante/Alacant,IB,Illes Balears,36
-A,Alicante/Alacant,J,Jaén,3
+A,Alicante/Alacant,IB,Illes Balears,40
+A,Alicante/Alacant,J,Jaén,4
 A,Alicante/Alacant,L,Lleida,1
 A,Alicante/Alacant,LE,León,4
 A,Alicante/Alacant,LO,La Rioja,2
 A,Alicante/Alacant,LU,Lugo,1
-A,Alicante/Alacant,M,Madrid,156
+A,Alicante/Alacant,M,Madrid,163
 A,Alicante/Alacant,MA,Málaga,17
 A,Alicante/Alacant,ML,Melilla,0
-A,Alicante/Alacant,MU,Murcia,200
+A,Alicante/Alacant,MU,Murcia,218
 A,Alicante/Alacant,NA,Navarra,7
-A,Alicante/Alacant,O,Asturias,6
+A,Alicante/Alacant,O,Asturias,7
 A,Alicante/Alacant,OU,Ourense,1
 A,Alicante/Alacant,P,Palencia,1
 A,Alicante/Alacant,PO,Pontevedra,6
-A,Alicante/Alacant,S,Cantabria,3
+A,Alicante/Alacant,S,Cantabria,4
 A,Alicante/Alacant,SA,Salamanca,1
-A,Alicante/Alacant,SE,Sevilla,10
+A,Alicante/Alacant,SE,Sevilla,11
 A,Alicante/Alacant,SG,Segovia,1
 A,Alicante/Alacant,SO,Soria,3
-A,Alicante/Alacant,SS,Gipuzkoa,12
-A,Alicante/Alacant,T,Tarragona,4
+A,Alicante/Alacant,SS,Gipuzkoa,13
+A,Alicante/Alacant,T,Tarragona,5
 A,Alicante/Alacant,TE,Teruel,2
 A,Alicante/Alacant,TF,Santa Cruz de Tenerife,0
 A,Alicante/Alacant,TO,Toledo,4
-A,Alicante/Alacant,V,Valencia/València,455
-A,Alicante/Alacant,VA,Valladolid,4
+A,Alicante/Alacant,V,Valencia/València,500
+A,Alicante/Alacant,VA,Valladolid,5
 A,Alicante/Alacant,VI,Araba/Álava,2
 A,Alicante/Alacant,Z,Zaragoza,7
 A,Alicante/Alacant,ZA,Zamora,1
-AB,Albacete,A,Alicante/Alacant,25
-AB,Albacete,AB,Albacete,1212
+AB,Albacete,A,Alicante/Alacant,28
+AB,Albacete,AB,Albacete,1335
 AB,Albacete,AL,Almería,3
 AB,Albacete,AV,Ávila,1
-AB,Albacete,B,Barcelona,14
+AB,Albacete,B,Barcelona,16
 AB,Albacete,BA,Badajoz,1
 AB,Albacete,BI,Bizkaia,3
 AB,Albacete,BU,Burgos,1
-AB,Albacete,C,A Coruña,11
-AB,Albacete,CA,Cádiz,4
+AB,Albacete,C,A Coruña,12
+AB,Albacete,CA,Cádiz,5
 AB,Albacete,CC,Cáceres,2
 AB,Albacete,CE,Ceuta,0
 AB,Albacete,CO,Córdoba,3
-AB,Albacete,CR,Ciudad Real,39
+AB,Albacete,CR,Ciudad Real,43
 AB,Albacete,CS,Castellón/Castelló,2
-AB,Albacete,CU,Cuenca,136
+AB,Albacete,CU,Cuenca,143
 AB,Albacete,GC,Las Palmas,0
 AB,Albacete,GI,Girona,3
 AB,Albacete,GR,Granada,9
@@ -79,18 +79,18 @@ AB,Albacete,L,Lleida,0
 AB,Albacete,LE,León,1
 AB,Albacete,LO,La Rioja,1
 AB,Albacete,LU,Lugo,1
-AB,Albacete,M,Madrid,44
+AB,Albacete,M,Madrid,46
 AB,Albacete,MA,Málaga,6
 AB,Albacete,ML,Melilla,0
-AB,Albacete,MU,Murcia,31
+AB,Albacete,MU,Murcia,33
 AB,Albacete,NA,Navarra,1
 AB,Albacete,O,Asturias,3
 AB,Albacete,OU,Ourense,1
 AB,Albacete,P,Palencia,0
-AB,Albacete,PO,Pontevedra,34
+AB,Albacete,PO,Pontevedra,47
 AB,Albacete,S,Cantabria,0
 AB,Albacete,SA,Salamanca,2
-AB,Albacete,SE,Sevilla,11
+AB,Albacete,SE,Sevilla,12
 AB,Albacete,SG,Segovia,0
 AB,Albacete,SO,Soria,0
 AB,Albacete,SS,Gipuzkoa,1
@@ -98,21 +98,21 @@ AB,Albacete,T,Tarragona,2
 AB,Albacete,TE,Teruel,0
 AB,Albacete,TF,Santa Cruz de Tenerife,0
 AB,Albacete,TO,Toledo,6
-AB,Albacete,V,Valencia/València,43
-AB,Albacete,VA,Valladolid,1
+AB,Albacete,V,Valencia/València,47
+AB,Albacete,VA,Valladolid,2
 AB,Albacete,VI,Araba/Álava,0
 AB,Albacete,Z,Zaragoza,2
 AB,Albacete,ZA,Zamora,0
 AL,Almería,A,Alicante/Alacant,2
-AL,Almería,AB,Albacete,1
-AL,Almería,AL,Almería,1970
+AL,Almería,AB,Albacete,2
+AL,Almería,AL,Almería,2141
 AL,Almería,AV,Ávila,0
 AL,Almería,B,Barcelona,5
 AL,Almería,BA,Badajoz,1
 AL,Almería,BI,Bizkaia,1
-AL,Almería,BU,Burgos,0
+AL,Almería,BU,Burgos,1
 AL,Almería,C,A Coruña,1
-AL,Almería,CA,Cádiz,6
+AL,Almería,CA,Cádiz,7
 AL,Almería,CC,Cáceres,2
 AL,Almería,CE,Ceuta,0
 AL,Almería,CO,Córdoba,0
@@ -121,20 +121,20 @@ AL,Almería,CS,Castellón/Castelló,0
 AL,Almería,CU,Cuenca,0
 AL,Almería,GC,Las Palmas,0
 AL,Almería,GI,Girona,4
-AL,Almería,GR,Granada,43
+AL,Almería,GR,Granada,44
 AL,Almería,GU,Guadalajara,0
-AL,Almería,H,Huelva,2
+AL,Almería,H,Huelva,3
 AL,Almería,HU,Huesca,0
 AL,Almería,IB,Illes Balears,6
-AL,Almería,J,Jaén,3
+AL,Almería,J,Jaén,5
 AL,Almería,L,Lleida,2
 AL,Almería,LE,León,1
 AL,Almería,LO,La Rioja,0
 AL,Almería,LU,Lugo,0
 AL,Almería,M,Madrid,21
-AL,Almería,MA,Málaga,14
+AL,Almería,MA,Málaga,15
 AL,Almería,ML,Melilla,1
-AL,Almería,MU,Murcia,30
+AL,Almería,MU,Murcia,31
 AL,Almería,NA,Navarra,0
 AL,Almería,O,Asturias,0
 AL,Almería,OU,Ourense,1
@@ -150,9 +150,9 @@ AL,Almería,T,Tarragona,0
 AL,Almería,TE,Teruel,0
 AL,Almería,TF,Santa Cruz de Tenerife,0
 AL,Almería,TO,Toledo,2
-AL,Almería,V,Valencia/València,2
+AL,Almería,V,Valencia/València,3
 AL,Almería,VA,Valladolid,0
-AL,Almería,VI,Araba/Álava,0
+AL,Almería,VI,Araba/Álava,1
 AL,Almería,Z,Zaragoza,1
 AL,Almería,ZA,Zamora,0
 AV,Ávila,A,Alicante/Alacant,0
@@ -183,7 +183,7 @@ AV,Ávila,L,Lleida,0
 AV,Ávila,LE,León,0
 AV,Ávila,LO,La Rioja,0
 AV,Ávila,LU,Lugo,0
-AV,Ávila,M,Madrid,8
+AV,Ávila,M,Madrid,9
 AV,Ávila,MA,Málaga,0
 AV,Ávila,ML,Melilla,0
 AV,Ávila,MU,Murcia,0
@@ -201,85 +201,85 @@ AV,Ávila,SS,Gipuzkoa,0
 AV,Ávila,T,Tarragona,0
 AV,Ávila,TE,Teruel,0
 AV,Ávila,TF,Santa Cruz de Tenerife,0
-AV,Ávila,TO,Toledo,1
+AV,Ávila,TO,Toledo,2
 AV,Ávila,V,Valencia/València,0
 AV,Ávila,VA,Valladolid,0
 AV,Ávila,VI,Araba/Álava,0
 AV,Ávila,Z,Zaragoza,0
 AV,Ávila,ZA,Zamora,0
-B,Barcelona,A,Alicante/Alacant,74
-B,Barcelona,AB,Albacete,10
-B,Barcelona,AL,Almería,23
+B,Barcelona,A,Alicante/Alacant,84
+B,Barcelona,AB,Albacete,11
+B,Barcelona,AL,Almería,24
 B,Barcelona,AV,Ávila,8
-B,Barcelona,B,Barcelona,36235
-B,Barcelona,BA,Badajoz,14
-B,Barcelona,BI,Bizkaia,38
+B,Barcelona,B,Barcelona,39545
+B,Barcelona,BA,Badajoz,20
+B,Barcelona,BI,Bizkaia,41
 B,Barcelona,BU,Burgos,14
-B,Barcelona,C,A Coruña,31
-B,Barcelona,CA,Cádiz,40
+B,Barcelona,C,A Coruña,39
+B,Barcelona,CA,Cádiz,48
 B,Barcelona,CC,Cáceres,11
 B,Barcelona,CE,Ceuta,0
-B,Barcelona,CO,Córdoba,21
-B,Barcelona,CR,Ciudad Real,18
-B,Barcelona,CS,Castellón/Castelló,57
+B,Barcelona,CO,Córdoba,24
+B,Barcelona,CR,Ciudad Real,20
+B,Barcelona,CS,Castellón/Castelló,61
 B,Barcelona,CU,Cuenca,4
 B,Barcelona,GC,Las Palmas,0
-B,Barcelona,GI,Girona,2400
-B,Barcelona,GR,Granada,42
+B,Barcelona,GI,Girona,2551
+B,Barcelona,GR,Granada,46
 B,Barcelona,GU,Guadalajara,11
-B,Barcelona,H,Huelva,14
-B,Barcelona,HU,Huesca,27
-B,Barcelona,IB,Illes Balears,884
-B,Barcelona,J,Jaén,16
-B,Barcelona,L,Lleida,267
+B,Barcelona,H,Huelva,17
+B,Barcelona,HU,Huesca,33
+B,Barcelona,IB,Illes Balears,1004
+B,Barcelona,J,Jaén,17
+B,Barcelona,L,Lleida,286
 B,Barcelona,LE,León,19
 B,Barcelona,LO,La Rioja,14
-B,Barcelona,LU,Lugo,11
-B,Barcelona,M,Madrid,928
-B,Barcelona,MA,Málaga,96
+B,Barcelona,LU,Lugo,12
+B,Barcelona,M,Madrid,962
+B,Barcelona,MA,Málaga,107
 B,Barcelona,ML,Melilla,0
-B,Barcelona,MU,Murcia,63
-B,Barcelona,NA,Navarra,21
-B,Barcelona,O,Asturias,21
+B,Barcelona,MU,Murcia,66
+B,Barcelona,NA,Navarra,24
+B,Barcelona,O,Asturias,23
 B,Barcelona,OU,Ourense,10
 B,Barcelona,P,Palencia,7
-B,Barcelona,PO,Pontevedra,29
-B,Barcelona,S,Cantabria,17
+B,Barcelona,PO,Pontevedra,30
+B,Barcelona,S,Cantabria,18
 B,Barcelona,SA,Salamanca,4
-B,Barcelona,SE,Sevilla,68
+B,Barcelona,SE,Sevilla,77
 B,Barcelona,SG,Segovia,5
 B,Barcelona,SO,Soria,3
-B,Barcelona,SS,Gipuzkoa,39
-B,Barcelona,T,Tarragona,670
-B,Barcelona,TE,Teruel,9
+B,Barcelona,SS,Gipuzkoa,42
+B,Barcelona,T,Tarragona,741
+B,Barcelona,TE,Teruel,10
 B,Barcelona,TF,Santa Cruz de Tenerife,0
-B,Barcelona,TO,Toledo,72
-B,Barcelona,V,Valencia/València,141
+B,Barcelona,TO,Toledo,78
+B,Barcelona,V,Valencia/València,150
 B,Barcelona,VA,Valladolid,10
-B,Barcelona,VI,Araba/Álava,13
-B,Barcelona,Z,Zaragoza,49
-B,Barcelona,ZA,Zamora,8
+B,Barcelona,VI,Araba/Álava,16
+B,Barcelona,Z,Zaragoza,52
+B,Barcelona,ZA,Zamora,9
 BA,Badajoz,A,Alicante/Alacant,2
 BA,Badajoz,AB,Albacete,0
 BA,Badajoz,AL,Almería,1
 BA,Badajoz,AV,Ávila,4
 BA,Badajoz,B,Barcelona,9
-BA,Badajoz,BA,Badajoz,1451
+BA,Badajoz,BA,Badajoz,1569
 BA,Badajoz,BI,Bizkaia,1
 BA,Badajoz,BU,Burgos,0
 BA,Badajoz,C,A Coruña,0
 BA,Badajoz,CA,Cádiz,2
-BA,Badajoz,CC,Cáceres,170
+BA,Badajoz,CC,Cáceres,179
 BA,Badajoz,CE,Ceuta,0
 BA,Badajoz,CO,Córdoba,2
-BA,Badajoz,CR,Ciudad Real,2
+BA,Badajoz,CR,Ciudad Real,3
 BA,Badajoz,CS,Castellón/Castelló,0
 BA,Badajoz,CU,Cuenca,0
 BA,Badajoz,GC,Las Palmas,0
 BA,Badajoz,GI,Girona,0
 BA,Badajoz,GR,Granada,1
 BA,Badajoz,GU,Guadalajara,0
-BA,Badajoz,H,Huelva,11
+BA,Badajoz,H,Huelva,12
 BA,Badajoz,HU,Huesca,0
 BA,Badajoz,IB,Illes Balears,1
 BA,Badajoz,J,Jaén,3
@@ -287,7 +287,7 @@ BA,Badajoz,L,Lleida,1
 BA,Badajoz,LE,León,0
 BA,Badajoz,LO,La Rioja,0
 BA,Badajoz,LU,Lugo,0
-BA,Badajoz,M,Madrid,13
+BA,Badajoz,M,Madrid,14
 BA,Badajoz,MA,Málaga,6
 BA,Badajoz,ML,Melilla,0
 BA,Badajoz,MU,Murcia,0
@@ -298,14 +298,14 @@ BA,Badajoz,P,Palencia,0
 BA,Badajoz,PO,Pontevedra,2
 BA,Badajoz,S,Cantabria,2
 BA,Badajoz,SA,Salamanca,3
-BA,Badajoz,SE,Sevilla,11
+BA,Badajoz,SE,Sevilla,12
 BA,Badajoz,SG,Segovia,0
 BA,Badajoz,SO,Soria,0
 BA,Badajoz,SS,Gipuzkoa,5
 BA,Badajoz,T,Tarragona,1
 BA,Badajoz,TE,Teruel,0
 BA,Badajoz,TF,Santa Cruz de Tenerife,0
-BA,Badajoz,TO,Toledo,5
+BA,Badajoz,TO,Toledo,6
 BA,Badajoz,V,Valencia/València,3
 BA,Badajoz,VA,Valladolid,0
 BA,Badajoz,VI,Araba/Álava,1
@@ -315,10 +315,10 @@ BI,Bizkaia,A,Alicante/Alacant,3
 BI,Bizkaia,AB,Albacete,0
 BI,Bizkaia,AL,Almería,0
 BI,Bizkaia,AV,Ávila,0
-BI,Bizkaia,B,Barcelona,11
+BI,Bizkaia,B,Barcelona,12
 BI,Bizkaia,BA,Badajoz,0
-BI,Bizkaia,BI,Bizkaia,2890
-BI,Bizkaia,BU,Burgos,45
+BI,Bizkaia,BI,Bizkaia,3095
+BI,Bizkaia,BU,Burgos,46
 BI,Bizkaia,C,A Coruña,2
 BI,Bizkaia,CA,Cádiz,1
 BI,Bizkaia,CC,Cáceres,2
@@ -339,40 +339,40 @@ BI,Bizkaia,L,Lleida,0
 BI,Bizkaia,LE,León,3
 BI,Bizkaia,LO,La Rioja,6
 BI,Bizkaia,LU,Lugo,3
-BI,Bizkaia,M,Madrid,14
+BI,Bizkaia,M,Madrid,15
 BI,Bizkaia,MA,Málaga,0
 BI,Bizkaia,ML,Melilla,0
 BI,Bizkaia,MU,Murcia,1
 BI,Bizkaia,NA,Navarra,8
-BI,Bizkaia,O,Asturias,10
+BI,Bizkaia,O,Asturias,12
 BI,Bizkaia,OU,Ourense,0
 BI,Bizkaia,P,Palencia,4
 BI,Bizkaia,PO,Pontevedra,4
-BI,Bizkaia,S,Cantabria,177
+BI,Bizkaia,S,Cantabria,193
 BI,Bizkaia,SA,Salamanca,2
 BI,Bizkaia,SE,Sevilla,3
 BI,Bizkaia,SG,Segovia,0
 BI,Bizkaia,SO,Soria,1
-BI,Bizkaia,SS,Gipuzkoa,70
+BI,Bizkaia,SS,Gipuzkoa,76
 BI,Bizkaia,T,Tarragona,0
 BI,Bizkaia,TE,Teruel,0
 BI,Bizkaia,TF,Santa Cruz de Tenerife,0
 BI,Bizkaia,TO,Toledo,1
 BI,Bizkaia,V,Valencia/València,2
 BI,Bizkaia,VA,Valladolid,0
-BI,Bizkaia,VI,Araba/Álava,73
+BI,Bizkaia,VI,Araba/Álava,85
 BI,Bizkaia,Z,Zaragoza,1
 BI,Bizkaia,ZA,Zamora,0
 BU,Burgos,A,Alicante/Alacant,7
 BU,Burgos,AB,Albacete,0
 BU,Burgos,AL,Almería,1
 BU,Burgos,AV,Ávila,2
-BU,Burgos,B,Barcelona,4
+BU,Burgos,B,Barcelona,5
 BU,Burgos,BA,Badajoz,3
 BU,Burgos,BI,Bizkaia,22
-BU,Burgos,BU,Burgos,543
+BU,Burgos,BU,Burgos,573
 BU,Burgos,C,A Coruña,2
-BU,Burgos,CA,Cádiz,5
+BU,Burgos,CA,Cádiz,6
 BU,Burgos,CC,Cáceres,0
 BU,Burgos,CE,Ceuta,0
 BU,Burgos,CO,Córdoba,1
@@ -385,34 +385,34 @@ BU,Burgos,GR,Granada,3
 BU,Burgos,GU,Guadalajara,2
 BU,Burgos,H,Huelva,0
 BU,Burgos,HU,Huesca,0
-BU,Burgos,IB,Illes Balears,2
+BU,Burgos,IB,Illes Balears,3
 BU,Burgos,J,Jaén,1
 BU,Burgos,L,Lleida,0
-BU,Burgos,LE,León,10
-BU,Burgos,LO,La Rioja,5
+BU,Burgos,LE,León,11
+BU,Burgos,LO,La Rioja,6
 BU,Burgos,LU,Lugo,0
 BU,Burgos,M,Madrid,37
 BU,Burgos,MA,Málaga,7
 BU,Burgos,ML,Melilla,0
-BU,Burgos,MU,Murcia,2
-BU,Burgos,NA,Navarra,1
-BU,Burgos,O,Asturias,6
+BU,Burgos,MU,Murcia,3
+BU,Burgos,NA,Navarra,2
+BU,Burgos,O,Asturias,7
 BU,Burgos,OU,Ourense,1
 BU,Burgos,P,Palencia,30
 BU,Burgos,PO,Pontevedra,1
 BU,Burgos,S,Cantabria,18
 BU,Burgos,SA,Salamanca,3
-BU,Burgos,SE,Sevilla,2
+BU,Burgos,SE,Sevilla,3
 BU,Burgos,SG,Segovia,7
-BU,Burgos,SO,Soria,5
-BU,Burgos,SS,Gipuzkoa,13
+BU,Burgos,SO,Soria,6
+BU,Burgos,SS,Gipuzkoa,16
 BU,Burgos,T,Tarragona,2
 BU,Burgos,TE,Teruel,1
 BU,Burgos,TF,Santa Cruz de Tenerife,2
 BU,Burgos,TO,Toledo,1
-BU,Burgos,V,Valencia/València,2
-BU,Burgos,VA,Valladolid,20
-BU,Burgos,VI,Araba/Álava,49
+BU,Burgos,V,Valencia/València,3
+BU,Burgos,VA,Valladolid,21
+BU,Burgos,VI,Araba/Álava,50
 BU,Burgos,Z,Zaragoza,2
 BU,Burgos,ZA,Zamora,4
 C,A Coruña,A,Alicante/Alacant,2
@@ -423,8 +423,8 @@ C,A Coruña,B,Barcelona,1
 C,A Coruña,BA,Badajoz,0
 C,A Coruña,BI,Bizkaia,1
 C,A Coruña,BU,Burgos,1
-C,A Coruña,C,A Coruña,1383
-C,A Coruña,CA,Cádiz,1
+C,A Coruña,C,A Coruña,1482
+C,A Coruña,CA,Cádiz,2
 C,A Coruña,CC,Cáceres,0
 C,A Coruña,CE,Ceuta,0
 C,A Coruña,CO,Córdoba,1
@@ -440,18 +440,18 @@ C,A Coruña,HU,Huesca,0
 C,A Coruña,IB,Illes Balears,1
 C,A Coruña,J,Jaén,1
 C,A Coruña,L,Lleida,0
-C,A Coruña,LE,León,8
+C,A Coruña,LE,León,9
 C,A Coruña,LO,La Rioja,0
-C,A Coruña,LU,Lugo,50
-C,A Coruña,M,Madrid,7
+C,A Coruña,LU,Lugo,52
+C,A Coruña,M,Madrid,8
 C,A Coruña,MA,Málaga,1
 C,A Coruña,ML,Melilla,0
 C,A Coruña,MU,Murcia,1
 C,A Coruña,NA,Navarra,0
 C,A Coruña,O,Asturias,5
-C,A Coruña,OU,Ourense,32
+C,A Coruña,OU,Ourense,34
 C,A Coruña,P,Palencia,0
-C,A Coruña,PO,Pontevedra,189
+C,A Coruña,PO,Pontevedra,197
 C,A Coruña,S,Cantabria,0
 C,A Coruña,SA,Salamanca,0
 C,A Coruña,SE,Sevilla,1
@@ -467,36 +467,36 @@ C,A Coruña,VA,Valladolid,0
 C,A Coruña,VI,Araba/Álava,0
 C,A Coruña,Z,Zaragoza,0
 C,A Coruña,ZA,Zamora,0
-CA,Cádiz,A,Alicante/Alacant,9
+CA,Cádiz,A,Alicante/Alacant,12
 CA,Cádiz,AB,Albacete,1
 CA,Cádiz,AL,Almería,10
 CA,Cádiz,AV,Ávila,0
-CA,Cádiz,B,Barcelona,10
-CA,Cádiz,BA,Badajoz,30
+CA,Cádiz,B,Barcelona,11
+CA,Cádiz,BA,Badajoz,34
 CA,Cádiz,BI,Bizkaia,7
 CA,Cádiz,BU,Burgos,5
-CA,Cádiz,C,A Coruña,4
-CA,Cádiz,CA,Cádiz,10088
-CA,Cádiz,CC,Cáceres,7
+CA,Cádiz,C,A Coruña,5
+CA,Cádiz,CA,Cádiz,10786
+CA,Cádiz,CC,Cáceres,8
 CA,Cádiz,CE,Ceuta,0
-CA,Cádiz,CO,Córdoba,26
+CA,Cádiz,CO,Córdoba,31
 CA,Cádiz,CR,Ciudad Real,2
 CA,Cádiz,CS,Castellón/Castelló,3
 CA,Cádiz,CU,Cuenca,0
 CA,Cádiz,GC,Las Palmas,0
 CA,Cádiz,GI,Girona,1
-CA,Cádiz,GR,Granada,28
+CA,Cádiz,GR,Granada,30
 CA,Cádiz,GU,Guadalajara,0
-CA,Cádiz,H,Huelva,67
+CA,Cádiz,H,Huelva,73
 CA,Cádiz,HU,Huesca,3
 CA,Cádiz,IB,Illes Balears,16
-CA,Cádiz,J,Jaén,14
+CA,Cádiz,J,Jaén,15
 CA,Cádiz,L,Lleida,1
 CA,Cádiz,LE,León,3
 CA,Cádiz,LO,La Rioja,3
 CA,Cádiz,LU,Lugo,1
-CA,Cádiz,M,Madrid,82
-CA,Cádiz,MA,Málaga,176
+CA,Cádiz,M,Madrid,83
+CA,Cádiz,MA,Málaga,189
 CA,Cádiz,ML,Melilla,0
 CA,Cádiz,MU,Murcia,6
 CA,Cádiz,NA,Navarra,1
@@ -504,9 +504,9 @@ CA,Cádiz,O,Asturias,6
 CA,Cádiz,OU,Ourense,3
 CA,Cádiz,P,Palencia,1
 CA,Cádiz,PO,Pontevedra,2
-CA,Cádiz,S,Cantabria,3
+CA,Cádiz,S,Cantabria,4
 CA,Cádiz,SA,Salamanca,6
-CA,Cádiz,SE,Sevilla,1256
+CA,Cádiz,SE,Sevilla,1362
 CA,Cádiz,SG,Segovia,0
 CA,Cádiz,SO,Soria,0
 CA,Cádiz,SS,Gipuzkoa,2
@@ -514,7 +514,7 @@ CA,Cádiz,T,Tarragona,2
 CA,Cádiz,TE,Teruel,0
 CA,Cádiz,TF,Santa Cruz de Tenerife,0
 CA,Cádiz,TO,Toledo,3
-CA,Cádiz,V,Valencia/València,8
+CA,Cádiz,V,Valencia/València,9
 CA,Cádiz,VA,Valladolid,1
 CA,Cádiz,VI,Araba/Álava,3
 CA,Cádiz,Z,Zaragoza,3
@@ -524,12 +524,12 @@ CC,Cáceres,AB,Albacete,0
 CC,Cáceres,AL,Almería,2
 CC,Cáceres,AV,Ávila,5
 CC,Cáceres,B,Barcelona,2
-CC,Cáceres,BA,Badajoz,188
+CC,Cáceres,BA,Badajoz,208
 CC,Cáceres,BI,Bizkaia,0
 CC,Cáceres,BU,Burgos,1
 CC,Cáceres,C,A Coruña,1
 CC,Cáceres,CA,Cádiz,2
-CC,Cáceres,CC,Cáceres,600
+CC,Cáceres,CC,Cáceres,644
 CC,Cáceres,CE,Ceuta,0
 CC,Cáceres,CO,Córdoba,3
 CC,Cáceres,CR,Ciudad Real,0
@@ -553,12 +553,12 @@ CC,Cáceres,ML,Melilla,0
 CC,Cáceres,MU,Murcia,0
 CC,Cáceres,NA,Navarra,0
 CC,Cáceres,O,Asturias,3
-CC,Cáceres,OU,Ourense,1
+CC,Cáceres,OU,Ourense,2
 CC,Cáceres,P,Palencia,1
 CC,Cáceres,PO,Pontevedra,1
 CC,Cáceres,S,Cantabria,2
-CC,Cáceres,SA,Salamanca,8
-CC,Cáceres,SE,Sevilla,4
+CC,Cáceres,SA,Salamanca,9
+CC,Cáceres,SE,Sevilla,6
 CC,Cáceres,SG,Segovia,0
 CC,Cáceres,SO,Soria,0
 CC,Cáceres,SS,Gipuzkoa,2
@@ -582,7 +582,7 @@ CE,Ceuta,BU,Burgos,0
 CE,Ceuta,C,A Coruña,0
 CE,Ceuta,CA,Cádiz,0
 CE,Ceuta,CC,Cáceres,0
-CE,Ceuta,CE,Ceuta,922
+CE,Ceuta,CE,Ceuta,1022
 CE,Ceuta,CO,Córdoba,0
 CE,Ceuta,CR,Ciudad Real,0
 CE,Ceuta,CS,Castellón/Castelló,0
@@ -623,64 +623,64 @@ CE,Ceuta,VA,Valladolid,0
 CE,Ceuta,VI,Araba/Álava,0
 CE,Ceuta,Z,Zaragoza,0
 CE,Ceuta,ZA,Zamora,0
-CO,Córdoba,A,Alicante/Alacant,30
+CO,Córdoba,A,Alicante/Alacant,31
 CO,Córdoba,AB,Albacete,1
-CO,Córdoba,AL,Almería,70
+CO,Córdoba,AL,Almería,83
 CO,Córdoba,AV,Ávila,1
-CO,Córdoba,B,Barcelona,43
-CO,Córdoba,BA,Badajoz,31
-CO,Córdoba,BI,Bizkaia,213
+CO,Córdoba,B,Barcelona,46
+CO,Córdoba,BA,Badajoz,34
+CO,Córdoba,BI,Bizkaia,225
 CO,Córdoba,BU,Burgos,5
-CO,Córdoba,C,A Coruña,76
-CO,Córdoba,CA,Cádiz,503
+CO,Córdoba,C,A Coruña,84
+CO,Córdoba,CA,Cádiz,598
 CO,Córdoba,CC,Cáceres,6
 CO,Córdoba,CE,Ceuta,0
-CO,Córdoba,CO,Córdoba,2720
-CO,Córdoba,CR,Ciudad Real,29
+CO,Córdoba,CO,Córdoba,2911
+CO,Córdoba,CR,Ciudad Real,30
 CO,Córdoba,CS,Castellón/Castelló,10
 CO,Córdoba,CU,Cuenca,0
 CO,Córdoba,GC,Las Palmas,0
 CO,Córdoba,GI,Girona,5
-CO,Córdoba,GR,Granada,53
-CO,Córdoba,GU,Guadalajara,4
-CO,Córdoba,H,Huelva,37
+CO,Córdoba,GR,Granada,60
+CO,Córdoba,GU,Guadalajara,5
+CO,Córdoba,H,Huelva,39
 CO,Córdoba,HU,Huesca,2
 CO,Córdoba,IB,Illes Balears,10
-CO,Córdoba,J,Jaén,138
+CO,Córdoba,J,Jaén,146
 CO,Córdoba,L,Lleida,5
-CO,Córdoba,LE,León,108
+CO,Córdoba,LE,León,116
 CO,Córdoba,LO,La Rioja,5
 CO,Córdoba,LU,Lugo,11
-CO,Córdoba,M,Madrid,982
-CO,Córdoba,MA,Málaga,148
+CO,Córdoba,M,Madrid,1016
+CO,Córdoba,MA,Málaga,169
 CO,Córdoba,ML,Melilla,0
 CO,Córdoba,MU,Murcia,21
 CO,Córdoba,NA,Navarra,6
-CO,Córdoba,O,Asturias,93
-CO,Córdoba,OU,Ourense,21
+CO,Córdoba,O,Asturias,96
+CO,Córdoba,OU,Ourense,25
 CO,Córdoba,P,Palencia,3
-CO,Córdoba,PO,Pontevedra,160
-CO,Córdoba,S,Cantabria,118
+CO,Córdoba,PO,Pontevedra,175
+CO,Córdoba,S,Cantabria,122
 CO,Córdoba,SA,Salamanca,4
-CO,Córdoba,SE,Sevilla,2249
+CO,Córdoba,SE,Sevilla,2400
 CO,Córdoba,SG,Segovia,23
 CO,Córdoba,SO,Soria,1
-CO,Córdoba,SS,Gipuzkoa,38
+CO,Córdoba,SS,Gipuzkoa,39
 CO,Córdoba,T,Tarragona,11
 CO,Córdoba,TE,Teruel,1
 CO,Córdoba,TF,Santa Cruz de Tenerife,0
-CO,Córdoba,TO,Toledo,14
-CO,Córdoba,V,Valencia/València,25
-CO,Córdoba,VA,Valladolid,11
+CO,Córdoba,TO,Toledo,15
+CO,Córdoba,V,Valencia/València,28
+CO,Córdoba,VA,Valladolid,13
 CO,Córdoba,VI,Araba/Álava,7
 CO,Córdoba,Z,Zaragoza,12
 CO,Córdoba,ZA,Zamora,7
 CR,Ciudad Real,A,Alicante/Alacant,2
-CR,Ciudad Real,AB,Albacete,9
+CR,Ciudad Real,AB,Albacete,13
 CR,Ciudad Real,AL,Almería,4
 CR,Ciudad Real,AV,Ávila,0
 CR,Ciudad Real,B,Barcelona,2
-CR,Ciudad Real,BA,Badajoz,2
+CR,Ciudad Real,BA,Badajoz,3
 CR,Ciudad Real,BI,Bizkaia,3
 CR,Ciudad Real,BU,Burgos,2
 CR,Ciudad Real,C,A Coruña,1
@@ -688,23 +688,23 @@ CR,Ciudad Real,CA,Cádiz,3
 CR,Ciudad Real,CC,Cáceres,0
 CR,Ciudad Real,CE,Ceuta,0
 CR,Ciudad Real,CO,Córdoba,4
-CR,Ciudad Real,CR,Ciudad Real,587
+CR,Ciudad Real,CR,Ciudad Real,640
 CR,Ciudad Real,CS,Castellón/Castelló,2
-CR,Ciudad Real,CU,Cuenca,6
+CR,Ciudad Real,CU,Cuenca,8
 CR,Ciudad Real,GC,Las Palmas,0
 CR,Ciudad Real,GI,Girona,0
 CR,Ciudad Real,GR,Granada,2
-CR,Ciudad Real,GU,Guadalajara,2
+CR,Ciudad Real,GU,Guadalajara,3
 CR,Ciudad Real,H,Huelva,3
 CR,Ciudad Real,HU,Huesca,0
 CR,Ciudad Real,IB,Illes Balears,0
-CR,Ciudad Real,J,Jaén,16
+CR,Ciudad Real,J,Jaén,17
 CR,Ciudad Real,L,Lleida,0
 CR,Ciudad Real,LE,León,2
 CR,Ciudad Real,LO,La Rioja,0
 CR,Ciudad Real,LU,Lugo,0
-CR,Ciudad Real,M,Madrid,22
-CR,Ciudad Real,MA,Málaga,4
+CR,Ciudad Real,M,Madrid,23
+CR,Ciudad Real,MA,Málaga,5
 CR,Ciudad Real,ML,Melilla,0
 CR,Ciudad Real,MU,Murcia,2
 CR,Ciudad Real,NA,Navarra,2
@@ -721,13 +721,13 @@ CR,Ciudad Real,SS,Gipuzkoa,1
 CR,Ciudad Real,T,Tarragona,0
 CR,Ciudad Real,TE,Teruel,1
 CR,Ciudad Real,TF,Santa Cruz de Tenerife,0
-CR,Ciudad Real,TO,Toledo,21
+CR,Ciudad Real,TO,Toledo,25
 CR,Ciudad Real,V,Valencia/València,5
 CR,Ciudad Real,VA,Valladolid,0
 CR,Ciudad Real,VI,Araba/Álava,0
-CR,Ciudad Real,Z,Zaragoza,1
+CR,Ciudad Real,Z,Zaragoza,2
 CR,Ciudad Real,ZA,Zamora,0
-CS,Castellón/Castelló,A,Alicante/Alacant,1
+CS,Castellón/Castelló,A,Alicante/Alacant,2
 CS,Castellón/Castelló,AB,Albacete,1
 CS,Castellón/Castelló,AL,Almería,1
 CS,Castellón/Castelló,AV,Ávila,0
@@ -741,7 +741,7 @@ CS,Castellón/Castelló,CC,Cáceres,1
 CS,Castellón/Castelló,CE,Ceuta,0
 CS,Castellón/Castelló,CO,Córdoba,0
 CS,Castellón/Castelló,CR,Ciudad Real,1
-CS,Castellón/Castelló,CS,Castellón/Castelló,1604
+CS,Castellón/Castelló,CS,Castellón/Castelló,1740
 CS,Castellón/Castelló,CU,Cuenca,0
 CS,Castellón/Castelló,GC,Las Palmas,1
 CS,Castellón/Castelló,GI,Girona,2
@@ -774,16 +774,16 @@ CS,Castellón/Castelló,T,Tarragona,23
 CS,Castellón/Castelló,TE,Teruel,4
 CS,Castellón/Castelló,TF,Santa Cruz de Tenerife,0
 CS,Castellón/Castelló,TO,Toledo,0
-CS,Castellón/Castelló,V,Valencia/València,66
+CS,Castellón/Castelló,V,Valencia/València,73
 CS,Castellón/Castelló,VA,Valladolid,2
 CS,Castellón/Castelló,VI,Araba/Álava,1
-CS,Castellón/Castelló,Z,Zaragoza,7
+CS,Castellón/Castelló,Z,Zaragoza,8
 CS,Castellón/Castelló,ZA,Zamora,0
 CU,Cuenca,A,Alicante/Alacant,1
 CU,Cuenca,AB,Albacete,2
 CU,Cuenca,AL,Almería,0
 CU,Cuenca,AV,Ávila,0
-CU,Cuenca,B,Barcelona,0
+CU,Cuenca,B,Barcelona,1
 CU,Cuenca,BA,Badajoz,1
 CU,Cuenca,BI,Bizkaia,0
 CU,Cuenca,BU,Burgos,1
@@ -792,9 +792,9 @@ CU,Cuenca,CA,Cádiz,0
 CU,Cuenca,CC,Cáceres,3
 CU,Cuenca,CE,Ceuta,0
 CU,Cuenca,CO,Córdoba,1
-CU,Cuenca,CR,Ciudad Real,0
+CU,Cuenca,CR,Ciudad Real,2
 CU,Cuenca,CS,Castellón/Castelló,0
-CU,Cuenca,CU,Cuenca,130
+CU,Cuenca,CU,Cuenca,139
 CU,Cuenca,GC,Las Palmas,0
 CU,Cuenca,GI,Girona,0
 CU,Cuenca,GR,Granada,2
@@ -826,7 +826,7 @@ CU,Cuenca,T,Tarragona,0
 CU,Cuenca,TE,Teruel,0
 CU,Cuenca,TF,Santa Cruz de Tenerife,0
 CU,Cuenca,TO,Toledo,0
-CU,Cuenca,V,Valencia/València,0
+CU,Cuenca,V,Valencia/València,1
 CU,Cuenca,VA,Valladolid,0
 CU,Cuenca,VI,Araba/Álava,0
 CU,Cuenca,Z,Zaragoza,1
@@ -847,7 +847,7 @@ GC,Las Palmas,CO,Córdoba,0
 GC,Las Palmas,CR,Ciudad Real,0
 GC,Las Palmas,CS,Castellón/Castelló,0
 GC,Las Palmas,CU,Cuenca,0
-GC,Las Palmas,GC,Las Palmas,5187
+GC,Las Palmas,GC,Las Palmas,5724
 GC,Las Palmas,GI,Girona,0
 GC,Las Palmas,GR,Granada,0
 GC,Las Palmas,GU,Guadalajara,0
@@ -876,20 +876,20 @@ GC,Las Palmas,SO,Soria,0
 GC,Las Palmas,SS,Gipuzkoa,0
 GC,Las Palmas,T,Tarragona,0
 GC,Las Palmas,TE,Teruel,0
-GC,Las Palmas,TF,Santa Cruz de Tenerife,2104
+GC,Las Palmas,TF,Santa Cruz de Tenerife,2259
 GC,Las Palmas,TO,Toledo,0
 GC,Las Palmas,V,Valencia/València,0
 GC,Las Palmas,VA,Valladolid,0
 GC,Las Palmas,VI,Araba/Álava,0
 GC,Las Palmas,Z,Zaragoza,0
 GC,Las Palmas,ZA,Zamora,0
-GI,Girona,A,Alicante/Alacant,6
+GI,Girona,A,Alicante/Alacant,7
 GI,Girona,AB,Albacete,0
 GI,Girona,AL,Almería,0
 GI,Girona,AV,Ávila,0
-GI,Girona,B,Barcelona,734
+GI,Girona,B,Barcelona,782
 GI,Girona,BA,Badajoz,0
-GI,Girona,BI,Bizkaia,2
+GI,Girona,BI,Bizkaia,3
 GI,Girona,BU,Burgos,0
 GI,Girona,C,A Coruña,0
 GI,Girona,CA,Cádiz,2
@@ -900,18 +900,18 @@ GI,Girona,CR,Ciudad Real,0
 GI,Girona,CS,Castellón/Castelló,2
 GI,Girona,CU,Cuenca,0
 GI,Girona,GC,Las Palmas,0
-GI,Girona,GI,Girona,3354
+GI,Girona,GI,Girona,3572
 GI,Girona,GR,Granada,3
 GI,Girona,GU,Guadalajara,1
 GI,Girona,H,Huelva,3
 GI,Girona,HU,Huesca,2
-GI,Girona,IB,Illes Balears,10
+GI,Girona,IB,Illes Balears,12
 GI,Girona,J,Jaén,2
-GI,Girona,L,Lleida,9
+GI,Girona,L,Lleida,11
 GI,Girona,LE,León,0
 GI,Girona,LO,La Rioja,1
 GI,Girona,LU,Lugo,1
-GI,Girona,M,Madrid,18
+GI,Girona,M,Madrid,19
 GI,Girona,MA,Málaga,4
 GI,Girona,ML,Melilla,0
 GI,Girona,MU,Murcia,5
@@ -925,56 +925,56 @@ GI,Girona,SA,Salamanca,1
 GI,Girona,SE,Sevilla,1
 GI,Girona,SG,Segovia,0
 GI,Girona,SO,Soria,0
-GI,Girona,SS,Gipuzkoa,0
-GI,Girona,T,Tarragona,7
+GI,Girona,SS,Gipuzkoa,1
+GI,Girona,T,Tarragona,8
 GI,Girona,TE,Teruel,0
 GI,Girona,TF,Santa Cruz de Tenerife,0
 GI,Girona,TO,Toledo,1
 GI,Girona,V,Valencia/València,4
 GI,Girona,VA,Valladolid,0
 GI,Girona,VI,Araba/Álava,0
-GI,Girona,Z,Zaragoza,4
+GI,Girona,Z,Zaragoza,5
 GI,Girona,ZA,Zamora,0
-GR,Granada,A,Alicante/Alacant,16
+GR,Granada,A,Alicante/Alacant,19
 GR,Granada,AB,Albacete,2
-GR,Granada,AL,Almería,89
+GR,Granada,AL,Almería,96
 GR,Granada,AV,Ávila,0
-GR,Granada,B,Barcelona,17
+GR,Granada,B,Barcelona,20
 GR,Granada,BA,Badajoz,5
 GR,Granada,BI,Bizkaia,16
 GR,Granada,BU,Burgos,0
-GR,Granada,C,A Coruña,10
-GR,Granada,CA,Cádiz,39
+GR,Granada,C,A Coruña,11
+GR,Granada,CA,Cádiz,42
 GR,Granada,CC,Cáceres,0
 GR,Granada,CE,Ceuta,0
-GR,Granada,CO,Córdoba,50
-GR,Granada,CR,Ciudad Real,6
-GR,Granada,CS,Castellón/Castelló,4
+GR,Granada,CO,Córdoba,51
+GR,Granada,CR,Ciudad Real,7
+GR,Granada,CS,Castellón/Castelló,5
 GR,Granada,CU,Cuenca,0
 GR,Granada,GC,Las Palmas,1
-GR,Granada,GI,Girona,5
-GR,Granada,GR,Granada,3884
+GR,Granada,GI,Girona,6
+GR,Granada,GR,Granada,4202
 GR,Granada,GU,Guadalajara,3
-GR,Granada,H,Huelva,10
+GR,Granada,H,Huelva,11
 GR,Granada,HU,Huesca,3
-GR,Granada,IB,Illes Balears,15
-GR,Granada,J,Jaén,96
+GR,Granada,IB,Illes Balears,18
+GR,Granada,J,Jaén,108
 GR,Granada,L,Lleida,0
 GR,Granada,LE,León,6
 GR,Granada,LO,La Rioja,1
 GR,Granada,LU,Lugo,2
-GR,Granada,M,Madrid,39
-GR,Granada,MA,Málaga,140
+GR,Granada,M,Madrid,46
+GR,Granada,MA,Málaga,159
 GR,Granada,ML,Melilla,0
-GR,Granada,MU,Murcia,17
-GR,Granada,NA,Navarra,0
+GR,Granada,MU,Murcia,19
+GR,Granada,NA,Navarra,1
 GR,Granada,O,Asturias,7
 GR,Granada,OU,Ourense,18
 GR,Granada,P,Palencia,0
-GR,Granada,PO,Pontevedra,86
-GR,Granada,S,Cantabria,2
+GR,Granada,PO,Pontevedra,87
+GR,Granada,S,Cantabria,3
 GR,Granada,SA,Salamanca,1
-GR,Granada,SE,Sevilla,52
+GR,Granada,SE,Sevilla,53
 GR,Granada,SG,Segovia,3
 GR,Granada,SO,Soria,1
 GR,Granada,SS,Gipuzkoa,2
@@ -982,31 +982,31 @@ GR,Granada,T,Tarragona,7
 GR,Granada,TE,Teruel,1
 GR,Granada,TF,Santa Cruz de Tenerife,1
 GR,Granada,TO,Toledo,4
-GR,Granada,V,Valencia/València,11
-GR,Granada,VA,Valladolid,0
+GR,Granada,V,Valencia/València,12
+GR,Granada,VA,Valladolid,1
 GR,Granada,VI,Araba/Álava,0
-GR,Granada,Z,Zaragoza,12
+GR,Granada,Z,Zaragoza,14
 GR,Granada,ZA,Zamora,0
 GU,Guadalajara,A,Alicante/Alacant,2
 GU,Guadalajara,AB,Albacete,0
 GU,Guadalajara,AL,Almería,0
-GU,Guadalajara,AV,Ávila,3
-GU,Guadalajara,B,Barcelona,3
-GU,Guadalajara,BA,Badajoz,1
+GU,Guadalajara,AV,Ávila,4
+GU,Guadalajara,B,Barcelona,4
+GU,Guadalajara,BA,Badajoz,2
 GU,Guadalajara,BI,Bizkaia,1
 GU,Guadalajara,BU,Burgos,0
-GU,Guadalajara,C,A Coruña,2
+GU,Guadalajara,C,A Coruña,3
 GU,Guadalajara,CA,Cádiz,0
 GU,Guadalajara,CC,Cáceres,0
 GU,Guadalajara,CE,Ceuta,0
 GU,Guadalajara,CO,Córdoba,0
 GU,Guadalajara,CR,Ciudad Real,2
-GU,Guadalajara,CS,Castellón/Castelló,2
-GU,Guadalajara,CU,Cuenca,45
+GU,Guadalajara,CS,Castellón/Castelló,4
+GU,Guadalajara,CU,Cuenca,48
 GU,Guadalajara,GC,Las Palmas,0
 GU,Guadalajara,GI,Girona,1
 GU,Guadalajara,GR,Granada,1
-GU,Guadalajara,GU,Guadalajara,433
+GU,Guadalajara,GU,Guadalajara,468
 GU,Guadalajara,H,Huelva,1
 GU,Guadalajara,HU,Huesca,0
 GU,Guadalajara,IB,Illes Balears,1
@@ -1015,10 +1015,10 @@ GU,Guadalajara,L,Lleida,0
 GU,Guadalajara,LE,León,1
 GU,Guadalajara,LO,La Rioja,0
 GU,Guadalajara,LU,Lugo,0
-GU,Guadalajara,M,Madrid,112
-GU,Guadalajara,MA,Málaga,4
+GU,Guadalajara,M,Madrid,120
+GU,Guadalajara,MA,Málaga,5
 GU,Guadalajara,ML,Melilla,0
-GU,Guadalajara,MU,Murcia,0
+GU,Guadalajara,MU,Murcia,1
 GU,Guadalajara,NA,Navarra,1
 GU,Guadalajara,O,Asturias,0
 GU,Guadalajara,OU,Ourense,0
@@ -1028,9 +1028,9 @@ GU,Guadalajara,S,Cantabria,0
 GU,Guadalajara,SA,Salamanca,0
 GU,Guadalajara,SE,Sevilla,1
 GU,Guadalajara,SG,Segovia,2
-GU,Guadalajara,SO,Soria,2
+GU,Guadalajara,SO,Soria,4
 GU,Guadalajara,SS,Gipuzkoa,0
-GU,Guadalajara,T,Tarragona,0
+GU,Guadalajara,T,Tarragona,1
 GU,Guadalajara,TE,Teruel,0
 GU,Guadalajara,TF,Santa Cruz de Tenerife,1
 GU,Guadalajara,TO,Toledo,4
@@ -1044,14 +1044,14 @@ H,Huelva,AB,Albacete,0
 H,Huelva,AL,Almería,2
 H,Huelva,AV,Ávila,2
 H,Huelva,B,Barcelona,2
-H,Huelva,BA,Badajoz,50
+H,Huelva,BA,Badajoz,53
 H,Huelva,BI,Bizkaia,1
 H,Huelva,BU,Burgos,1
 H,Huelva,C,A Coruña,1
-H,Huelva,CA,Cádiz,23
+H,Huelva,CA,Cádiz,26
 H,Huelva,CC,Cáceres,2
 H,Huelva,CE,Ceuta,0
-H,Huelva,CO,Córdoba,19
+H,Huelva,CO,Córdoba,22
 H,Huelva,CR,Ciudad Real,1
 H,Huelva,CS,Castellón/Castelló,0
 H,Huelva,CU,Cuenca,0
@@ -1059,15 +1059,15 @@ H,Huelva,GC,Las Palmas,0
 H,Huelva,GI,Girona,0
 H,Huelva,GR,Granada,3
 H,Huelva,GU,Guadalajara,0
-H,Huelva,H,Huelva,1990
+H,Huelva,H,Huelva,2160
 H,Huelva,HU,Huesca,0
 H,Huelva,IB,Illes Balears,2
-H,Huelva,J,Jaén,4
+H,Huelva,J,Jaén,6
 H,Huelva,L,Lleida,2
 H,Huelva,LE,León,0
 H,Huelva,LO,La Rioja,1
 H,Huelva,LU,Lugo,0
-H,Huelva,M,Madrid,8
+H,Huelva,M,Madrid,9
 H,Huelva,MA,Málaga,8
 H,Huelva,ML,Melilla,0
 H,Huelva,MU,Murcia,1
@@ -1077,8 +1077,8 @@ H,Huelva,OU,Ourense,1
 H,Huelva,P,Palencia,0
 H,Huelva,PO,Pontevedra,0
 H,Huelva,S,Cantabria,0
-H,Huelva,SA,Salamanca,1
-H,Huelva,SE,Sevilla,217
+H,Huelva,SA,Salamanca,2
+H,Huelva,SE,Sevilla,235
 H,Huelva,SG,Segovia,0
 H,Huelva,SO,Soria,0
 H,Huelva,SS,Gipuzkoa,0
@@ -1091,7 +1091,7 @@ H,Huelva,VA,Valladolid,1
 H,Huelva,VI,Araba/Álava,2
 H,Huelva,Z,Zaragoza,1
 H,Huelva,ZA,Zamora,0
-HU,Huesca,A,Alicante/Alacant,0
+HU,Huesca,A,Alicante/Alacant,1
 HU,Huesca,AB,Albacete,0
 HU,Huesca,AL,Almería,0
 HU,Huesca,AV,Ávila,0
@@ -1112,10 +1112,10 @@ HU,Huesca,GI,Girona,1
 HU,Huesca,GR,Granada,0
 HU,Huesca,GU,Guadalajara,0
 HU,Huesca,H,Huelva,0
-HU,Huesca,HU,Huesca,180
+HU,Huesca,HU,Huesca,203
 HU,Huesca,IB,Illes Balears,0
 HU,Huesca,J,Jaén,0
-HU,Huesca,L,Lleida,20
+HU,Huesca,L,Lleida,22
 HU,Huesca,LE,León,1
 HU,Huesca,LO,La Rioja,0
 HU,Huesca,LU,Lugo,0
@@ -1123,7 +1123,7 @@ HU,Huesca,M,Madrid,4
 HU,Huesca,MA,Málaga,0
 HU,Huesca,ML,Melilla,0
 HU,Huesca,MU,Murcia,0
-HU,Huesca,NA,Navarra,0
+HU,Huesca,NA,Navarra,1
 HU,Huesca,O,Asturias,0
 HU,Huesca,OU,Ourense,1
 HU,Huesca,P,Palencia,0
@@ -1143,7 +1143,7 @@ HU,Huesca,VA,Valladolid,0
 HU,Huesca,VI,Araba/Álava,0
 HU,Huesca,Z,Zaragoza,4
 HU,Huesca,ZA,Zamora,0
-IB,Illes Balears,A,Alicante/Alacant,7
+IB,Illes Balears,A,Alicante/Alacant,8
 IB,Illes Balears,AB,Albacete,0
 IB,Illes Balears,AL,Almería,5
 IB,Illes Balears,AV,Ávila,0
@@ -1152,12 +1152,12 @@ IB,Illes Balears,BA,Badajoz,5
 IB,Illes Balears,BI,Bizkaia,3
 IB,Illes Balears,BU,Burgos,0
 IB,Illes Balears,C,A Coruña,0
-IB,Illes Balears,CA,Cádiz,7
+IB,Illes Balears,CA,Cádiz,8
 IB,Illes Balears,CC,Cáceres,0
 IB,Illes Balears,CE,Ceuta,0
 IB,Illes Balears,CO,Córdoba,3
 IB,Illes Balears,CR,Ciudad Real,2
-IB,Illes Balears,CS,Castellón/Castelló,5
+IB,Illes Balears,CS,Castellón/Castelló,6
 IB,Illes Balears,CU,Cuenca,1
 IB,Illes Balears,GC,Las Palmas,0
 IB,Illes Balears,GI,Girona,3
@@ -1165,13 +1165,13 @@ IB,Illes Balears,GR,Granada,7
 IB,Illes Balears,GU,Guadalajara,1
 IB,Illes Balears,H,Huelva,0
 IB,Illes Balears,HU,Huesca,0
-IB,Illes Balears,IB,Illes Balears,9289
-IB,Illes Balears,J,Jaén,4
+IB,Illes Balears,IB,Illes Balears,9887
+IB,Illes Balears,J,Jaén,5
 IB,Illes Balears,L,Lleida,0
 IB,Illes Balears,LE,León,1
 IB,Illes Balears,LO,La Rioja,0
 IB,Illes Balears,LU,Lugo,2
-IB,Illes Balears,M,Madrid,95
+IB,Illes Balears,M,Madrid,99
 IB,Illes Balears,MA,Málaga,20
 IB,Illes Balears,ML,Melilla,0
 IB,Illes Balears,MU,Murcia,7
@@ -1182,14 +1182,14 @@ IB,Illes Balears,P,Palencia,0
 IB,Illes Balears,PO,Pontevedra,3
 IB,Illes Balears,S,Cantabria,3
 IB,Illes Balears,SA,Salamanca,0
-IB,Illes Balears,SE,Sevilla,15
+IB,Illes Balears,SE,Sevilla,16
 IB,Illes Balears,SG,Segovia,1
 IB,Illes Balears,SO,Soria,0
 IB,Illes Balears,SS,Gipuzkoa,3
 IB,Illes Balears,T,Tarragona,4
 IB,Illes Balears,TE,Teruel,0
 IB,Illes Balears,TF,Santa Cruz de Tenerife,0
-IB,Illes Balears,TO,Toledo,0
+IB,Illes Balears,TO,Toledo,1
 IB,Illes Balears,V,Valencia/València,23
 IB,Illes Balears,VA,Valladolid,1
 IB,Illes Balears,VI,Araba/Álava,0
@@ -1197,34 +1197,34 @@ IB,Illes Balears,Z,Zaragoza,2
 IB,Illes Balears,ZA,Zamora,0
 J,Jaén,A,Alicante/Alacant,6
 J,Jaén,AB,Albacete,4
-J,Jaén,AL,Almería,27
+J,Jaén,AL,Almería,31
 J,Jaén,AV,Ávila,1
 J,Jaén,B,Barcelona,5
 J,Jaén,BA,Badajoz,0
-J,Jaén,BI,Bizkaia,1
+J,Jaén,BI,Bizkaia,2
 J,Jaén,BU,Burgos,1
-J,Jaén,C,A Coruña,1
-J,Jaén,CA,Cádiz,17
+J,Jaén,C,A Coruña,2
+J,Jaén,CA,Cádiz,18
 J,Jaén,CC,Cáceres,1
 J,Jaén,CE,Ceuta,0
-J,Jaén,CO,Córdoba,50
-J,Jaén,CR,Ciudad Real,22
+J,Jaén,CO,Córdoba,55
+J,Jaén,CR,Ciudad Real,23
 J,Jaén,CS,Castellón/Castelló,0
 J,Jaén,CU,Cuenca,0
 J,Jaén,GC,Las Palmas,0
 J,Jaén,GI,Girona,0
-J,Jaén,GR,Granada,1168
-J,Jaén,GU,Guadalajara,2
+J,Jaén,GR,Granada,1283
+J,Jaén,GU,Guadalajara,3
 J,Jaén,H,Huelva,3
 J,Jaén,HU,Huesca,1
-J,Jaén,IB,Illes Balears,3
-J,Jaén,J,Jaén,1782
+J,Jaén,IB,Illes Balears,4
+J,Jaén,J,Jaén,1926
 J,Jaén,L,Lleida,0
 J,Jaén,LE,León,0
 J,Jaén,LO,La Rioja,1
 J,Jaén,LU,Lugo,1
-J,Jaén,M,Madrid,95
-J,Jaén,MA,Málaga,34
+J,Jaén,M,Madrid,110
+J,Jaén,MA,Málaga,39
 J,Jaén,ML,Melilla,0
 J,Jaén,MU,Murcia,2
 J,Jaén,NA,Navarra,2
@@ -1234,14 +1234,14 @@ J,Jaén,P,Palencia,0
 J,Jaén,PO,Pontevedra,3
 J,Jaén,S,Cantabria,1
 J,Jaén,SA,Salamanca,1
-J,Jaén,SE,Sevilla,13
+J,Jaén,SE,Sevilla,15
 J,Jaén,SG,Segovia,0
 J,Jaén,SO,Soria,1
 J,Jaén,SS,Gipuzkoa,0
 J,Jaén,T,Tarragona,1
 J,Jaén,TE,Teruel,0
 J,Jaén,TF,Santa Cruz de Tenerife,0
-J,Jaén,TO,Toledo,6
+J,Jaén,TO,Toledo,7
 J,Jaén,V,Valencia/València,5
 J,Jaén,VA,Valladolid,0
 J,Jaén,VI,Araba/Álava,0
@@ -1251,7 +1251,7 @@ L,Lleida,A,Alicante/Alacant,0
 L,Lleida,AB,Albacete,0
 L,Lleida,AL,Almería,0
 L,Lleida,AV,Ávila,0
-L,Lleida,B,Barcelona,49
+L,Lleida,B,Barcelona,51
 L,Lleida,BA,Badajoz,1
 L,Lleida,BI,Bizkaia,0
 L,Lleida,BU,Burgos,0
@@ -1263,22 +1263,22 @@ L,Lleida,CO,Córdoba,0
 L,Lleida,CR,Ciudad Real,0
 L,Lleida,CS,Castellón/Castelló,2
 L,Lleida,CU,Cuenca,1
-L,Lleida,GC,Las Palmas,0
+L,Lleida,GC,Las Palmas,1
 L,Lleida,GI,Girona,8
 L,Lleida,GR,Granada,0
 L,Lleida,GU,Guadalajara,1
 L,Lleida,H,Huelva,0
-L,Lleida,HU,Huesca,89
+L,Lleida,HU,Huesca,96
 L,Lleida,IB,Illes Balears,2
 L,Lleida,J,Jaén,0
-L,Lleida,L,Lleida,1091
+L,Lleida,L,Lleida,1164
 L,Lleida,LE,León,3
 L,Lleida,LO,La Rioja,0
 L,Lleida,LU,Lugo,0
 L,Lleida,M,Madrid,5
 L,Lleida,MA,Málaga,0
 L,Lleida,ML,Melilla,0
-L,Lleida,MU,Murcia,0
+L,Lleida,MU,Murcia,1
 L,Lleida,NA,Navarra,0
 L,Lleida,O,Asturias,0
 L,Lleida,OU,Ourense,0
@@ -1286,11 +1286,11 @@ L,Lleida,P,Palencia,0
 L,Lleida,PO,Pontevedra,0
 L,Lleida,S,Cantabria,0
 L,Lleida,SA,Salamanca,0
-L,Lleida,SE,Sevilla,0
+L,Lleida,SE,Sevilla,1
 L,Lleida,SG,Segovia,0
 L,Lleida,SO,Soria,0
 L,Lleida,SS,Gipuzkoa,1
-L,Lleida,T,Tarragona,43
+L,Lleida,T,Tarragona,44
 L,Lleida,TE,Teruel,5
 L,Lleida,TF,Santa Cruz de Tenerife,0
 L,Lleida,TO,Toledo,0
@@ -1299,14 +1299,14 @@ L,Lleida,VA,Valladolid,0
 L,Lleida,VI,Araba/Álava,0
 L,Lleida,Z,Zaragoza,11
 L,Lleida,ZA,Zamora,0
-LE,León,A,Alicante/Alacant,1
-LE,León,AB,Albacete,0
+LE,León,A,Alicante/Alacant,2
+LE,León,AB,Albacete,1
 LE,León,AL,Almería,0
 LE,León,AV,Ávila,1
 LE,León,B,Barcelona,6
 LE,León,BA,Badajoz,0
 LE,León,BI,Bizkaia,2
-LE,León,BU,Burgos,16
+LE,León,BU,Burgos,17
 LE,León,C,A Coruña,4
 LE,León,CA,Cádiz,1
 LE,León,CC,Cáceres,0
@@ -1322,22 +1322,22 @@ LE,León,GU,Guadalajara,0
 LE,León,H,Huelva,0
 LE,León,HU,Huesca,1
 LE,León,IB,Illes Balears,1
-LE,León,J,Jaén,3
+LE,León,J,Jaén,4
 LE,León,L,Lleida,0
-LE,León,LE,León,918
+LE,León,LE,León,976
 LE,León,LO,La Rioja,0
 LE,León,LU,Lugo,1
-LE,León,M,Madrid,19
+LE,León,M,Madrid,21
 LE,León,MA,Málaga,0
 LE,León,ML,Melilla,0
 LE,León,MU,Murcia,4
 LE,León,NA,Navarra,0
 LE,León,O,Asturias,18
-LE,León,OU,Ourense,9
-LE,León,P,Palencia,22
+LE,León,OU,Ourense,10
+LE,León,P,Palencia,24
 LE,León,PO,Pontevedra,0
 LE,León,S,Cantabria,0
-LE,León,SA,Salamanca,3
+LE,León,SA,Salamanca,5
 LE,León,SE,Sevilla,1
 LE,León,SG,Segovia,1
 LE,León,SO,Soria,0
@@ -1346,8 +1346,8 @@ LE,León,T,Tarragona,0
 LE,León,TE,Teruel,0
 LE,León,TF,Santa Cruz de Tenerife,0
 LE,León,TO,Toledo,1
-LE,León,V,Valencia/València,0
-LE,León,VA,Valladolid,19
+LE,León,V,Valencia/València,1
+LE,León,VA,Valladolid,21
 LE,León,VI,Araba/Álava,1
 LE,León,Z,Zaragoza,1
 LE,León,ZA,Zamora,38
@@ -1356,9 +1356,9 @@ LO,La Rioja,AB,Albacete,0
 LO,La Rioja,AL,Almería,0
 LO,La Rioja,AV,Ávila,0
 LO,La Rioja,B,Barcelona,4
-LO,La Rioja,BA,Badajoz,0
-LO,La Rioja,BI,Bizkaia,20
-LO,La Rioja,BU,Burgos,16
+LO,La Rioja,BA,Badajoz,1
+LO,La Rioja,BI,Bizkaia,22
+LO,La Rioja,BU,Burgos,17
 LO,La Rioja,C,A Coruña,2
 LO,La Rioja,CA,Cádiz,2
 LO,La Rioja,CC,Cáceres,0
@@ -1373,17 +1373,17 @@ LO,La Rioja,GR,Granada,0
 LO,La Rioja,GU,Guadalajara,0
 LO,La Rioja,H,Huelva,0
 LO,La Rioja,HU,Huesca,5
-LO,La Rioja,IB,Illes Balears,2
+LO,La Rioja,IB,Illes Balears,3
 LO,La Rioja,J,Jaén,1
 LO,La Rioja,L,Lleida,0
 LO,La Rioja,LE,León,1
-LO,La Rioja,LO,La Rioja,610
+LO,La Rioja,LO,La Rioja,674
 LO,La Rioja,LU,Lugo,0
 LO,La Rioja,M,Madrid,8
 LO,La Rioja,MA,Málaga,2
 LO,La Rioja,ML,Melilla,0
 LO,La Rioja,MU,Murcia,1
-LO,La Rioja,NA,Navarra,82
+LO,La Rioja,NA,Navarra,92
 LO,La Rioja,O,Asturias,2
 LO,La Rioja,OU,Ourense,0
 LO,La Rioja,P,Palencia,0
@@ -1392,15 +1392,15 @@ LO,La Rioja,S,Cantabria,4
 LO,La Rioja,SA,Salamanca,1
 LO,La Rioja,SE,Sevilla,0
 LO,La Rioja,SG,Segovia,0
-LO,La Rioja,SO,Soria,22
-LO,La Rioja,SS,Gipuzkoa,8
+LO,La Rioja,SO,Soria,25
+LO,La Rioja,SS,Gipuzkoa,9
 LO,La Rioja,T,Tarragona,1
 LO,La Rioja,TE,Teruel,1
 LO,La Rioja,TF,Santa Cruz de Tenerife,0
 LO,La Rioja,TO,Toledo,0
 LO,La Rioja,V,Valencia/València,2
 LO,La Rioja,VA,Valladolid,0
-LO,La Rioja,VI,Araba/Álava,26
+LO,La Rioja,VI,Araba/Álava,31
 LO,La Rioja,Z,Zaragoza,8
 LO,La Rioja,ZA,Zamora,0
 LU,Lugo,A,Alicante/Alacant,1
@@ -1411,7 +1411,7 @@ LU,Lugo,B,Barcelona,2
 LU,Lugo,BA,Badajoz,0
 LU,Lugo,BI,Bizkaia,1
 LU,Lugo,BU,Burgos,1
-LU,Lugo,C,A Coruña,41
+LU,Lugo,C,A Coruña,45
 LU,Lugo,CA,Cádiz,0
 LU,Lugo,CC,Cáceres,0
 LU,Lugo,CE,Ceuta,0
@@ -1428,16 +1428,16 @@ LU,Lugo,HU,Huesca,0
 LU,Lugo,IB,Illes Balears,0
 LU,Lugo,J,Jaén,0
 LU,Lugo,L,Lleida,0
-LU,Lugo,LE,León,13
+LU,Lugo,LE,León,15
 LU,Lugo,LO,La Rioja,0
-LU,Lugo,LU,Lugo,359
+LU,Lugo,LU,Lugo,383
 LU,Lugo,M,Madrid,2
 LU,Lugo,MA,Málaga,2
 LU,Lugo,ML,Melilla,0
 LU,Lugo,MU,Murcia,0
 LU,Lugo,NA,Navarra,0
-LU,Lugo,O,Asturias,38
-LU,Lugo,OU,Ourense,18
+LU,Lugo,O,Asturias,40
+LU,Lugo,OU,Ourense,21
 LU,Lugo,P,Palencia,1
 LU,Lugo,PO,Pontevedra,9
 LU,Lugo,S,Cantabria,0
@@ -1455,106 +1455,106 @@ LU,Lugo,VA,Valladolid,0
 LU,Lugo,VI,Araba/Álava,1
 LU,Lugo,Z,Zaragoza,0
 LU,Lugo,ZA,Zamora,0
-M,Madrid,A,Alicante/Alacant,551
-M,Madrid,AB,Albacete,148
-M,Madrid,AL,Almería,234
-M,Madrid,AV,Ávila,134
-M,Madrid,B,Barcelona,2240
-M,Madrid,BA,Badajoz,283
-M,Madrid,BI,Bizkaia,279
-M,Madrid,BU,Burgos,121
-M,Madrid,C,A Coruña,199
-M,Madrid,CA,Cádiz,314
-M,Madrid,CC,Cáceres,157
+M,Madrid,A,Alicante/Alacant,587
+M,Madrid,AB,Albacete,154
+M,Madrid,AL,Almería,250
+M,Madrid,AV,Ávila,145
+M,Madrid,B,Barcelona,2441
+M,Madrid,BA,Badajoz,315
+M,Madrid,BI,Bizkaia,300
+M,Madrid,BU,Burgos,131
+M,Madrid,C,A Coruña,209
+M,Madrid,CA,Cádiz,342
+M,Madrid,CC,Cáceres,162
 M,Madrid,CE,Ceuta,0
-M,Madrid,CO,Córdoba,136
-M,Madrid,CR,Ciudad Real,175
-M,Madrid,CS,Castellón/Castelló,192
-M,Madrid,CU,Cuenca,94
+M,Madrid,CO,Córdoba,158
+M,Madrid,CR,Ciudad Real,191
+M,Madrid,CS,Castellón/Castelló,209
+M,Madrid,CU,Cuenca,103
 M,Madrid,GC,Las Palmas,3
-M,Madrid,GI,Girona,346
-M,Madrid,GR,Granada,289
-M,Madrid,GU,Guadalajara,429
-M,Madrid,H,Huelva,82
-M,Madrid,HU,Huesca,89
-M,Madrid,IB,Illes Balears,948
-M,Madrid,J,Jaén,137
-M,Madrid,L,Lleida,135
-M,Madrid,LE,León,204
-M,Madrid,LO,La Rioja,103
-M,Madrid,LU,Lugo,52
-M,Madrid,M,Madrid,14774
-M,Madrid,MA,Málaga,414
+M,Madrid,GI,Girona,367
+M,Madrid,GR,Granada,314
+M,Madrid,GU,Guadalajara,457
+M,Madrid,H,Huelva,87
+M,Madrid,HU,Huesca,97
+M,Madrid,IB,Illes Balears,1041
+M,Madrid,J,Jaén,146
+M,Madrid,L,Lleida,143
+M,Madrid,LE,León,216
+M,Madrid,LO,La Rioja,107
+M,Madrid,LU,Lugo,59
+M,Madrid,M,Madrid,16176
+M,Madrid,MA,Málaga,445
 M,Madrid,ML,Melilla,0
-M,Madrid,MU,Murcia,390
-M,Madrid,NA,Navarra,160
-M,Madrid,O,Asturias,252
-M,Madrid,OU,Ourense,78
-M,Madrid,P,Palencia,42
-M,Madrid,PO,Pontevedra,229
-M,Madrid,S,Cantabria,242
-M,Madrid,SA,Salamanca,219
-M,Madrid,SE,Sevilla,356
-M,Madrid,SG,Segovia,94
-M,Madrid,SO,Soria,39
-M,Madrid,SS,Gipuzkoa,222
-M,Madrid,T,Tarragona,284
+M,Madrid,MU,Murcia,416
+M,Madrid,NA,Navarra,165
+M,Madrid,O,Asturias,265
+M,Madrid,OU,Ourense,83
+M,Madrid,P,Palencia,45
+M,Madrid,PO,Pontevedra,245
+M,Madrid,S,Cantabria,253
+M,Madrid,SA,Salamanca,229
+M,Madrid,SE,Sevilla,383
+M,Madrid,SG,Segovia,99
+M,Madrid,SO,Soria,41
+M,Madrid,SS,Gipuzkoa,240
+M,Madrid,T,Tarragona,306
 M,Madrid,TE,Teruel,34
-M,Madrid,TF,Santa Cruz de Tenerife,5
-M,Madrid,TO,Toledo,847
-M,Madrid,V,Valencia/València,693
-M,Madrid,VA,Valladolid,198
-M,Madrid,VI,Araba/Álava,73
-M,Madrid,Z,Zaragoza,221
-M,Madrid,ZA,Zamora,146
+M,Madrid,TF,Santa Cruz de Tenerife,6
+M,Madrid,TO,Toledo,917
+M,Madrid,V,Valencia/València,761
+M,Madrid,VA,Valladolid,218
+M,Madrid,VI,Araba/Álava,79
+M,Madrid,Z,Zaragoza,239
+M,Madrid,ZA,Zamora,159
 MA,Málaga,A,Alicante/Alacant,11
 MA,Málaga,AB,Albacete,3
-MA,Málaga,AL,Almería,36
+MA,Málaga,AL,Almería,40
 MA,Málaga,AV,Ávila,1
-MA,Málaga,B,Barcelona,32
-MA,Málaga,BA,Badajoz,13
+MA,Málaga,B,Barcelona,33
+MA,Málaga,BA,Badajoz,14
 MA,Málaga,BI,Bizkaia,17
 MA,Málaga,BU,Burgos,2
 MA,Málaga,C,A Coruña,11
-MA,Málaga,CA,Cádiz,297
-MA,Málaga,CC,Cáceres,3
+MA,Málaga,CA,Cádiz,321
+MA,Málaga,CC,Cáceres,4
 MA,Málaga,CE,Ceuta,2
-MA,Málaga,CO,Córdoba,168
-MA,Málaga,CR,Ciudad Real,12
+MA,Málaga,CO,Córdoba,186
+MA,Málaga,CR,Ciudad Real,13
 MA,Málaga,CS,Castellón/Castelló,4
 MA,Málaga,CU,Cuenca,2
 MA,Málaga,GC,Las Palmas,3
 MA,Málaga,GI,Girona,2
-MA,Málaga,GR,Granada,216
+MA,Málaga,GR,Granada,235
 MA,Málaga,GU,Guadalajara,3
-MA,Málaga,H,Huelva,18
+MA,Málaga,H,Huelva,20
 MA,Málaga,HU,Huesca,0
-MA,Málaga,IB,Illes Balears,11
-MA,Málaga,J,Jaén,62
-MA,Málaga,L,Lleida,0
+MA,Málaga,IB,Illes Balears,14
+MA,Málaga,J,Jaén,66
+MA,Málaga,L,Lleida,1
 MA,Málaga,LE,León,8
 MA,Málaga,LO,La Rioja,5
 MA,Málaga,LU,Lugo,1
-MA,Málaga,M,Madrid,145
-MA,Málaga,MA,Málaga,14753
-MA,Málaga,ML,Melilla,3
-MA,Málaga,MU,Murcia,13
+MA,Málaga,M,Madrid,150
+MA,Málaga,MA,Málaga,15804
+MA,Málaga,ML,Melilla,5
+MA,Málaga,MU,Murcia,14
 MA,Málaga,NA,Navarra,6
 MA,Málaga,O,Asturias,4
-MA,Málaga,OU,Ourense,5
+MA,Málaga,OU,Ourense,6
 MA,Málaga,P,Palencia,1
 MA,Málaga,PO,Pontevedra,8
 MA,Málaga,S,Cantabria,6
 MA,Málaga,SA,Salamanca,7
-MA,Málaga,SE,Sevilla,139
+MA,Málaga,SE,Sevilla,154
 MA,Málaga,SG,Segovia,0
 MA,Málaga,SO,Soria,2
-MA,Málaga,SS,Gipuzkoa,7
+MA,Málaga,SS,Gipuzkoa,8
 MA,Málaga,T,Tarragona,6
-MA,Málaga,TE,Teruel,0
+MA,Málaga,TE,Teruel,1
 MA,Málaga,TF,Santa Cruz de Tenerife,2
-MA,Málaga,TO,Toledo,14
-MA,Málaga,V,Valencia/València,18
+MA,Málaga,TO,Toledo,16
+MA,Málaga,V,Valencia/València,20
 MA,Málaga,VA,Valladolid,6
 MA,Málaga,VI,Araba/Álava,1
 MA,Málaga,Z,Zaragoza,7
@@ -1589,7 +1589,7 @@ ML,Melilla,LO,La Rioja,0
 ML,Melilla,LU,Lugo,0
 ML,Melilla,M,Madrid,0
 ML,Melilla,MA,Málaga,0
-ML,Melilla,ML,Melilla,681
+ML,Melilla,ML,Melilla,755
 ML,Melilla,MU,Murcia,0
 ML,Melilla,NA,Navarra,0
 ML,Melilla,O,Asturias,0
@@ -1611,40 +1611,40 @@ ML,Melilla,VA,Valladolid,0
 ML,Melilla,VI,Araba/Álava,0
 ML,Melilla,Z,Zaragoza,0
 ML,Melilla,ZA,Zamora,0
-MU,Murcia,A,Alicante/Alacant,1248
-MU,Murcia,AB,Albacete,44
-MU,Murcia,AL,Almería,159
+MU,Murcia,A,Alicante/Alacant,1376
+MU,Murcia,AB,Albacete,49
+MU,Murcia,AL,Almería,171
 MU,Murcia,AV,Ávila,0
-MU,Murcia,B,Barcelona,17
+MU,Murcia,B,Barcelona,18
 MU,Murcia,BA,Badajoz,1
-MU,Murcia,BI,Bizkaia,4
+MU,Murcia,BI,Bizkaia,5
 MU,Murcia,BU,Burgos,0
 MU,Murcia,C,A Coruña,2
-MU,Murcia,CA,Cádiz,5
+MU,Murcia,CA,Cádiz,6
 MU,Murcia,CC,Cáceres,1
 MU,Murcia,CE,Ceuta,0
-MU,Murcia,CO,Córdoba,4
-MU,Murcia,CR,Ciudad Real,5
+MU,Murcia,CO,Córdoba,5
+MU,Murcia,CR,Ciudad Real,6
 MU,Murcia,CS,Castellón/Castelló,9
 MU,Murcia,CU,Cuenca,4
 MU,Murcia,GC,Las Palmas,2
-MU,Murcia,GI,Girona,8
-MU,Murcia,GR,Granada,67
+MU,Murcia,GI,Girona,9
+MU,Murcia,GR,Granada,72
 MU,Murcia,GU,Guadalajara,2
 MU,Murcia,H,Huelva,3
 MU,Murcia,HU,Huesca,0
-MU,Murcia,IB,Illes Balears,19
+MU,Murcia,IB,Illes Balears,21
 MU,Murcia,J,Jaén,8
 MU,Murcia,L,Lleida,2
 MU,Murcia,LE,León,1
 MU,Murcia,LO,La Rioja,1
 MU,Murcia,LU,Lugo,1
-MU,Murcia,M,Madrid,55
+MU,Murcia,M,Madrid,60
 MU,Murcia,MA,Málaga,9
 MU,Murcia,ML,Melilla,1
-MU,Murcia,MU,Murcia,5889
+MU,Murcia,MU,Murcia,6484
 MU,Murcia,NA,Navarra,4
-MU,Murcia,O,Asturias,4
+MU,Murcia,O,Asturias,5
 MU,Murcia,OU,Ourense,0
 MU,Murcia,P,Palencia,0
 MU,Murcia,PO,Pontevedra,2
@@ -1658,7 +1658,7 @@ MU,Murcia,T,Tarragona,4
 MU,Murcia,TE,Teruel,0
 MU,Murcia,TF,Santa Cruz de Tenerife,4
 MU,Murcia,TO,Toledo,2
-MU,Murcia,V,Valencia/València,81
+MU,Murcia,V,Valencia/València,88
 MU,Murcia,VA,Valladolid,1
 MU,Murcia,VI,Araba/Álava,3
 MU,Murcia,Z,Zaragoza,0
@@ -1669,7 +1669,7 @@ NA,Navarra,AL,Almería,0
 NA,Navarra,AV,Ávila,0
 NA,Navarra,B,Barcelona,2
 NA,Navarra,BA,Badajoz,0
-NA,Navarra,BI,Bizkaia,9
+NA,Navarra,BI,Bizkaia,10
 NA,Navarra,BU,Burgos,4
 NA,Navarra,C,A Coruña,0
 NA,Navarra,CA,Cádiz,0
@@ -1683,20 +1683,20 @@ NA,Navarra,GC,Las Palmas,0
 NA,Navarra,GI,Girona,0
 NA,Navarra,GR,Granada,0
 NA,Navarra,GU,Guadalajara,0
-NA,Navarra,H,Huelva,1
+NA,Navarra,H,Huelva,2
 NA,Navarra,HU,Huesca,4
 NA,Navarra,IB,Illes Balears,1
 NA,Navarra,J,Jaén,1
 NA,Navarra,L,Lleida,3
 NA,Navarra,LE,León,0
-NA,Navarra,LO,La Rioja,281
+NA,Navarra,LO,La Rioja,308
 NA,Navarra,LU,Lugo,0
 NA,Navarra,M,Madrid,5
-NA,Navarra,MA,Málaga,3
+NA,Navarra,MA,Málaga,4
 NA,Navarra,ML,Melilla,0
 NA,Navarra,MU,Murcia,0
-NA,Navarra,NA,Navarra,1504
-NA,Navarra,O,Asturias,1
+NA,Navarra,NA,Navarra,1605
+NA,Navarra,O,Asturias,2
 NA,Navarra,OU,Ourense,0
 NA,Navarra,P,Palencia,1
 NA,Navarra,PO,Pontevedra,0
@@ -1704,19 +1704,19 @@ NA,Navarra,S,Cantabria,2
 NA,Navarra,SA,Salamanca,0
 NA,Navarra,SE,Sevilla,0
 NA,Navarra,SG,Segovia,0
-NA,Navarra,SO,Soria,15
-NA,Navarra,SS,Gipuzkoa,36
+NA,Navarra,SO,Soria,16
+NA,Navarra,SS,Gipuzkoa,40
 NA,Navarra,T,Tarragona,1
 NA,Navarra,TE,Teruel,3
-NA,Navarra,TF,Santa Cruz de Tenerife,0
+NA,Navarra,TF,Santa Cruz de Tenerife,1
 NA,Navarra,TO,Toledo,1
 NA,Navarra,V,Valencia/València,3
 NA,Navarra,VA,Valladolid,0
-NA,Navarra,VI,Araba/Álava,9
-NA,Navarra,Z,Zaragoza,34
+NA,Navarra,VI,Araba/Álava,10
+NA,Navarra,Z,Zaragoza,42
 NA,Navarra,ZA,Zamora,0
 O,Asturias,A,Alicante/Alacant,6
-O,Asturias,AB,Albacete,0
+O,Asturias,AB,Albacete,1
 O,Asturias,AL,Almería,1
 O,Asturias,AV,Ávila,0
 O,Asturias,B,Barcelona,8
@@ -1724,14 +1724,14 @@ O,Asturias,BA,Badajoz,3
 O,Asturias,BI,Bizkaia,11
 O,Asturias,BU,Burgos,2
 O,Asturias,C,A Coruña,13
-O,Asturias,CA,Cádiz,7
+O,Asturias,CA,Cádiz,8
 O,Asturias,CC,Cáceres,1
 O,Asturias,CE,Ceuta,0
 O,Asturias,CO,Córdoba,0
 O,Asturias,CR,Ciudad Real,2
 O,Asturias,CS,Castellón/Castelló,1
 O,Asturias,CU,Cuenca,0
-O,Asturias,GC,Las Palmas,1
+O,Asturias,GC,Las Palmas,2
 O,Asturias,GI,Girona,3
 O,Asturias,GR,Granada,1
 O,Asturias,GU,Guadalajara,3
@@ -1740,20 +1740,20 @@ O,Asturias,HU,Huesca,1
 O,Asturias,IB,Illes Balears,9
 O,Asturias,J,Jaén,0
 O,Asturias,L,Lleida,0
-O,Asturias,LE,León,53
+O,Asturias,LE,León,56
 O,Asturias,LO,La Rioja,4
-O,Asturias,LU,Lugo,19
-O,Asturias,M,Madrid,51
+O,Asturias,LU,Lugo,22
+O,Asturias,M,Madrid,53
 O,Asturias,MA,Málaga,3
 O,Asturias,ML,Melilla,0
-O,Asturias,MU,Murcia,4
+O,Asturias,MU,Murcia,7
 O,Asturias,NA,Navarra,3
-O,Asturias,O,Asturias,3454
+O,Asturias,O,Asturias,3674
 O,Asturias,OU,Ourense,2
 O,Asturias,P,Palencia,7
 O,Asturias,PO,Pontevedra,7
-O,Asturias,S,Cantabria,65
-O,Asturias,SA,Salamanca,4
+O,Asturias,S,Cantabria,69
+O,Asturias,SA,Salamanca,5
 O,Asturias,SE,Sevilla,2
 O,Asturias,SG,Segovia,3
 O,Asturias,SO,Soria,0
@@ -1762,7 +1762,7 @@ O,Asturias,T,Tarragona,0
 O,Asturias,TE,Teruel,0
 O,Asturias,TF,Santa Cruz de Tenerife,2
 O,Asturias,TO,Toledo,2
-O,Asturias,V,Valencia/València,3
+O,Asturias,V,Valencia/València,4
 O,Asturias,VA,Valladolid,10
 O,Asturias,VI,Araba/Álava,3
 O,Asturias,Z,Zaragoza,3
@@ -1775,7 +1775,7 @@ OU,Ourense,B,Barcelona,0
 OU,Ourense,BA,Badajoz,0
 OU,Ourense,BI,Bizkaia,0
 OU,Ourense,BU,Burgos,0
-OU,Ourense,C,A Coruña,4
+OU,Ourense,C,A Coruña,5
 OU,Ourense,CA,Cádiz,0
 OU,Ourense,CC,Cáceres,0
 OU,Ourense,CE,Ceuta,0
@@ -1794,16 +1794,16 @@ OU,Ourense,J,Jaén,0
 OU,Ourense,L,Lleida,0
 OU,Ourense,LE,León,1
 OU,Ourense,LO,La Rioja,1
-OU,Ourense,LU,Lugo,18
-OU,Ourense,M,Madrid,4
+OU,Ourense,LU,Lugo,21
+OU,Ourense,M,Madrid,7
 OU,Ourense,MA,Málaga,0
 OU,Ourense,ML,Melilla,0
 OU,Ourense,MU,Murcia,0
 OU,Ourense,NA,Navarra,0
-OU,Ourense,O,Asturias,0
-OU,Ourense,OU,Ourense,263
+OU,Ourense,O,Asturias,1
+OU,Ourense,OU,Ourense,278
 OU,Ourense,P,Palencia,0
-OU,Ourense,PO,Pontevedra,8
+OU,Ourense,PO,Pontevedra,9
 OU,Ourense,S,Cantabria,0
 OU,Ourense,SA,Salamanca,0
 OU,Ourense,SE,Sevilla,0
@@ -1844,7 +1844,7 @@ P,Palencia,HU,Huesca,0
 P,Palencia,IB,Illes Balears,0
 P,Palencia,J,Jaén,0
 P,Palencia,L,Lleida,0
-P,Palencia,LE,León,1
+P,Palencia,LE,León,2
 P,Palencia,LO,La Rioja,0
 P,Palencia,LU,Lugo,0
 P,Palencia,M,Madrid,3
@@ -1853,12 +1853,12 @@ P,Palencia,ML,Melilla,0
 P,Palencia,MU,Murcia,0
 P,Palencia,NA,Navarra,1
 P,Palencia,O,Asturias,1
-P,Palencia,OU,Ourense,2
-P,Palencia,P,Palencia,164
+P,Palencia,OU,Ourense,3
+P,Palencia,P,Palencia,178
 P,Palencia,PO,Pontevedra,0
-P,Palencia,S,Cantabria,67
+P,Palencia,S,Cantabria,69
 P,Palencia,SA,Salamanca,2
-P,Palencia,SE,Sevilla,0
+P,Palencia,SE,Sevilla,1
 P,Palencia,SG,Segovia,2
 P,Palencia,SO,Soria,0
 P,Palencia,SS,Gipuzkoa,3
@@ -1870,16 +1870,16 @@ P,Palencia,V,Valencia/València,1
 P,Palencia,VA,Valladolid,17
 P,Palencia,VI,Araba/Álava,0
 P,Palencia,Z,Zaragoza,0
-P,Palencia,ZA,Zamora,2
+P,Palencia,ZA,Zamora,3
 PO,Pontevedra,A,Alicante/Alacant,4
 PO,Pontevedra,AB,Albacete,0
-PO,Pontevedra,AL,Almería,0
+PO,Pontevedra,AL,Almería,1
 PO,Pontevedra,AV,Ávila,0
 PO,Pontevedra,B,Barcelona,8
 PO,Pontevedra,BA,Badajoz,1
 PO,Pontevedra,BI,Bizkaia,6
 PO,Pontevedra,BU,Burgos,1
-PO,Pontevedra,C,A Coruña,877
+PO,Pontevedra,C,A Coruña,952
 PO,Pontevedra,CA,Cádiz,7
 PO,Pontevedra,CC,Cáceres,2
 PO,Pontevedra,CE,Ceuta,0
@@ -1888,29 +1888,29 @@ PO,Pontevedra,CR,Ciudad Real,1
 PO,Pontevedra,CS,Castellón/Castelló,2
 PO,Pontevedra,CU,Cuenca,1
 PO,Pontevedra,GC,Las Palmas,0
-PO,Pontevedra,GI,Girona,0
+PO,Pontevedra,GI,Girona,1
 PO,Pontevedra,GR,Granada,1
-PO,Pontevedra,GU,Guadalajara,3
+PO,Pontevedra,GU,Guadalajara,4
 PO,Pontevedra,H,Huelva,0
 PO,Pontevedra,HU,Huesca,1
 PO,Pontevedra,IB,Illes Balears,2
 PO,Pontevedra,J,Jaén,1
 PO,Pontevedra,L,Lleida,0
-PO,Pontevedra,LE,León,16
+PO,Pontevedra,LE,León,19
 PO,Pontevedra,LO,La Rioja,0
-PO,Pontevedra,LU,Lugo,68
-PO,Pontevedra,M,Madrid,45
-PO,Pontevedra,MA,Málaga,2
+PO,Pontevedra,LU,Lugo,72
+PO,Pontevedra,M,Madrid,46
+PO,Pontevedra,MA,Málaga,4
 PO,Pontevedra,ML,Melilla,0
-PO,Pontevedra,MU,Murcia,1
+PO,Pontevedra,MU,Murcia,2
 PO,Pontevedra,NA,Navarra,0
-PO,Pontevedra,O,Asturias,8
-PO,Pontevedra,OU,Ourense,367
+PO,Pontevedra,O,Asturias,9
+PO,Pontevedra,OU,Ourense,392
 PO,Pontevedra,P,Palencia,0
-PO,Pontevedra,PO,Pontevedra,2778
+PO,Pontevedra,PO,Pontevedra,2948
 PO,Pontevedra,S,Cantabria,3
 PO,Pontevedra,SA,Salamanca,1
-PO,Pontevedra,SE,Sevilla,3
+PO,Pontevedra,SE,Sevilla,6
 PO,Pontevedra,SG,Segovia,1
 PO,Pontevedra,SO,Soria,0
 PO,Pontevedra,SS,Gipuzkoa,2
@@ -1918,10 +1918,10 @@ PO,Pontevedra,T,Tarragona,1
 PO,Pontevedra,TE,Teruel,0
 PO,Pontevedra,TF,Santa Cruz de Tenerife,0
 PO,Pontevedra,TO,Toledo,3
-PO,Pontevedra,V,Valencia/València,6
+PO,Pontevedra,V,Valencia/València,7
 PO,Pontevedra,VA,Valladolid,3
 PO,Pontevedra,VI,Araba/Álava,2
-PO,Pontevedra,Z,Zaragoza,5
+PO,Pontevedra,Z,Zaragoza,6
 PO,Pontevedra,ZA,Zamora,2
 S,Cantabria,A,Alicante/Alacant,0
 S,Cantabria,AB,Albacete,0
@@ -1929,14 +1929,14 @@ S,Cantabria,AL,Almería,0
 S,Cantabria,AV,Ávila,2
 S,Cantabria,B,Barcelona,4
 S,Cantabria,BA,Badajoz,0
-S,Cantabria,BI,Bizkaia,74
-S,Cantabria,BU,Burgos,12
-S,Cantabria,C,A Coruña,3
+S,Cantabria,BI,Bizkaia,77
+S,Cantabria,BU,Burgos,14
+S,Cantabria,C,A Coruña,4
 S,Cantabria,CA,Cádiz,2
 S,Cantabria,CC,Cáceres,3
 S,Cantabria,CE,Ceuta,0
 S,Cantabria,CO,Córdoba,0
-S,Cantabria,CR,Ciudad Real,1
+S,Cantabria,CR,Ciudad Real,2
 S,Cantabria,CS,Castellón/Castelló,0
 S,Cantabria,CU,Cuenca,0
 S,Cantabria,GC,Las Palmas,1
@@ -1951,21 +1951,21 @@ S,Cantabria,L,Lleida,0
 S,Cantabria,LE,León,3
 S,Cantabria,LO,La Rioja,2
 S,Cantabria,LU,Lugo,2
-S,Cantabria,M,Madrid,51
+S,Cantabria,M,Madrid,55
 S,Cantabria,MA,Málaga,1
 S,Cantabria,ML,Melilla,0
 S,Cantabria,MU,Murcia,1
-S,Cantabria,NA,Navarra,2
-S,Cantabria,O,Asturias,28
+S,Cantabria,NA,Navarra,3
+S,Cantabria,O,Asturias,32
 S,Cantabria,OU,Ourense,0
 S,Cantabria,P,Palencia,16
 S,Cantabria,PO,Pontevedra,2
-S,Cantabria,S,Cantabria,2239
+S,Cantabria,S,Cantabria,2389
 S,Cantabria,SA,Salamanca,1
 S,Cantabria,SE,Sevilla,1
 S,Cantabria,SG,Segovia,0
 S,Cantabria,SO,Soria,0
-S,Cantabria,SS,Gipuzkoa,2
+S,Cantabria,SS,Gipuzkoa,4
 S,Cantabria,T,Tarragona,0
 S,Cantabria,TE,Teruel,0
 S,Cantabria,TF,Santa Cruz de Tenerife,0
@@ -1978,16 +1978,16 @@ S,Cantabria,ZA,Zamora,2
 SA,Salamanca,A,Alicante/Alacant,0
 SA,Salamanca,AB,Albacete,0
 SA,Salamanca,AL,Almería,1
-SA,Salamanca,AV,Ávila,22
+SA,Salamanca,AV,Ávila,23
 SA,Salamanca,B,Barcelona,0
 SA,Salamanca,BA,Badajoz,6
-SA,Salamanca,BI,Bizkaia,2
+SA,Salamanca,BI,Bizkaia,3
 SA,Salamanca,BU,Burgos,2
 SA,Salamanca,C,A Coruña,1
 SA,Salamanca,CA,Cádiz,0
-SA,Salamanca,CC,Cáceres,43
+SA,Salamanca,CC,Cáceres,49
 SA,Salamanca,CE,Ceuta,0
-SA,Salamanca,CO,Córdoba,3
+SA,Salamanca,CO,Córdoba,4
 SA,Salamanca,CR,Ciudad Real,0
 SA,Salamanca,CS,Castellón/Castelló,0
 SA,Salamanca,CU,Cuenca,0
@@ -2003,7 +2003,7 @@ SA,Salamanca,L,Lleida,0
 SA,Salamanca,LE,León,0
 SA,Salamanca,LO,La Rioja,0
 SA,Salamanca,LU,Lugo,1
-SA,Salamanca,M,Madrid,10
+SA,Salamanca,M,Madrid,12
 SA,Salamanca,MA,Málaga,0
 SA,Salamanca,ML,Melilla,0
 SA,Salamanca,MU,Murcia,1
@@ -2013,7 +2013,7 @@ SA,Salamanca,OU,Ourense,0
 SA,Salamanca,P,Palencia,4
 SA,Salamanca,PO,Pontevedra,2
 SA,Salamanca,S,Cantabria,2
-SA,Salamanca,SA,Salamanca,508
+SA,Salamanca,SA,Salamanca,540
 SA,Salamanca,SE,Sevilla,2
 SA,Salamanca,SG,Segovia,1
 SA,Salamanca,SO,Soria,0
@@ -2026,47 +2026,47 @@ SA,Salamanca,V,Valencia/València,0
 SA,Salamanca,VA,Valladolid,13
 SA,Salamanca,VI,Araba/Álava,0
 SA,Salamanca,Z,Zaragoza,0
-SA,Salamanca,ZA,Zamora,37
+SA,Salamanca,ZA,Zamora,41
 SE,Sevilla,A,Alicante/Alacant,9
 SE,Sevilla,AB,Albacete,3
-SE,Sevilla,AL,Almería,862
+SE,Sevilla,AL,Almería,932
 SE,Sevilla,AV,Ávila,0
-SE,Sevilla,B,Barcelona,17
-SE,Sevilla,BA,Badajoz,52
+SE,Sevilla,B,Barcelona,19
+SE,Sevilla,BA,Badajoz,57
 SE,Sevilla,BI,Bizkaia,6
 SE,Sevilla,BU,Burgos,0
-SE,Sevilla,C,A Coruña,7
-SE,Sevilla,CA,Cádiz,176
-SE,Sevilla,CC,Cáceres,3
-SE,Sevilla,CE,Ceuta,1
-SE,Sevilla,CO,Córdoba,221
+SE,Sevilla,C,A Coruña,8
+SE,Sevilla,CA,Cádiz,193
+SE,Sevilla,CC,Cáceres,4
+SE,Sevilla,CE,Ceuta,2
+SE,Sevilla,CO,Córdoba,237
 SE,Sevilla,CR,Ciudad Real,2
 SE,Sevilla,CS,Castellón/Castelló,1
-SE,Sevilla,CU,Cuenca,0
+SE,Sevilla,CU,Cuenca,1
 SE,Sevilla,GC,Las Palmas,0
 SE,Sevilla,GI,Girona,1
-SE,Sevilla,GR,Granada,241
-SE,Sevilla,GU,Guadalajara,4
-SE,Sevilla,H,Huelva,285
+SE,Sevilla,GR,Granada,257
+SE,Sevilla,GU,Guadalajara,5
+SE,Sevilla,H,Huelva,307
 SE,Sevilla,HU,Huesca,3
 SE,Sevilla,IB,Illes Balears,11
-SE,Sevilla,J,Jaén,94
+SE,Sevilla,J,Jaén,102
 SE,Sevilla,L,Lleida,4
 SE,Sevilla,LE,León,3
 SE,Sevilla,LO,La Rioja,0
 SE,Sevilla,LU,Lugo,0
-SE,Sevilla,M,Madrid,82
-SE,Sevilla,MA,Málaga,857
+SE,Sevilla,M,Madrid,91
+SE,Sevilla,MA,Málaga,953
 SE,Sevilla,ML,Melilla,2
-SE,Sevilla,MU,Murcia,28
+SE,Sevilla,MU,Murcia,32
 SE,Sevilla,NA,Navarra,3
 SE,Sevilla,O,Asturias,7
-SE,Sevilla,OU,Ourense,1
+SE,Sevilla,OU,Ourense,2
 SE,Sevilla,P,Palencia,2
 SE,Sevilla,PO,Pontevedra,6
 SE,Sevilla,S,Cantabria,0
 SE,Sevilla,SA,Salamanca,2
-SE,Sevilla,SE,Sevilla,5421
+SE,Sevilla,SE,Sevilla,5886
 SE,Sevilla,SG,Segovia,1
 SE,Sevilla,SO,Soria,0
 SE,Sevilla,SS,Gipuzkoa,2
@@ -2074,68 +2074,68 @@ SE,Sevilla,T,Tarragona,6
 SE,Sevilla,TE,Teruel,0
 SE,Sevilla,TF,Santa Cruz de Tenerife,0
 SE,Sevilla,TO,Toledo,6
-SE,Sevilla,V,Valencia/València,12
+SE,Sevilla,V,Valencia/València,13
 SE,Sevilla,VA,Valladolid,3
 SE,Sevilla,VI,Araba/Álava,0
 SE,Sevilla,Z,Zaragoza,2
 SE,Sevilla,ZA,Zamora,2
-SG,Segovia,A,Alicante/Alacant,105
-SG,Segovia,AB,Albacete,10
-SG,Segovia,AL,Almería,28
-SG,Segovia,AV,Ávila,77
-SG,Segovia,B,Barcelona,342
-SG,Segovia,BA,Badajoz,31
-SG,Segovia,BI,Bizkaia,47
-SG,Segovia,BU,Burgos,21
-SG,Segovia,C,A Coruña,45
-SG,Segovia,CA,Cádiz,45
-SG,Segovia,CC,Cáceres,23
+SG,Segovia,A,Alicante/Alacant,107
+SG,Segovia,AB,Albacete,11
+SG,Segovia,AL,Almería,30
+SG,Segovia,AV,Ávila,82
+SG,Segovia,B,Barcelona,359
+SG,Segovia,BA,Badajoz,33
+SG,Segovia,BI,Bizkaia,53
+SG,Segovia,BU,Burgos,22
+SG,Segovia,C,A Coruña,47
+SG,Segovia,CA,Cádiz,46
+SG,Segovia,CC,Cáceres,26
 SG,Segovia,CE,Ceuta,0
-SG,Segovia,CO,Córdoba,26
-SG,Segovia,CR,Ciudad Real,44
+SG,Segovia,CO,Córdoba,29
+SG,Segovia,CR,Ciudad Real,46
 SG,Segovia,CS,Castellón/Castelló,34
-SG,Segovia,CU,Cuenca,36
+SG,Segovia,CU,Cuenca,38
 SG,Segovia,GC,Las Palmas,0
-SG,Segovia,GI,Girona,31
-SG,Segovia,GR,Granada,38
-SG,Segovia,GU,Guadalajara,99
-SG,Segovia,H,Huelva,28
-SG,Segovia,HU,Huesca,11
-SG,Segovia,IB,Illes Balears,61
-SG,Segovia,J,Jaén,28
-SG,Segovia,L,Lleida,16
+SG,Segovia,GI,Girona,33
+SG,Segovia,GR,Granada,42
+SG,Segovia,GU,Guadalajara,104
+SG,Segovia,H,Huelva,29
+SG,Segovia,HU,Huesca,12
+SG,Segovia,IB,Illes Balears,64
+SG,Segovia,J,Jaén,29
+SG,Segovia,L,Lleida,17
 SG,Segovia,LE,León,28
-SG,Segovia,LO,La Rioja,17
+SG,Segovia,LO,La Rioja,18
 SG,Segovia,LU,Lugo,7
-SG,Segovia,M,Madrid,7573
-SG,Segovia,MA,Málaga,99
+SG,Segovia,M,Madrid,8174
+SG,Segovia,MA,Málaga,100
 SG,Segovia,ML,Melilla,0
-SG,Segovia,MU,Murcia,53
-SG,Segovia,NA,Navarra,28
-SG,Segovia,O,Asturias,31
+SG,Segovia,MU,Murcia,54
+SG,Segovia,NA,Navarra,31
+SG,Segovia,O,Asturias,32
 SG,Segovia,OU,Ourense,16
 SG,Segovia,P,Palencia,9
-SG,Segovia,PO,Pontevedra,39
+SG,Segovia,PO,Pontevedra,40
 SG,Segovia,S,Cantabria,30
-SG,Segovia,SA,Salamanca,16
-SG,Segovia,SE,Sevilla,73
-SG,Segovia,SG,Segovia,181
+SG,Segovia,SA,Salamanca,18
+SG,Segovia,SE,Sevilla,80
+SG,Segovia,SG,Segovia,190
 SG,Segovia,SO,Soria,13
 SG,Segovia,SS,Gipuzkoa,31
-SG,Segovia,T,Tarragona,22
-SG,Segovia,TE,Teruel,8
+SG,Segovia,T,Tarragona,23
+SG,Segovia,TE,Teruel,10
 SG,Segovia,TF,Santa Cruz de Tenerife,0
-SG,Segovia,TO,Toledo,204
-SG,Segovia,V,Valencia/València,125
-SG,Segovia,VA,Valladolid,41
-SG,Segovia,VI,Araba/Álava,9
-SG,Segovia,Z,Zaragoza,69
+SG,Segovia,TO,Toledo,219
+SG,Segovia,V,Valencia/València,129
+SG,Segovia,VA,Valladolid,42
+SG,Segovia,VI,Araba/Álava,10
+SG,Segovia,Z,Zaragoza,73
 SG,Segovia,ZA,Zamora,16
 SO,Soria,A,Alicante/Alacant,0
 SO,Soria,AB,Albacete,0
 SO,Soria,AL,Almería,0
 SO,Soria,AV,Ávila,0
-SO,Soria,B,Barcelona,1
+SO,Soria,B,Barcelona,2
 SO,Soria,BA,Badajoz,0
 SO,Soria,BI,Bizkaia,2
 SO,Soria,BU,Burgos,0
@@ -2148,9 +2148,9 @@ SO,Soria,CR,Ciudad Real,1
 SO,Soria,CS,Castellón/Castelló,0
 SO,Soria,CU,Cuenca,0
 SO,Soria,GC,Las Palmas,0
-SO,Soria,GI,Girona,0
+SO,Soria,GI,Girona,1
 SO,Soria,GR,Granada,1
-SO,Soria,GU,Guadalajara,0
+SO,Soria,GU,Guadalajara,1
 SO,Soria,H,Huelva,0
 SO,Soria,HU,Huesca,0
 SO,Soria,IB,Illes Balears,1
@@ -2163,7 +2163,7 @@ SO,Soria,M,Madrid,1
 SO,Soria,MA,Málaga,0
 SO,Soria,ML,Melilla,0
 SO,Soria,MU,Murcia,1
-SO,Soria,NA,Navarra,1
+SO,Soria,NA,Navarra,2
 SO,Soria,O,Asturias,0
 SO,Soria,OU,Ourense,0
 SO,Soria,P,Palencia,0
@@ -2171,9 +2171,9 @@ SO,Soria,PO,Pontevedra,1
 SO,Soria,S,Cantabria,0
 SO,Soria,SA,Salamanca,0
 SO,Soria,SE,Sevilla,0
-SO,Soria,SG,Segovia,0
-SO,Soria,SO,Soria,78
-SO,Soria,SS,Gipuzkoa,0
+SO,Soria,SG,Segovia,2
+SO,Soria,SO,Soria,81
+SO,Soria,SS,Gipuzkoa,1
 SO,Soria,T,Tarragona,0
 SO,Soria,TE,Teruel,0
 SO,Soria,TF,Santa Cruz de Tenerife,0
@@ -2181,15 +2181,15 @@ SO,Soria,TO,Toledo,0
 SO,Soria,V,Valencia/València,0
 SO,Soria,VA,Valladolid,0
 SO,Soria,VI,Araba/Álava,0
-SO,Soria,Z,Zaragoza,0
+SO,Soria,Z,Zaragoza,1
 SO,Soria,ZA,Zamora,0
-SS,Gipuzkoa,A,Alicante/Alacant,3
+SS,Gipuzkoa,A,Alicante/Alacant,4
 SS,Gipuzkoa,AB,Albacete,0
 SS,Gipuzkoa,AL,Almería,0
 SS,Gipuzkoa,AV,Ávila,1
 SS,Gipuzkoa,B,Barcelona,7
-SS,Gipuzkoa,BA,Badajoz,0
-SS,Gipuzkoa,BI,Bizkaia,42
+SS,Gipuzkoa,BA,Badajoz,1
+SS,Gipuzkoa,BI,Bizkaia,43
 SS,Gipuzkoa,BU,Burgos,1
 SS,Gipuzkoa,C,A Coruña,1
 SS,Gipuzkoa,CA,Cádiz,2
@@ -2208,14 +2208,14 @@ SS,Gipuzkoa,HU,Huesca,0
 SS,Gipuzkoa,IB,Illes Balears,2
 SS,Gipuzkoa,J,Jaén,1
 SS,Gipuzkoa,L,Lleida,2
-SS,Gipuzkoa,LE,León,2
-SS,Gipuzkoa,LO,La Rioja,6
+SS,Gipuzkoa,LE,León,3
+SS,Gipuzkoa,LO,La Rioja,8
 SS,Gipuzkoa,LU,Lugo,1
-SS,Gipuzkoa,M,Madrid,17
+SS,Gipuzkoa,M,Madrid,19
 SS,Gipuzkoa,MA,Málaga,3
 SS,Gipuzkoa,ML,Melilla,0
 SS,Gipuzkoa,MU,Murcia,2
-SS,Gipuzkoa,NA,Navarra,30
+SS,Gipuzkoa,NA,Navarra,31
 SS,Gipuzkoa,O,Asturias,3
 SS,Gipuzkoa,OU,Ourense,0
 SS,Gipuzkoa,P,Palencia,0
@@ -2225,46 +2225,46 @@ SS,Gipuzkoa,SA,Salamanca,0
 SS,Gipuzkoa,SE,Sevilla,1
 SS,Gipuzkoa,SG,Segovia,0
 SS,Gipuzkoa,SO,Soria,0
-SS,Gipuzkoa,SS,Gipuzkoa,2675
-SS,Gipuzkoa,T,Tarragona,2
+SS,Gipuzkoa,SS,Gipuzkoa,2862
+SS,Gipuzkoa,T,Tarragona,3
 SS,Gipuzkoa,TE,Teruel,0
 SS,Gipuzkoa,TF,Santa Cruz de Tenerife,0
 SS,Gipuzkoa,TO,Toledo,1
-SS,Gipuzkoa,V,Valencia/València,4
+SS,Gipuzkoa,V,Valencia/València,6
 SS,Gipuzkoa,VA,Valladolid,1
 SS,Gipuzkoa,VI,Araba/Álava,5
 SS,Gipuzkoa,Z,Zaragoza,6
 SS,Gipuzkoa,ZA,Zamora,1
-T,Tarragona,A,Alicante/Alacant,8
+T,Tarragona,A,Alicante/Alacant,9
 T,Tarragona,AB,Albacete,1
-T,Tarragona,AL,Almería,2
+T,Tarragona,AL,Almería,3
 T,Tarragona,AV,Ávila,0
-T,Tarragona,B,Barcelona,263
+T,Tarragona,B,Barcelona,273
 T,Tarragona,BA,Badajoz,2
 T,Tarragona,BI,Bizkaia,4
-T,Tarragona,BU,Burgos,1
+T,Tarragona,BU,Burgos,2
 T,Tarragona,C,A Coruña,5
 T,Tarragona,CA,Cádiz,3
 T,Tarragona,CC,Cáceres,1
 T,Tarragona,CE,Ceuta,0
 T,Tarragona,CO,Córdoba,3
 T,Tarragona,CR,Ciudad Real,4
-T,Tarragona,CS,Castellón/Castelló,137
+T,Tarragona,CS,Castellón/Castelló,150
 T,Tarragona,CU,Cuenca,0
 T,Tarragona,GC,Las Palmas,0
 T,Tarragona,GI,Girona,14
 T,Tarragona,GR,Granada,5
 T,Tarragona,GU,Guadalajara,0
 T,Tarragona,H,Huelva,2
-T,Tarragona,HU,Huesca,10
-T,Tarragona,IB,Illes Balears,18
+T,Tarragona,HU,Huesca,12
+T,Tarragona,IB,Illes Balears,21
 T,Tarragona,J,Jaén,4
-T,Tarragona,L,Lleida,84
+T,Tarragona,L,Lleida,89
 T,Tarragona,LE,León,3
 T,Tarragona,LO,La Rioja,3
 T,Tarragona,LU,Lugo,1
-T,Tarragona,M,Madrid,24
-T,Tarragona,MA,Málaga,6
+T,Tarragona,M,Madrid,26
+T,Tarragona,MA,Málaga,7
 T,Tarragona,ML,Melilla,0
 T,Tarragona,MU,Murcia,5
 T,Tarragona,NA,Navarra,2
@@ -2274,18 +2274,18 @@ T,Tarragona,P,Palencia,1
 T,Tarragona,PO,Pontevedra,3
 T,Tarragona,S,Cantabria,4
 T,Tarragona,SA,Salamanca,2
-T,Tarragona,SE,Sevilla,2
+T,Tarragona,SE,Sevilla,4
 T,Tarragona,SG,Segovia,0
 T,Tarragona,SO,Soria,0
 T,Tarragona,SS,Gipuzkoa,6
-T,Tarragona,T,Tarragona,3847
-T,Tarragona,TE,Teruel,5
+T,Tarragona,T,Tarragona,4136
+T,Tarragona,TE,Teruel,8
 T,Tarragona,TF,Santa Cruz de Tenerife,0
-T,Tarragona,TO,Toledo,3
-T,Tarragona,V,Valencia/València,28
+T,Tarragona,TO,Toledo,5
+T,Tarragona,V,Valencia/València,29
 T,Tarragona,VA,Valladolid,2
 T,Tarragona,VI,Araba/Álava,3
-T,Tarragona,Z,Zaragoza,8
+T,Tarragona,Z,Zaragoza,9
 T,Tarragona,ZA,Zamora,0
 TE,Teruel,A,Alicante/Alacant,3
 TE,Teruel,AB,Albacete,0
@@ -2331,13 +2331,13 @@ TE,Teruel,SG,Segovia,0
 TE,Teruel,SO,Soria,0
 TE,Teruel,SS,Gipuzkoa,1
 TE,Teruel,T,Tarragona,3
-TE,Teruel,TE,Teruel,245
+TE,Teruel,TE,Teruel,275
 TE,Teruel,TF,Santa Cruz de Tenerife,0
 TE,Teruel,TO,Toledo,0
 TE,Teruel,V,Valencia/València,7
 TE,Teruel,VA,Valladolid,0
 TE,Teruel,VI,Araba/Álava,0
-TE,Teruel,Z,Zaragoza,12
+TE,Teruel,Z,Zaragoza,13
 TE,Teruel,ZA,Zamora,0
 TF,Santa Cruz de Tenerife,A,Alicante/Alacant,0
 TF,Santa Cruz de Tenerife,AB,Albacete,0
@@ -2355,7 +2355,7 @@ TF,Santa Cruz de Tenerife,CO,Córdoba,0
 TF,Santa Cruz de Tenerife,CR,Ciudad Real,0
 TF,Santa Cruz de Tenerife,CS,Castellón/Castelló,0
 TF,Santa Cruz de Tenerife,CU,Cuenca,0
-TF,Santa Cruz de Tenerife,GC,Las Palmas,698
+TF,Santa Cruz de Tenerife,GC,Las Palmas,763
 TF,Santa Cruz de Tenerife,GI,Girona,0
 TF,Santa Cruz de Tenerife,GR,Granada,0
 TF,Santa Cruz de Tenerife,GU,Guadalajara,0
@@ -2384,7 +2384,7 @@ TF,Santa Cruz de Tenerife,SO,Soria,0
 TF,Santa Cruz de Tenerife,SS,Gipuzkoa,0
 TF,Santa Cruz de Tenerife,T,Tarragona,0
 TF,Santa Cruz de Tenerife,TE,Teruel,0
-TF,Santa Cruz de Tenerife,TF,Santa Cruz de Tenerife,4544
+TF,Santa Cruz de Tenerife,TF,Santa Cruz de Tenerife,4945
 TF,Santa Cruz de Tenerife,TO,Toledo,0
 TF,Santa Cruz de Tenerife,V,Valencia/València,0
 TF,Santa Cruz de Tenerife,VA,Valladolid,0
@@ -2394,22 +2394,22 @@ TF,Santa Cruz de Tenerife,ZA,Zamora,0
 TO,Toledo,A,Alicante/Alacant,5
 TO,Toledo,AB,Albacete,5
 TO,Toledo,AL,Almería,1
-TO,Toledo,AV,Ávila,29
-TO,Toledo,B,Barcelona,8
+TO,Toledo,AV,Ávila,33
+TO,Toledo,B,Barcelona,9
 TO,Toledo,BA,Badajoz,4
 TO,Toledo,BI,Bizkaia,3
 TO,Toledo,BU,Burgos,2
-TO,Toledo,C,A Coruña,3
-TO,Toledo,CA,Cádiz,3
-TO,Toledo,CC,Cáceres,38
+TO,Toledo,C,A Coruña,4
+TO,Toledo,CA,Cádiz,4
+TO,Toledo,CC,Cáceres,43
 TO,Toledo,CE,Ceuta,0
 TO,Toledo,CO,Córdoba,4
-TO,Toledo,CR,Ciudad Real,46
+TO,Toledo,CR,Ciudad Real,48
 TO,Toledo,CS,Castellón/Castelló,5
-TO,Toledo,CU,Cuenca,8
+TO,Toledo,CU,Cuenca,9
 TO,Toledo,GC,Las Palmas,0
 TO,Toledo,GI,Girona,2
-TO,Toledo,GR,Granada,3
+TO,Toledo,GR,Granada,5
 TO,Toledo,GU,Guadalajara,6
 TO,Toledo,H,Huelva,4
 TO,Toledo,HU,Huesca,0
@@ -2419,16 +2419,16 @@ TO,Toledo,L,Lleida,0
 TO,Toledo,LE,León,2
 TO,Toledo,LO,La Rioja,0
 TO,Toledo,LU,Lugo,2
-TO,Toledo,M,Madrid,174
+TO,Toledo,M,Madrid,194
 TO,Toledo,MA,Málaga,6
 TO,Toledo,ML,Melilla,0
-TO,Toledo,MU,Murcia,8
+TO,Toledo,MU,Murcia,10
 TO,Toledo,NA,Navarra,0
 TO,Toledo,O,Asturias,3
 TO,Toledo,OU,Ourense,1
 TO,Toledo,P,Palencia,0
 TO,Toledo,PO,Pontevedra,1
-TO,Toledo,S,Cantabria,3
+TO,Toledo,S,Cantabria,5
 TO,Toledo,SA,Salamanca,2
 TO,Toledo,SE,Sevilla,3
 TO,Toledo,SG,Segovia,0
@@ -2437,75 +2437,75 @@ TO,Toledo,SS,Gipuzkoa,4
 TO,Toledo,T,Tarragona,3
 TO,Toledo,TE,Teruel,0
 TO,Toledo,TF,Santa Cruz de Tenerife,0
-TO,Toledo,TO,Toledo,750
-TO,Toledo,V,Valencia/València,5
+TO,Toledo,TO,Toledo,787
+TO,Toledo,V,Valencia/València,6
 TO,Toledo,VA,Valladolid,0
 TO,Toledo,VI,Araba/Álava,0
 TO,Toledo,Z,Zaragoza,1
 TO,Toledo,ZA,Zamora,1
-V,Valencia/València,A,Alicante/Alacant,694
-V,Valencia/València,AB,Albacete,34
-V,Valencia/València,AL,Almería,10
+V,Valencia/València,A,Alicante/Alacant,741
+V,Valencia/València,AB,Albacete,35
+V,Valencia/València,AL,Almería,11
 V,Valencia/València,AV,Ávila,4
-V,Valencia/València,B,Barcelona,67
+V,Valencia/València,B,Barcelona,74
 V,Valencia/València,BA,Badajoz,2
 V,Valencia/València,BI,Bizkaia,8
 V,Valencia/València,BU,Burgos,9
-V,Valencia/València,C,A Coruña,14
-V,Valencia/València,CA,Cádiz,21
+V,Valencia/València,C,A Coruña,16
+V,Valencia/València,CA,Cádiz,22
 V,Valencia/València,CC,Cáceres,5
 V,Valencia/València,CE,Ceuta,0
-V,Valencia/València,CO,Córdoba,16
-V,Valencia/València,CR,Ciudad Real,10
-V,Valencia/València,CS,Castellón/Castelló,491
-V,Valencia/València,CU,Cuenca,30
-V,Valencia/València,GC,Las Palmas,0
-V,Valencia/València,GI,Girona,8
-V,Valencia/València,GR,Granada,14
+V,Valencia/València,CO,Córdoba,17
+V,Valencia/València,CR,Ciudad Real,11
+V,Valencia/València,CS,Castellón/Castelló,528
+V,Valencia/València,CU,Cuenca,33
+V,Valencia/València,GC,Las Palmas,1
+V,Valencia/València,GI,Girona,11
+V,Valencia/València,GR,Granada,16
 V,Valencia/València,GU,Guadalajara,3
-V,Valencia/València,H,Huelva,5
+V,Valencia/València,H,Huelva,6
 V,Valencia/València,HU,Huesca,7
-V,Valencia/València,IB,Illes Balears,349
+V,Valencia/València,IB,Illes Balears,375
 V,Valencia/València,J,Jaén,12
 V,Valencia/València,L,Lleida,6
-V,Valencia/València,LE,León,6
-V,Valencia/València,LO,La Rioja,2
-V,Valencia/València,LU,Lugo,5
-V,Valencia/València,M,Madrid,123
+V,Valencia/València,LE,León,8
+V,Valencia/València,LO,La Rioja,4
+V,Valencia/València,LU,Lugo,6
+V,Valencia/València,M,Madrid,141
 V,Valencia/València,MA,Málaga,29
 V,Valencia/València,ML,Melilla,0
-V,Valencia/València,MU,Murcia,48
+V,Valencia/València,MU,Murcia,51
 V,Valencia/València,NA,Navarra,14
-V,Valencia/València,O,Asturias,5
+V,Valencia/València,O,Asturias,6
 V,Valencia/València,OU,Ourense,4
 V,Valencia/València,P,Palencia,3
 V,Valencia/València,PO,Pontevedra,9
-V,Valencia/València,S,Cantabria,6
-V,Valencia/València,SA,Salamanca,1
-V,Valencia/València,SE,Sevilla,18
+V,Valencia/València,S,Cantabria,7
+V,Valencia/València,SA,Salamanca,2
+V,Valencia/València,SE,Sevilla,23
 V,Valencia/València,SG,Segovia,1
 V,Valencia/València,SO,Soria,0
-V,Valencia/València,SS,Gipuzkoa,5
-V,Valencia/València,T,Tarragona,9
-V,Valencia/València,TE,Teruel,33
+V,Valencia/València,SS,Gipuzkoa,6
+V,Valencia/València,T,Tarragona,12
+V,Valencia/València,TE,Teruel,35
 V,Valencia/València,TF,Santa Cruz de Tenerife,0
-V,Valencia/València,TO,Toledo,20
-V,Valencia/València,V,Valencia/València,11323
+V,Valencia/València,TO,Toledo,21
+V,Valencia/València,V,Valencia/València,12315
 V,Valencia/València,VA,Valladolid,7
 V,Valencia/València,VI,Araba/Álava,1
-V,Valencia/València,Z,Zaragoza,14
+V,Valencia/València,Z,Zaragoza,15
 V,Valencia/València,ZA,Zamora,2
 VA,Valladolid,A,Alicante/Alacant,1
 VA,Valladolid,AB,Albacete,0
 VA,Valladolid,AL,Almería,0
-VA,Valladolid,AV,Ávila,20
+VA,Valladolid,AV,Ávila,23
 VA,Valladolid,B,Barcelona,3
 VA,Valladolid,BA,Badajoz,1
 VA,Valladolid,BI,Bizkaia,4
-VA,Valladolid,BU,Burgos,26
+VA,Valladolid,BU,Burgos,27
 VA,Valladolid,C,A Coruña,3
 VA,Valladolid,CA,Cádiz,1
-VA,Valladolid,CC,Cáceres,6
+VA,Valladolid,CC,Cáceres,7
 VA,Valladolid,CE,Ceuta,0
 VA,Valladolid,CO,Córdoba,3
 VA,Valladolid,CR,Ciudad Real,1
@@ -2520,41 +2520,41 @@ VA,Valladolid,HU,Huesca,0
 VA,Valladolid,IB,Illes Balears,0
 VA,Valladolid,J,Jaén,2
 VA,Valladolid,L,Lleida,0
-VA,Valladolid,LE,León,40
+VA,Valladolid,LE,León,44
 VA,Valladolid,LO,La Rioja,1
 VA,Valladolid,LU,Lugo,1
-VA,Valladolid,M,Madrid,89
+VA,Valladolid,M,Madrid,98
 VA,Valladolid,MA,Málaga,3
 VA,Valladolid,ML,Melilla,0
 VA,Valladolid,MU,Murcia,2
 VA,Valladolid,NA,Navarra,0
 VA,Valladolid,O,Asturias,4
-VA,Valladolid,OU,Ourense,1
-VA,Valladolid,P,Palencia,103
+VA,Valladolid,OU,Ourense,2
+VA,Valladolid,P,Palencia,113
 VA,Valladolid,PO,Pontevedra,4
 VA,Valladolid,S,Cantabria,7
-VA,Valladolid,SA,Salamanca,55
+VA,Valladolid,SA,Salamanca,65
 VA,Valladolid,SE,Sevilla,2
-VA,Valladolid,SG,Segovia,38
+VA,Valladolid,SG,Segovia,40
 VA,Valladolid,SO,Soria,4
 VA,Valladolid,SS,Gipuzkoa,5
 VA,Valladolid,T,Tarragona,0
 VA,Valladolid,TE,Teruel,0
 VA,Valladolid,TF,Santa Cruz de Tenerife,0
 VA,Valladolid,TO,Toledo,8
-VA,Valladolid,V,Valencia/València,10
-VA,Valladolid,VA,Valladolid,1394
+VA,Valladolid,V,Valencia/València,11
+VA,Valladolid,VA,Valladolid,1528
 VA,Valladolid,VI,Araba/Álava,1
 VA,Valladolid,Z,Zaragoza,3
-VA,Valladolid,ZA,Zamora,56
+VA,Valladolid,ZA,Zamora,61
 VI,Araba/Álava,A,Alicante/Alacant,0
-VI,Araba/Álava,AB,Albacete,0
+VI,Araba/Álava,AB,Albacete,1
 VI,Araba/Álava,AL,Almería,1
 VI,Araba/Álava,AV,Ávila,0
-VI,Araba/Álava,B,Barcelona,3
+VI,Araba/Álava,B,Barcelona,4
 VI,Araba/Álava,BA,Badajoz,1
-VI,Araba/Álava,BI,Bizkaia,103
-VI,Araba/Álava,BU,Burgos,59
+VI,Araba/Álava,BI,Bizkaia,104
+VI,Araba/Álava,BU,Burgos,65
 VI,Araba/Álava,C,A Coruña,0
 VI,Araba/Álava,CA,Cádiz,34
 VI,Araba/Álava,CC,Cáceres,0
@@ -2566,20 +2566,20 @@ VI,Araba/Álava,CU,Cuenca,0
 VI,Araba/Álava,GC,Las Palmas,0
 VI,Araba/Álava,GI,Girona,0
 VI,Araba/Álava,GR,Granada,0
-VI,Araba/Álava,GU,Guadalajara,0
+VI,Araba/Álava,GU,Guadalajara,1
 VI,Araba/Álava,H,Huelva,2
 VI,Araba/Álava,HU,Huesca,1
 VI,Araba/Álava,IB,Illes Balears,0
 VI,Araba/Álava,J,Jaén,2
 VI,Araba/Álava,L,Lleida,0
 VI,Araba/Álava,LE,León,0
-VI,Araba/Álava,LO,La Rioja,17
+VI,Araba/Álava,LO,La Rioja,18
 VI,Araba/Álava,LU,Lugo,2
-VI,Araba/Álava,M,Madrid,29
+VI,Araba/Álava,M,Madrid,56
 VI,Araba/Álava,MA,Málaga,2
 VI,Araba/Álava,ML,Melilla,0
 VI,Araba/Álava,MU,Murcia,1
-VI,Araba/Álava,NA,Navarra,16
+VI,Araba/Álava,NA,Navarra,17
 VI,Araba/Álava,O,Asturias,3
 VI,Araba/Álava,OU,Ourense,2
 VI,Araba/Álava,P,Palencia,1
@@ -2589,68 +2589,68 @@ VI,Araba/Álava,SA,Salamanca,0
 VI,Araba/Álava,SE,Sevilla,9
 VI,Araba/Álava,SG,Segovia,0
 VI,Araba/Álava,SO,Soria,0
-VI,Araba/Álava,SS,Gipuzkoa,51
+VI,Araba/Álava,SS,Gipuzkoa,53
 VI,Araba/Álava,T,Tarragona,0
 VI,Araba/Álava,TE,Teruel,0
 VI,Araba/Álava,TF,Santa Cruz de Tenerife,0
 VI,Araba/Álava,TO,Toledo,1
 VI,Araba/Álava,V,Valencia/València,1
 VI,Araba/Álava,VA,Valladolid,2
-VI,Araba/Álava,VI,Araba/Álava,721
+VI,Araba/Álava,VI,Araba/Álava,786
 VI,Araba/Álava,Z,Zaragoza,0
 VI,Araba/Álava,ZA,Zamora,1
-Z,Zaragoza,A,Alicante/Alacant,14
+Z,Zaragoza,A,Alicante/Alacant,15
 Z,Zaragoza,AB,Albacete,3
 Z,Zaragoza,AL,Almería,1
-Z,Zaragoza,AV,Ávila,1
-Z,Zaragoza,B,Barcelona,26
-Z,Zaragoza,BA,Badajoz,5
-Z,Zaragoza,BI,Bizkaia,21
+Z,Zaragoza,AV,Ávila,2
+Z,Zaragoza,B,Barcelona,30
+Z,Zaragoza,BA,Badajoz,6
+Z,Zaragoza,BI,Bizkaia,24
 Z,Zaragoza,BU,Burgos,3
 Z,Zaragoza,C,A Coruña,2
-Z,Zaragoza,CA,Cádiz,3
+Z,Zaragoza,CA,Cádiz,4
 Z,Zaragoza,CC,Cáceres,3
 Z,Zaragoza,CE,Ceuta,0
 Z,Zaragoza,CO,Córdoba,4
 Z,Zaragoza,CR,Ciudad Real,4
-Z,Zaragoza,CS,Castellón/Castelló,10
-Z,Zaragoza,CU,Cuenca,2
+Z,Zaragoza,CS,Castellón/Castelló,14
+Z,Zaragoza,CU,Cuenca,3
 Z,Zaragoza,GC,Las Palmas,0
 Z,Zaragoza,GI,Girona,2
 Z,Zaragoza,GR,Granada,2
 Z,Zaragoza,GU,Guadalajara,6
 Z,Zaragoza,H,Huelva,1
-Z,Zaragoza,HU,Huesca,193
+Z,Zaragoza,HU,Huesca,218
 Z,Zaragoza,IB,Illes Balears,12
 Z,Zaragoza,J,Jaén,4
-Z,Zaragoza,L,Lleida,93
+Z,Zaragoza,L,Lleida,105
 Z,Zaragoza,LE,León,1
-Z,Zaragoza,LO,La Rioja,23
+Z,Zaragoza,LO,La Rioja,27
 Z,Zaragoza,LU,Lugo,0
-Z,Zaragoza,M,Madrid,236
+Z,Zaragoza,M,Madrid,266
 Z,Zaragoza,MA,Málaga,7
 Z,Zaragoza,ML,Melilla,0
-Z,Zaragoza,MU,Murcia,10
-Z,Zaragoza,NA,Navarra,190
+Z,Zaragoza,MU,Murcia,11
+Z,Zaragoza,NA,Navarra,208
 Z,Zaragoza,O,Asturias,5
 Z,Zaragoza,OU,Ourense,3
 Z,Zaragoza,P,Palencia,2
 Z,Zaragoza,PO,Pontevedra,5
-Z,Zaragoza,S,Cantabria,5
+Z,Zaragoza,S,Cantabria,6
 Z,Zaragoza,SA,Salamanca,3
-Z,Zaragoza,SE,Sevilla,20
+Z,Zaragoza,SE,Sevilla,23
 Z,Zaragoza,SG,Segovia,2
 Z,Zaragoza,SO,Soria,24
-Z,Zaragoza,SS,Gipuzkoa,26
-Z,Zaragoza,T,Tarragona,19
-Z,Zaragoza,TE,Teruel,87
+Z,Zaragoza,SS,Gipuzkoa,28
+Z,Zaragoza,T,Tarragona,21
+Z,Zaragoza,TE,Teruel,94
 Z,Zaragoza,TF,Santa Cruz de Tenerife,0
-Z,Zaragoza,TO,Toledo,5
-Z,Zaragoza,V,Valencia/València,18
+Z,Zaragoza,TO,Toledo,6
+Z,Zaragoza,V,Valencia/València,21
 Z,Zaragoza,VA,Valladolid,3
-Z,Zaragoza,VI,Araba/Álava,13
-Z,Zaragoza,Z,Zaragoza,3293
-Z,Zaragoza,ZA,Zamora,1
+Z,Zaragoza,VI,Araba/Álava,15
+Z,Zaragoza,Z,Zaragoza,3565
+Z,Zaragoza,ZA,Zamora,2
 ZA,Zamora,A,Alicante/Alacant,0
 ZA,Zamora,AB,Albacete,0
 ZA,Zamora,AL,Almería,0
@@ -2669,7 +2669,7 @@ ZA,Zamora,CS,Castellón/Castelló,0
 ZA,Zamora,CU,Cuenca,0
 ZA,Zamora,GC,Las Palmas,0
 ZA,Zamora,GI,Girona,0
-ZA,Zamora,GR,Granada,0
+ZA,Zamora,GR,Granada,1
 ZA,Zamora,GU,Guadalajara,0
 ZA,Zamora,H,Huelva,0
 ZA,Zamora,HU,Huesca,0
@@ -2686,10 +2686,10 @@ ZA,Zamora,MU,Murcia,0
 ZA,Zamora,NA,Navarra,0
 ZA,Zamora,O,Asturias,0
 ZA,Zamora,OU,Ourense,0
-ZA,Zamora,P,Palencia,1
-ZA,Zamora,PO,Pontevedra,0
+ZA,Zamora,P,Palencia,2
+ZA,Zamora,PO,Pontevedra,2
 ZA,Zamora,S,Cantabria,1
-ZA,Zamora,SA,Salamanca,5
+ZA,Zamora,SA,Salamanca,6
 ZA,Zamora,SE,Sevilla,0
 ZA,Zamora,SG,Segovia,0
 ZA,Zamora,SO,Soria,0
@@ -2699,7 +2699,7 @@ ZA,Zamora,TE,Teruel,0
 ZA,Zamora,TF,Santa Cruz de Tenerife,0
 ZA,Zamora,TO,Toledo,0
 ZA,Zamora,V,Valencia/València,0
-ZA,Zamora,VA,Valladolid,4
+ZA,Zamora,VA,Valladolid,5
 ZA,Zamora,VI,Araba/Álava,1
-ZA,Zamora,Z,Zaragoza,1
-ZA,Zamora,ZA,Zamora,83
+ZA,Zamora,Z,Zaragoza,2
+ZA,Zamora,ZA,Zamora,95

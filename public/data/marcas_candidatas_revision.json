@@ -21,18 +21,19 @@
       "variantes_observadas": [
         {
           "valor_observado": "3PLUSCOCO",
-          "recuento": 29
+          "recuento": 31
         }
       ],
-      "recuento_nuevas_matriculaciones": 29,
+      "recuento_nuevas_matriculaciones": 31,
       "periodos_observados": [
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 24,
+        "90": 26,
         "91": 5
       },
       "coincidencias_inventario": [],
@@ -46,10 +47,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "AIXAM",
-          "recuento": 123
+          "recuento": 136
         }
       ],
-      "recuento_nuevas_matriculaciones": 123,
+      "recuento_nuevas_matriculaciones": 136,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -60,10 +61,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 123
+        "90": 136
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -76,10 +78,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "AJP",
-          "recuento": 70
+          "recuento": 76
         }
       ],
-      "recuento_nuevas_matriculaciones": 70,
+      "recuento_nuevas_matriculaciones": 76,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -90,10 +92,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 70
+        "50": 76
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -162,10 +165,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "APRILIA",
-          "recuento": 3901
+          "recuento": 4224
         }
       ],
-      "recuento_nuevas_matriculaciones": 3901,
+      "recuento_nuevas_matriculaciones": 4224,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -176,12 +179,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 3217,
-        "51": 69,
-        "90": 615
+        "50": 3466,
+        "51": 71,
+        "90": 687
       },
       "coincidencias_inventario": [
         {
@@ -200,10 +204,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "ARENA",
-          "recuento": 30
+          "recuento": 32
         }
       ],
-      "recuento_nuevas_matriculaciones": 30,
+      "recuento_nuevas_matriculaciones": 32,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -214,10 +218,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 30
+        "50": 32
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -230,10 +235,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "ARIIC",
-          "recuento": 15
+          "recuento": 18
         }
       ],
-      "recuento_nuevas_matriculaciones": 15,
+      "recuento_nuevas_matriculaciones": 18,
       "periodos_observados": [
         "2026-01",
         "2026-03",
@@ -241,10 +246,11 @@
         "2026-05",
         "2026-07",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 15
+        "50": 18
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -345,10 +351,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "BAJAJ",
-          "recuento": 1156
+          "recuento": 1253
         }
       ],
-      "recuento_nuevas_matriculaciones": 1156,
+      "recuento_nuevas_matriculaciones": 1253,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -359,11 +365,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 989,
-        "51": 167
+        "50": 1074,
+        "51": 179
       },
       "coincidencias_inventario": [
         {
@@ -382,17 +389,18 @@
       "variantes_observadas": [
         {
           "valor_observado": "BEIJIBAO",
-          "recuento": 5
+          "recuento": 12
         }
       ],
-      "recuento_nuevas_matriculaciones": 5,
+      "recuento_nuevas_matriculaciones": 12,
       "periodos_observados": [
         "2026-07",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 5
+        "90": 12
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -405,10 +413,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "BENDA",
-          "recuento": 991
+          "recuento": 1041
         }
       ],
-      "recuento_nuevas_matriculaciones": 991,
+      "recuento_nuevas_matriculaciones": 1041,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -419,10 +427,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 991
+        "50": 1041
       },
       "coincidencias_inventario": [
         {
@@ -441,10 +450,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "BENELLI",
-          "recuento": 989
+          "recuento": 1072
         }
       ],
-      "recuento_nuevas_matriculaciones": 989,
+      "recuento_nuevas_matriculaciones": 1072,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -455,10 +464,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 988,
+        "50": 1071,
         "51": 1
       },
       "coincidencias_inventario": [
@@ -499,10 +509,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "BETA",
-          "recuento": 1239
+          "recuento": 1356
         }
       ],
-      "recuento_nuevas_matriculaciones": 1239,
+      "recuento_nuevas_matriculaciones": 1356,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -513,13 +523,14 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 776,
+        "50": 847,
         "51": 1,
-        "90": 459,
-        "91": 3
+        "90": 504,
+        "91": 4
       },
       "coincidencias_inventario": [
         {
@@ -559,10 +570,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "BMW",
-          "recuento": 10794
+          "recuento": 11638
         }
       ],
-      "recuento_nuevas_matriculaciones": 10794,
+      "recuento_nuevas_matriculaciones": 11638,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -573,10 +584,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 10783,
+        "50": 11627,
         "51": 9,
         "90": 2
       },
@@ -591,10 +603,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "BRIXTON",
-          "recuento": 114
+          "recuento": 122
         }
       ],
-      "recuento_nuevas_matriculaciones": 114,
+      "recuento_nuevas_matriculaciones": 122,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -605,10 +617,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 114
+        "50": 122
       },
       "coincidencias_inventario": [
         {
@@ -649,10 +662,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "BSA",
-          "recuento": 181
+          "recuento": 190
         }
       ],
-      "recuento_nuevas_matriculaciones": 181,
+      "recuento_nuevas_matriculaciones": 190,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -663,10 +676,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 181
+        "50": 190
       },
       "coincidencias_inventario": [
         {
@@ -724,6 +738,27 @@
       "nota": "Una observación de matriculación no acredita por sí sola comercialización vigente, importador actual ni red de venta o posventa."
     },
     {
+      "marca_normalizada": "canomobility",
+      "variantes_observadas": [
+        {
+          "valor_observado": "CANOMOBILITY",
+          "recuento": 1
+        }
+      ],
+      "recuento_nuevas_matriculaciones": 1,
+      "periodos_observados": [
+        "2026-11"
+      ],
+      "tipos_vehiculo": {
+        "50": 1
+      },
+      "coincidencias_inventario": [],
+      "estado_revision": "nueva_candidata",
+      "fuente": "DGT MATRABA microdatos mensuales",
+      "criterio": "CLAVE_TRAMITE=1; NUEVO_USADO=N; COD_TIPO en 50,51,90,91",
+      "nota": "Una observación de matriculación no acredita por sí sola comercialización vigente, importador actual ni red de venta o posventa."
+    },
+    {
       "marca_normalizada": "carnielli",
       "variantes_observadas": [
         {
@@ -770,10 +805,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "CECOTEC",
-          "recuento": 218
+          "recuento": 242
         }
       ],
-      "recuento_nuevas_matriculaciones": 218,
+      "recuento_nuevas_matriculaciones": 242,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -784,12 +819,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 106,
+        "50": 113,
         "51": 1,
-        "90": 111
+        "90": 128
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -802,10 +838,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "CFMOTO",
-          "recuento": 4052
+          "recuento": 4430
         }
       ],
-      "recuento_nuevas_matriculaciones": 4052,
+      "recuento_nuevas_matriculaciones": 4430,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -816,10 +852,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 4045,
+        "50": 4423,
         "51": 7
       },
       "coincidencias_inventario": [
@@ -839,10 +876,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "CHIHUI",
-          "recuento": 16
+          "recuento": 18
         }
       ],
-      "recuento_nuevas_matriculaciones": 16,
+      "recuento_nuevas_matriculaciones": 18,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -851,10 +888,11 @@
         "2026-05",
         "2026-06",
         "2026-07",
-        "2026-09"
+        "2026-09",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 16
+        "90": 18
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -867,19 +905,20 @@
       "variantes_observadas": [
         {
           "valor_observado": "CITROEN",
-          "recuento": 18
+          "recuento": 24
         }
       ],
-      "recuento_nuevas_matriculaciones": 18,
+      "recuento_nuevas_matriculaciones": 24,
       "periodos_observados": [
         "2026-01",
         "2026-03",
         "2026-06",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 17,
+        "90": 23,
         "91": 1
       },
       "coincidencias_inventario": [],
@@ -893,16 +932,17 @@
       "variantes_observadas": [
         {
           "valor_observado": "COOPOP",
-          "recuento": 2
+          "recuento": 3
         }
       ],
-      "recuento_nuevas_matriculaciones": 2,
+      "recuento_nuevas_matriculaciones": 3,
       "periodos_observados": [
         "2026-05",
-        "2026-07"
+        "2026-07",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 2
+        "90": 3
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -915,10 +955,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "CYCLONE",
-          "recuento": 1565
+          "recuento": 1856
         }
       ],
-      "recuento_nuevas_matriculaciones": 1565,
+      "recuento_nuevas_matriculaciones": 1856,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -929,10 +969,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 1563,
+        "50": 1854,
         "51": 2
       },
       "coincidencias_inventario": [
@@ -1000,10 +1041,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "DERBI",
-          "recuento": 61
+          "recuento": 66
         }
       ],
-      "recuento_nuevas_matriculaciones": 61,
+      "recuento_nuevas_matriculaciones": 66,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -1014,10 +1055,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 61
+        "90": 66
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -1030,15 +1072,16 @@
       "variantes_observadas": [
         {
           "valor_observado": "DH",
-          "recuento": 1
+          "recuento": 2
         }
       ],
-      "recuento_nuevas_matriculaciones": 1,
+      "recuento_nuevas_matriculaciones": 2,
       "periodos_observados": [
-        "2026-05"
+        "2026-05",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 1
+        "90": 2
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -1141,16 +1184,17 @@
       "variantes_observadas": [
         {
           "valor_observado": "DOFERN",
-          "recuento": 2
+          "recuento": 3
         }
       ],
-      "recuento_nuevas_matriculaciones": 2,
+      "recuento_nuevas_matriculaciones": 3,
       "periodos_observados": [
         "2026-01",
-        "2026-07"
+        "2026-07",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 2
+        "50": 3
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -1163,18 +1207,19 @@
       "variantes_observadas": [
         {
           "valor_observado": "DOOHAN",
-          "recuento": 3
+          "recuento": 4
         }
       ],
-      "recuento_nuevas_matriculaciones": 3,
+      "recuento_nuevas_matriculaciones": 4,
       "periodos_observados": [
         "2026-01",
         "2026-07",
-        "2026-08"
+        "2026-08",
+        "2026-11"
       ],
       "tipos_vehiculo": {
         "90": 1,
-        "91": 2
+        "91": 3
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -1187,10 +1232,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "DUCATI",
-          "recuento": 1922
+          "recuento": 2096
         }
       ],
-      "recuento_nuevas_matriculaciones": 1922,
+      "recuento_nuevas_matriculaciones": 2096,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -1201,11 +1246,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 1918,
-        "90": 4
+        "50": 2091,
+        "90": 5
       },
       "coincidencias_inventario": [
         {
@@ -1224,10 +1270,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "E-BROH",
-          "recuento": 34
+          "recuento": 38
         }
       ],
-      "recuento_nuevas_matriculaciones": 34,
+      "recuento_nuevas_matriculaciones": 38,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -1238,10 +1284,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 26,
+        "50": 30,
         "90": 8
       },
       "coincidencias_inventario": [],
@@ -1280,10 +1327,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "E RIDE PRO",
-          "recuento": 43
+          "recuento": 48
         }
       ],
-      "recuento_nuevas_matriculaciones": 43,
+      "recuento_nuevas_matriculaciones": 48,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -1294,11 +1341,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 33,
-        "90": 10
+        "50": 34,
+        "90": 14
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -1311,18 +1359,19 @@
       "variantes_observadas": [
         {
           "valor_observado": "E-ZI",
-          "recuento": 10
+          "recuento": 12
         }
       ],
-      "recuento_nuevas_matriculaciones": 10,
+      "recuento_nuevas_matriculaciones": 12,
       "periodos_observados": [
         "2026-01",
         "2026-06",
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 9,
+        "50": 11,
         "90": 1
       },
       "coincidencias_inventario": [],
@@ -1357,16 +1406,17 @@
       "variantes_observadas": [
         {
           "valor_observado": "ECOOTER",
-          "recuento": 5
+          "recuento": 24
         }
       ],
-      "recuento_nuevas_matriculaciones": 5,
+      "recuento_nuevas_matriculaciones": 24,
       "periodos_observados": [
         "2026-02",
-        "2026-07"
+        "2026-07",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 5
+        "50": 24
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -1379,10 +1429,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "EFUN",
-          "recuento": 556
+          "recuento": 592
         }
       ],
-      "recuento_nuevas_matriculaciones": 556,
+      "recuento_nuevas_matriculaciones": 592,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -1393,11 +1443,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 532,
-        "90": 24
+        "50": 567,
+        "90": 25
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -1410,10 +1461,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "ELECTRIC MOTION",
-          "recuento": 20
+          "recuento": 22
         }
       ],
-      "recuento_nuevas_matriculaciones": 20,
+      "recuento_nuevas_matriculaciones": 22,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -1422,10 +1473,11 @@
         "2026-06",
         "2026-07",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 20
+        "50": 22
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -1598,10 +1650,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "FANTIC MOTOR",
-          "recuento": 261
+          "recuento": 281
         }
       ],
-      "recuento_nuevas_matriculaciones": 261,
+      "recuento_nuevas_matriculaciones": 281,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -1612,12 +1664,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 146,
-        "51": 10,
-        "90": 105
+        "50": 155,
+        "51": 14,
+        "90": 112
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -1653,10 +1706,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "FD MOTORS",
-          "recuento": 7
+          "recuento": 8
         }
       ],
-      "recuento_nuevas_matriculaciones": 7,
+      "recuento_nuevas_matriculaciones": 8,
       "periodos_observados": [
         "2026-02",
         "2026-03",
@@ -1664,11 +1717,12 @@
         "2026-05",
         "2026-06",
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-11"
       ],
       "tipos_vehiculo": {
         "50": 5,
-        "90": 2
+        "90": 3
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -1707,10 +1761,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "FELQ",
-          "recuento": 42
+          "recuento": 43
         }
       ],
-      "recuento_nuevas_matriculaciones": 42,
+      "recuento_nuevas_matriculaciones": 43,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -1721,12 +1775,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
         "50": 18,
         "51": 2,
-        "90": 22
+        "90": 23
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -1739,15 +1794,37 @@
       "variantes_observadas": [
         {
           "valor_observado": "FIAT",
-          "recuento": 1
+          "recuento": 4
         }
       ],
-      "recuento_nuevas_matriculaciones": 1,
+      "recuento_nuevas_matriculaciones": 4,
       "periodos_observados": [
-        "2026-04"
+        "2026-04",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 1
+        "90": 4
+      },
+      "coincidencias_inventario": [],
+      "estado_revision": "nueva_candidata",
+      "fuente": "DGT MATRABA microdatos mensuales",
+      "criterio": "CLAVE_TRAMITE=1; NUEVO_USADO=N; COD_TIPO en 50,51,90,91",
+      "nota": "Una observación de matriculación no acredita por sí sola comercialización vigente, importador actual ni red de venta o posventa."
+    },
+    {
+      "marca_normalizada": "fosti",
+      "variantes_observadas": [
+        {
+          "valor_observado": "FOSTI",
+          "recuento": 3
+        }
+      ],
+      "recuento_nuevas_matriculaciones": 3,
+      "periodos_observados": [
+        "2026-11"
+      ],
+      "tipos_vehiculo": {
+        "50": 3
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -1869,16 +1946,17 @@
       "variantes_observadas": [
         {
           "valor_observado": "GAC MOBYLETTE",
-          "recuento": 2
+          "recuento": 3
         }
       ],
-      "recuento_nuevas_matriculaciones": 2,
+      "recuento_nuevas_matriculaciones": 3,
       "periodos_observados": [
         "2026-01",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 2
+        "90": 3
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -1891,10 +1969,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "GASGAS",
-          "recuento": 186
+          "recuento": 211
         }
       ],
-      "recuento_nuevas_matriculaciones": 186,
+      "recuento_nuevas_matriculaciones": 211,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -1905,10 +1983,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 186
+        "50": 211
       },
       "coincidencias_inventario": [
         {
@@ -1982,6 +2061,27 @@
       "tipos_vehiculo": {
         "50": 1,
         "90": 3
+      },
+      "coincidencias_inventario": [],
+      "estado_revision": "nueva_candidata",
+      "fuente": "DGT MATRABA microdatos mensuales",
+      "criterio": "CLAVE_TRAMITE=1; NUEVO_USADO=N; COD_TIPO en 50,51,90,91",
+      "nota": "Una observación de matriculación no acredita por sí sola comercialización vigente, importador actual ni red de venta o posventa."
+    },
+    {
+      "marca_normalizada": "gimson",
+      "variantes_observadas": [
+        {
+          "valor_observado": "GIMSON",
+          "recuento": 1
+        }
+      ],
+      "recuento_nuevas_matriculaciones": 1,
+      "periodos_observados": [
+        "2026-11"
+      ],
+      "tipos_vehiculo": {
+        "90": 1
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -2128,10 +2228,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "HARLEY-DAVIDSON",
-          "recuento": 634
+          "recuento": 719
         }
       ],
-      "recuento_nuevas_matriculaciones": 634,
+      "recuento_nuevas_matriculaciones": 719,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -2142,10 +2242,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 634
+        "50": 719
       },
       "coincidencias_inventario": [
         {
@@ -2185,10 +2286,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "HERO MOTOCORP",
-          "recuento": 546
+          "recuento": 615
         }
       ],
-      "recuento_nuevas_matriculaciones": 546,
+      "recuento_nuevas_matriculaciones": 615,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -2199,10 +2300,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 546
+        "50": 615
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -2236,10 +2338,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "HONDA",
-          "recuento": 45487
+          "recuento": 48711
         }
       ],
-      "recuento_nuevas_matriculaciones": 45487,
+      "recuento_nuevas_matriculaciones": 48711,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -2250,11 +2352,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 45465,
-        "51": 17,
+        "50": 48688,
+        "51": 18,
         "90": 5
       },
       "coincidencias_inventario": [
@@ -2295,10 +2398,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "HORWIN",
-          "recuento": 50
+          "recuento": 55
         }
       ],
-      "recuento_nuevas_matriculaciones": 50,
+      "recuento_nuevas_matriculaciones": 55,
       "periodos_observados": [
         "2026-01",
         "2026-03",
@@ -2308,11 +2411,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
         "50": 18,
-        "90": 32
+        "90": 37
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -2325,10 +2429,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "HUSQVARNA",
-          "recuento": 926
+          "recuento": 1039
         }
       ],
-      "recuento_nuevas_matriculaciones": 926,
+      "recuento_nuevas_matriculaciones": 1039,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -2339,10 +2443,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 926
+        "50": 1039
       },
       "coincidencias_inventario": [
         {
@@ -2436,10 +2541,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "INDIAN MOTORCYCLE",
-          "recuento": 279
+          "recuento": 295
         }
       ],
-      "recuento_nuevas_matriculaciones": 279,
+      "recuento_nuevas_matriculaciones": 295,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -2450,10 +2555,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 279
+        "50": 295
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -2466,22 +2572,23 @@
       "variantes_observadas": [
         {
           "valor_observado": "INVICTA ELECTRIC",
-          "recuento": 11
+          "recuento": 12
         }
       ],
-      "recuento_nuevas_matriculaciones": 11,
+      "recuento_nuevas_matriculaciones": 12,
       "periodos_observados": [
         "2026-01",
         "2026-02",
         "2026-04",
         "2026-06",
         "2026-07",
-        "2026-09"
+        "2026-09",
+        "2026-11"
       ],
       "tipos_vehiculo": {
         "50": 1,
         "90": 7,
-        "91": 3
+        "91": 4
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -2558,10 +2665,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "ITALJET",
-          "recuento": 179
+          "recuento": 186
         }
       ],
-      "recuento_nuevas_matriculaciones": 179,
+      "recuento_nuevas_matriculaciones": 186,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -2572,10 +2679,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 178,
+        "50": 185,
         "51": 1
       },
       "coincidencias_inventario": [
@@ -2617,10 +2725,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "JIAJUE",
-          "recuento": 37
+          "recuento": 40
         }
       ],
-      "recuento_nuevas_matriculaciones": 37,
+      "recuento_nuevas_matriculaciones": 40,
       "periodos_observados": [
         "2026-02",
         "2026-05",
@@ -2628,10 +2736,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 25,
+        "50": 28,
         "90": 12
       },
       "coincidencias_inventario": [],
@@ -2689,18 +2798,19 @@
       "variantes_observadas": [
         {
           "valor_observado": "JYMOTO",
-          "recuento": 7
+          "recuento": 9
         }
       ],
-      "recuento_nuevas_matriculaciones": 7,
+      "recuento_nuevas_matriculaciones": 9,
       "periodos_observados": [
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 7
+        "50": 9
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -2757,10 +2867,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "KAWASAKI",
-          "recuento": 7104
+          "recuento": 7654
         }
       ],
-      "recuento_nuevas_matriculaciones": 7104,
+      "recuento_nuevas_matriculaciones": 7654,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -2771,10 +2881,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 7103,
+        "50": 7653,
         "51": 1
       },
       "coincidencias_inventario": [
@@ -2794,10 +2905,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "KEEWAY",
-          "recuento": 3146
+          "recuento": 3377
         }
       ],
-      "recuento_nuevas_matriculaciones": 3146,
+      "recuento_nuevas_matriculaciones": 3377,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -2808,12 +2919,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 2930,
+        "50": 3140,
         "51": 2,
-        "90": 214
+        "90": 235
       },
       "coincidencias_inventario": [
         {
@@ -2832,10 +2944,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "KOVE",
-          "recuento": 2572
+          "recuento": 2989
         }
       ],
-      "recuento_nuevas_matriculaciones": 2572,
+      "recuento_nuevas_matriculaciones": 2989,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -2846,10 +2958,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 2571,
+        "50": 2988,
         "51": 1
       },
       "coincidencias_inventario": [
@@ -2869,18 +2982,19 @@
       "variantes_observadas": [
         {
           "valor_observado": "KRC",
-          "recuento": 41
+          "recuento": 50
         }
       ],
-      "recuento_nuevas_matriculaciones": 41,
+      "recuento_nuevas_matriculaciones": 50,
       "periodos_observados": [
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 31,
-        "90": 10
+        "50": 35,
+        "90": 15
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -2893,10 +3007,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "KTM",
-          "recuento": 4431
+          "recuento": 4832
         }
       ],
-      "recuento_nuevas_matriculaciones": 4431,
+      "recuento_nuevas_matriculaciones": 4832,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -2907,11 +3021,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 4423,
-        "51": 8
+        "50": 4823,
+        "51": 9
       },
       "coincidencias_inventario": [
         {
@@ -2930,10 +3045,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "KYMCO",
-          "recuento": 12677
+          "recuento": 13505
         }
       ],
-      "recuento_nuevas_matriculaciones": 12677,
+      "recuento_nuevas_matriculaciones": 13505,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -2944,12 +3059,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 11669,
+        "50": 12383,
         "51": 11,
-        "90": 995,
+        "90": 1109,
         "91": 2
       },
       "coincidencias_inventario": [
@@ -2969,10 +3085,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "LAMBRETTA",
-          "recuento": 346
+          "recuento": 364
         }
       ],
-      "recuento_nuevas_matriculaciones": 346,
+      "recuento_nuevas_matriculaciones": 364,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -2983,10 +3099,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 329,
+        "50": 347,
         "90": 17
       },
       "coincidencias_inventario": [
@@ -3006,10 +3123,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "LEONART",
-          "recuento": 134
+          "recuento": 144
         }
       ],
-      "recuento_nuevas_matriculaciones": 134,
+      "recuento_nuevas_matriculaciones": 144,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -3020,10 +3137,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 134
+        "50": 144
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -3036,10 +3154,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "LETBE",
-          "recuento": 944
+          "recuento": 1001
         }
       ],
-      "recuento_nuevas_matriculaciones": 944,
+      "recuento_nuevas_matriculaciones": 1001,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -3050,12 +3168,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 888,
+        "50": 942,
         "51": 10,
-        "90": 41,
+        "90": 44,
         "91": 5
       },
       "coincidencias_inventario": [],
@@ -3091,10 +3210,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "LIGIER",
-          "recuento": 100
+          "recuento": 112
         }
       ],
-      "recuento_nuevas_matriculaciones": 100,
+      "recuento_nuevas_matriculaciones": 112,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -3105,10 +3224,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 100
+        "90": 112
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -3142,10 +3262,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "LINHAI",
-          "recuento": 134
+          "recuento": 137
         }
       ],
-      "recuento_nuevas_matriculaciones": 134,
+      "recuento_nuevas_matriculaciones": 137,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -3156,10 +3276,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 134
+        "50": 137
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -3234,14 +3355,36 @@
       "nota": "Una observación de matriculación no acredita por sí sola comercialización vigente, importador actual ni red de venta o posventa."
     },
     {
+      "marca_normalizada": "luyuan",
+      "variantes_observadas": [
+        {
+          "valor_observado": "LUYUAN",
+          "recuento": 5
+        }
+      ],
+      "recuento_nuevas_matriculaciones": 5,
+      "periodos_observados": [
+        "2026-11"
+      ],
+      "tipos_vehiculo": {
+        "90": 2,
+        "91": 3
+      },
+      "coincidencias_inventario": [],
+      "estado_revision": "nueva_candidata",
+      "fuente": "DGT MATRABA microdatos mensuales",
+      "criterio": "CLAVE_TRAMITE=1; NUEVO_USADO=N; COD_TIPO en 50,51,90,91",
+      "nota": "Una observación de matriculación no acredita por sí sola comercialización vigente, importador actual ni red de venta o posventa."
+    },
+    {
       "marca_normalizada": "lvneng",
       "variantes_observadas": [
         {
           "valor_observado": "LVNENG",
-          "recuento": 21
+          "recuento": 23
         }
       ],
-      "recuento_nuevas_matriculaciones": 21,
+      "recuento_nuevas_matriculaciones": 23,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -3250,11 +3393,12 @@
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 2,
-        "90": 19
+        "50": 3,
+        "90": 20
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -3267,10 +3411,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "MACBOR",
-          "recuento": 1785
+          "recuento": 1961
         }
       ],
-      "recuento_nuevas_matriculaciones": 1785,
+      "recuento_nuevas_matriculaciones": 1961,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -3281,11 +3425,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 1781,
-        "51": 4
+        "50": 1956,
+        "51": 5
       },
       "coincidencias_inventario": [
         {
@@ -3304,10 +3449,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "MALAGUTI",
-          "recuento": 46
+          "recuento": 50
         }
       ],
-      "recuento_nuevas_matriculaciones": 46,
+      "recuento_nuevas_matriculaciones": 50,
       "periodos_observados": [
         "2026-02",
         "2026-03",
@@ -3317,10 +3462,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 46
+        "50": 50
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -3362,17 +3508,18 @@
       "variantes_observadas": [
         {
           "valor_observado": "MANGOSTEEN",
-          "recuento": 3
+          "recuento": 4
         }
       ],
-      "recuento_nuevas_matriculaciones": 3,
+      "recuento_nuevas_matriculaciones": 4,
       "periodos_observados": [
         "2026-02",
         "2026-04",
-        "2026-08"
+        "2026-08",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 3
+        "90": 4
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -3397,6 +3544,27 @@
       ],
       "tipos_vehiculo": {
         "50": 34
+      },
+      "coincidencias_inventario": [],
+      "estado_revision": "nueva_candidata",
+      "fuente": "DGT MATRABA microdatos mensuales",
+      "criterio": "CLAVE_TRAMITE=1; NUEVO_USADO=N; COD_TIPO en 50,51,90,91",
+      "nota": "Una observación de matriculación no acredita por sí sola comercialización vigente, importador actual ni red de venta o posventa."
+    },
+    {
+      "marca_normalizada": "marshell",
+      "variantes_observadas": [
+        {
+          "valor_observado": "MARSHELL",
+          "recuento": 1
+        }
+      ],
+      "recuento_nuevas_matriculaciones": 1,
+      "periodos_observados": [
+        "2026-11"
+      ],
+      "tipos_vehiculo": {
+        "90": 1
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -3472,10 +3640,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "MBP",
-          "recuento": 18
+          "recuento": 21
         }
       ],
-      "recuento_nuevas_matriculaciones": 18,
+      "recuento_nuevas_matriculaciones": 21,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -3483,10 +3651,11 @@
         "2026-04",
         "2026-06",
         "2026-07",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 18
+        "50": 21
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -3521,10 +3690,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "MH MOTORCYCLES",
-          "recuento": 1529
+          "recuento": 1666
         }
       ],
-      "recuento_nuevas_matriculaciones": 1529,
+      "recuento_nuevas_matriculaciones": 1666,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -3535,12 +3704,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 1384,
+        "50": 1489,
         "51": 1,
-        "90": 144
+        "90": 176
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -3553,10 +3723,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "MITT",
-          "recuento": 2449
+          "recuento": 2668
         }
       ],
-      "recuento_nuevas_matriculaciones": 2449,
+      "recuento_nuevas_matriculaciones": 2668,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -3567,11 +3737,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 2315,
-        "90": 134
+        "50": 2514,
+        "90": 154
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -3632,10 +3803,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "MOBYLETTE",
-          "recuento": 32
+          "recuento": 34
         }
       ],
-      "recuento_nuevas_matriculaciones": 32,
+      "recuento_nuevas_matriculaciones": 34,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -3646,10 +3817,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 32
+        "90": 34
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -3684,10 +3856,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "MONDIAL",
-          "recuento": 21
+          "recuento": 22
         }
       ],
-      "recuento_nuevas_matriculaciones": 21,
+      "recuento_nuevas_matriculaciones": 22,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -3697,10 +3869,11 @@
         "2026-06",
         "2026-07",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 21
+        "50": 22
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -3713,18 +3886,19 @@
       "variantes_observadas": [
         {
           "valor_observado": "MONKEY BIKES",
-          "recuento": 16
+          "recuento": 18
         }
       ],
-      "recuento_nuevas_matriculaciones": 16,
+      "recuento_nuevas_matriculaciones": 18,
       "periodos_observados": [
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 14,
+        "50": 16,
         "90": 2
       },
       "coincidencias_inventario": [],
@@ -3781,10 +3955,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "MONTESA",
-          "recuento": 78
+          "recuento": 88
         }
       ],
-      "recuento_nuevas_matriculaciones": 78,
+      "recuento_nuevas_matriculaciones": 88,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -3794,10 +3968,11 @@
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 76,
+        "50": 86,
         "90": 2
       },
       "coincidencias_inventario": [],
@@ -3811,10 +3986,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "MORBIDELLI",
-          "recuento": 1275
+          "recuento": 1365
         }
       ],
-      "recuento_nuevas_matriculaciones": 1275,
+      "recuento_nuevas_matriculaciones": 1365,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -3825,10 +4000,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 1275
+        "50": 1365
       },
       "coincidencias_inventario": [
         {
@@ -3868,10 +4044,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "MOTO GUZZI",
-          "recuento": 440
+          "recuento": 472
         }
       ],
-      "recuento_nuevas_matriculaciones": 440,
+      "recuento_nuevas_matriculaciones": 472,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -3882,10 +4058,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 430,
+        "50": 462,
         "51": 10
       },
       "coincidencias_inventario": [
@@ -3905,10 +4082,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "MOTO MORINI",
-          "recuento": 913
+          "recuento": 960
         }
       ],
-      "recuento_nuevas_matriculaciones": 913,
+      "recuento_nuevas_matriculaciones": 960,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -3919,11 +4096,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 891,
-        "51": 22
+        "50": 936,
+        "51": 24
       },
       "coincidencias_inventario": [
         {
@@ -4055,10 +4233,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "MOTRON MOTORRAD",
-          "recuento": 27
+          "recuento": 29
         }
       ],
-      "recuento_nuevas_matriculaciones": 27,
+      "recuento_nuevas_matriculaciones": 29,
       "periodos_observados": [
         "2026-01",
         "2026-03",
@@ -4068,10 +4246,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 22,
+        "50": 24,
         "90": 5
       },
       "coincidencias_inventario": [],
@@ -4085,10 +4264,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "MTR BIKES",
-          "recuento": 46
+          "recuento": 51
         }
       ],
-      "recuento_nuevas_matriculaciones": 46,
+      "recuento_nuevas_matriculaciones": 51,
       "periodos_observados": [
         "2026-01",
         "2026-03",
@@ -4098,10 +4277,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 46
+        "50": 51
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -4114,16 +4294,17 @@
       "variantes_observadas": [
         {
           "valor_observado": "MUSATTI",
-          "recuento": 8
+          "recuento": 9
         }
       ],
-      "recuento_nuevas_matriculaciones": 8,
+      "recuento_nuevas_matriculaciones": 9,
       "periodos_observados": [
         "2026-02",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 8
+        "50": 9
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -4157,10 +4338,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "MV AGUSTA",
-          "recuento": 90
+          "recuento": 92
         }
       ],
-      "recuento_nuevas_matriculaciones": 90,
+      "recuento_nuevas_matriculaciones": 92,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -4171,10 +4352,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 90
+        "50": 92
       },
       "coincidencias_inventario": [
         {
@@ -4214,10 +4396,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "NERVA",
-          "recuento": 67
+          "recuento": 83
         }
       ],
-      "recuento_nuevas_matriculaciones": 67,
+      "recuento_nuevas_matriculaciones": 83,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -4228,11 +4410,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 64,
-        "51": 3
+        "50": 79,
+        "51": 4
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -4245,10 +4428,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "NEXT",
-          "recuento": 537
+          "recuento": 623
         }
       ],
-      "recuento_nuevas_matriculaciones": 537,
+      "recuento_nuevas_matriculaciones": 623,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -4259,12 +4442,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 421,
-        "51": 11,
-        "90": 105
+        "50": 484,
+        "51": 29,
+        "90": 110
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -4306,10 +4490,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "NIU",
-          "recuento": 414
+          "recuento": 493
         }
       ],
-      "recuento_nuevas_matriculaciones": 414,
+      "recuento_nuevas_matriculaciones": 493,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -4320,12 +4504,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 359,
+        "50": 424,
         "51": 1,
-        "90": 54
+        "90": 68
       },
       "coincidencias_inventario": [
         {
@@ -4344,17 +4529,18 @@
       "variantes_observadas": [
         {
           "valor_observado": "NO STOCK BIKES",
-          "recuento": 3
+          "recuento": 4
         }
       ],
-      "recuento_nuevas_matriculaciones": 3,
+      "recuento_nuevas_matriculaciones": 4,
       "periodos_observados": [
         "2026-02",
         "2026-06",
-        "2026-09"
+        "2026-09",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 3
+        "50": 4
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -4367,15 +4553,16 @@
       "variantes_observadas": [
         {
           "valor_observado": "NORTON",
-          "recuento": 2
+          "recuento": 3
         }
       ],
-      "recuento_nuevas_matriculaciones": 2,
+      "recuento_nuevas_matriculaciones": 3,
       "periodos_observados": [
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 2
+        "50": 3
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -4440,10 +4627,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "ORCAL",
-          "recuento": 13
+          "recuento": 14
         }
       ],
-      "recuento_nuevas_matriculaciones": 13,
+      "recuento_nuevas_matriculaciones": 14,
       "periodos_observados": [
         "2026-01",
         "2026-04",
@@ -4451,10 +4638,11 @@
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 13
+        "50": 14
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -4514,18 +4702,19 @@
       "variantes_observadas": [
         {
           "valor_observado": "OXWIN",
-          "recuento": 29
+          "recuento": 31
         }
       ],
-      "recuento_nuevas_matriculaciones": 29,
+      "recuento_nuevas_matriculaciones": 31,
       "periodos_observados": [
         "2026-04",
         "2026-05",
         "2026-07",
-        "2026-08"
+        "2026-08",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 29
+        "50": 31
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -4538,10 +4727,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "PEUGEOT",
-          "recuento": 3406
+          "recuento": 3676
         }
       ],
-      "recuento_nuevas_matriculaciones": 3406,
+      "recuento_nuevas_matriculaciones": 3676,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -4552,12 +4741,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 2202,
-        "51": 4,
-        "90": 1200
+        "50": 2353,
+        "51": 6,
+        "90": 1317
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -4570,10 +4760,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "PIAGGIO",
-          "recuento": 7254
+          "recuento": 7663
         }
       ],
-      "recuento_nuevas_matriculaciones": 7254,
+      "recuento_nuevas_matriculaciones": 7663,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -4584,12 +4774,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 5908,
-        "51": 490,
-        "90": 855,
+        "50": 6250,
+        "51": 504,
+        "90": 908,
         "91": 1
       },
       "coincidencias_inventario": [
@@ -4609,10 +4800,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "PUCH",
-          "recuento": 28
+          "recuento": 29
         }
       ],
-      "recuento_nuevas_matriculaciones": 28,
+      "recuento_nuevas_matriculaciones": 29,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -4623,10 +4814,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 28
+        "90": 29
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -4660,10 +4852,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "QJMOTOR",
-          "recuento": 6995
+          "recuento": 7589
         }
       ],
-      "recuento_nuevas_matriculaciones": 6995,
+      "recuento_nuevas_matriculaciones": 7589,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -4674,12 +4866,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 6778,
+        "50": 7354,
         "51": 2,
-        "90": 215
+        "90": 233
       },
       "coincidencias_inventario": [
         {
@@ -4698,10 +4891,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "QUAZZAR",
-          "recuento": 95
+          "recuento": 103
         }
       ],
-      "recuento_nuevas_matriculaciones": 95,
+      "recuento_nuevas_matriculaciones": 103,
       "periodos_observados": [
         "2026-02",
         "2026-03",
@@ -4711,11 +4904,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 34,
-        "51": 44,
+        "50": 35,
+        "51": 51,
         "90": 17
       },
       "coincidencias_inventario": [],
@@ -4820,10 +5014,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "REDMOTO",
-          "recuento": 62
+          "recuento": 78
         }
       ],
-      "recuento_nuevas_matriculaciones": 62,
+      "recuento_nuevas_matriculaciones": 78,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -4834,10 +5028,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 62
+        "50": 78
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -4873,15 +5068,16 @@
       "variantes_observadas": [
         {
           "valor_observado": "RENAULT",
-          "recuento": 1
+          "recuento": 2
         }
       ],
-      "recuento_nuevas_matriculaciones": 1,
+      "recuento_nuevas_matriculaciones": 2,
       "periodos_observados": [
-        "2026-03"
+        "2026-03",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 1
+        "90": 2
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -4894,10 +5090,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "RIEJU",
-          "recuento": 6632
+          "recuento": 7081
         }
       ],
-      "recuento_nuevas_matriculaciones": 6632,
+      "recuento_nuevas_matriculaciones": 7081,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -4908,11 +5104,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 4379,
-        "90": 2253
+        "50": 4625,
+        "90": 2456
       },
       "coincidencias_inventario": [
         {
@@ -4954,10 +5151,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "RODEA",
-          "recuento": 32
+          "recuento": 34
         }
       ],
-      "recuento_nuevas_matriculaciones": 32,
+      "recuento_nuevas_matriculaciones": 34,
       "periodos_observados": [
         "2026-04",
         "2026-05",
@@ -4965,10 +5162,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 32
+        "50": 34
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -5028,20 +5226,21 @@
       "variantes_observadas": [
         {
           "valor_observado": "ROYAL ALLOY",
-          "recuento": 11
+          "recuento": 22
         }
       ],
-      "recuento_nuevas_matriculaciones": 11,
+      "recuento_nuevas_matriculaciones": 22,
       "periodos_observados": [
         "2026-01",
         "2026-02",
         "2026-03",
         "2026-04",
         "2026-08",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 11
+        "50": 22
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -5054,10 +5253,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "ROYAL ENFIELD",
-          "recuento": 1163
+          "recuento": 1216
         }
       ],
-      "recuento_nuevas_matriculaciones": 1163,
+      "recuento_nuevas_matriculaciones": 1216,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -5068,10 +5267,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 1163
+        "50": 1215,
+        "51": 1
       },
       "coincidencias_inventario": [
         {
@@ -5160,10 +5361,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "SCOOBIC",
-          "recuento": 73
+          "recuento": 74
         }
       ],
-      "recuento_nuevas_matriculaciones": 73,
+      "recuento_nuevas_matriculaciones": 74,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -5173,11 +5374,12 @@
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-11"
       ],
       "tipos_vehiculo": {
         "90": 37,
-        "91": 36
+        "91": 37
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -5190,10 +5392,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "SCORPA",
-          "recuento": 172
+          "recuento": 189
         }
       ],
-      "recuento_nuevas_matriculaciones": 172,
+      "recuento_nuevas_matriculaciones": 189,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -5204,12 +5406,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 93,
+        "50": 97,
         "51": 1,
-        "90": 78
+        "90": 91
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -5243,10 +5446,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "SEGWAY",
-          "recuento": 185
+          "recuento": 188
         }
       ],
-      "recuento_nuevas_matriculaciones": 185,
+      "recuento_nuevas_matriculaciones": 188,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -5257,10 +5460,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 146,
+        "50": 149,
         "51": 4,
         "90": 35
       },
@@ -5296,19 +5500,20 @@
       "variantes_observadas": [
         {
           "valor_observado": "SENKE",
-          "recuento": 6
+          "recuento": 7
         }
       ],
-      "recuento_nuevas_matriculaciones": 6,
+      "recuento_nuevas_matriculaciones": 7,
       "periodos_observados": [
         "2026-04",
         "2026-05",
         "2026-06",
         "2026-08",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 6
+        "50": 7
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -5349,17 +5554,18 @@
       "variantes_observadas": [
         {
           "valor_observado": "SHARMAX",
-          "recuento": 34
+          "recuento": 35
         }
       ],
-      "recuento_nuevas_matriculaciones": 34,
+      "recuento_nuevas_matriculaciones": 35,
       "periodos_observados": [
         "2026-07",
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 34
+        "50": 35
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -5372,10 +5578,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "SHERCO",
-          "recuento": 1483
+          "recuento": 1637
         }
       ],
-      "recuento_nuevas_matriculaciones": 1483,
+      "recuento_nuevas_matriculaciones": 1637,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -5386,12 +5592,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 518,
+        "50": 576,
         "51": 1,
-        "90": 963,
+        "90": 1059,
         "91": 1
       },
       "coincidencias_inventario": [
@@ -5411,10 +5618,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "SILENCE",
-          "recuento": 2478
+          "recuento": 2749
         }
       ],
-      "recuento_nuevas_matriculaciones": 2478,
+      "recuento_nuevas_matriculaciones": 2749,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -5425,12 +5632,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 2167,
-        "51": 17,
-        "90": 293,
+        "50": 2388,
+        "51": 19,
+        "90": 341,
         "91": 1
       },
       "coincidencias_inventario": [
@@ -5580,10 +5788,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "STARK",
-          "recuento": 434
+          "recuento": 513
         }
       ],
-      "recuento_nuevas_matriculaciones": 434,
+      "recuento_nuevas_matriculaciones": 513,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -5594,11 +5802,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 419,
-        "51": 15
+        "50": 494,
+        "51": 19
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -5655,10 +5864,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "SUPER SOCO",
-          "recuento": 185
+          "recuento": 202
         }
       ],
-      "recuento_nuevas_matriculaciones": 185,
+      "recuento_nuevas_matriculaciones": 202,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -5669,12 +5878,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 177,
+        "50": 193,
         "51": 1,
-        "90": 7
+        "90": 8
       },
       "coincidencias_inventario": [
         {
@@ -5693,10 +5903,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "SURRON",
-          "recuento": 35
+          "recuento": 41
         }
       ],
-      "recuento_nuevas_matriculaciones": 35,
+      "recuento_nuevas_matriculaciones": 41,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -5707,11 +5917,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 16,
-        "90": 19
+        "50": 21,
+        "90": 20
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -5724,10 +5935,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "SUZUKI",
-          "recuento": 3648
+          "recuento": 3935
         }
       ],
-      "recuento_nuevas_matriculaciones": 3648,
+      "recuento_nuevas_matriculaciones": 3935,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -5738,10 +5949,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 3643,
+        "50": 3930,
         "51": 2,
         "90": 3
       },
@@ -5762,10 +5974,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "SWM",
-          "recuento": 80
+          "recuento": 92
         }
       ],
-      "recuento_nuevas_matriculaciones": 80,
+      "recuento_nuevas_matriculaciones": 92,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -5776,10 +5988,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 70,
+        "50": 82,
         "51": 8,
         "90": 2
       },
@@ -5794,10 +6007,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "SYM",
-          "recuento": 13527
+          "recuento": 14437
         }
       ],
-      "recuento_nuevas_matriculaciones": 13527,
+      "recuento_nuevas_matriculaciones": 14437,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -5808,13 +6021,14 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 11992,
+        "50": 12779,
         "51": 4,
-        "90": 1528,
-        "91": 3
+        "90": 1650,
+        "91": 4
       },
       "coincidencias_inventario": [
         {
@@ -5854,10 +6068,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "TALARIA",
-          "recuento": 260
+          "recuento": 388
         }
       ],
-      "recuento_nuevas_matriculaciones": 260,
+      "recuento_nuevas_matriculaciones": 388,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -5868,12 +6082,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 146,
+        "50": 241,
         "51": 3,
-        "90": 110,
+        "90": 143,
         "91": 1
       },
       "coincidencias_inventario": [],
@@ -5971,10 +6186,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "TM MOTO",
-          "recuento": 18
+          "recuento": 27
         }
       ],
-      "recuento_nuevas_matriculaciones": 18,
+      "recuento_nuevas_matriculaciones": 27,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -5984,10 +6199,11 @@
         "2026-06",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 18
+        "50": 27
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -6000,15 +6216,16 @@
       "variantes_observadas": [
         {
           "valor_observado": "TM RACING",
-          "recuento": 1
+          "recuento": 2
         }
       ],
-      "recuento_nuevas_matriculaciones": 1,
+      "recuento_nuevas_matriculaciones": 2,
       "periodos_observados": [
-        "2026-01"
+        "2026-01",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 1
+        "50": 2
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -6021,10 +6238,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "TNT MOTOR",
-          "recuento": 25
+          "recuento": 28
         }
       ],
-      "recuento_nuevas_matriculaciones": 25,
+      "recuento_nuevas_matriculaciones": 28,
       "periodos_observados": [
         "2026-04",
         "2026-05",
@@ -6032,11 +6249,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
         "50": 3,
-        "90": 22
+        "90": 25
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -6077,10 +6295,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "TRIUMPH",
-          "recuento": 2674
+          "recuento": 2879
         }
       ],
-      "recuento_nuevas_matriculaciones": 2674,
+      "recuento_nuevas_matriculaciones": 2879,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -6091,10 +6309,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 2673,
+        "50": 2878,
         "51": 1
       },
       "coincidencias_inventario": [
@@ -6135,10 +6354,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "TRS",
-          "recuento": 162
+          "recuento": 171
         }
       ],
-      "recuento_nuevas_matriculaciones": 162,
+      "recuento_nuevas_matriculaciones": 171,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -6149,10 +6368,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 161,
+        "50": 170,
         "51": 1
       },
       "coincidencias_inventario": [
@@ -6172,18 +6392,19 @@
       "variantes_observadas": [
         {
           "valor_observado": "TVS",
-          "recuento": 33
+          "recuento": 35
         }
       ],
-      "recuento_nuevas_matriculaciones": 33,
+      "recuento_nuevas_matriculaciones": 35,
       "periodos_observados": [
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 33
+        "50": 35
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -6260,10 +6481,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "ULTRAVIOLETTE AUTOMOTIVE PRIVA",
-          "recuento": 57
+          "recuento": 62
         }
       ],
-      "recuento_nuevas_matriculaciones": 57,
+      "recuento_nuevas_matriculaciones": 62,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -6273,10 +6494,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 57
+        "50": 62
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -6289,10 +6511,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "UM",
-          "recuento": 73
+          "recuento": 87
         }
       ],
-      "recuento_nuevas_matriculaciones": 73,
+      "recuento_nuevas_matriculaciones": 87,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -6303,10 +6525,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 68,
+        "50": 82,
         "90": 5
       },
       "coincidencias_inventario": [],
@@ -6320,18 +6543,19 @@
       "variantes_observadas": [
         {
           "valor_observado": "URBAN ELECTRIC MOTORS",
-          "recuento": 34
+          "recuento": 37
         }
       ],
-      "recuento_nuevas_matriculaciones": 34,
+      "recuento_nuevas_matriculaciones": 37,
       "periodos_observados": [
         "2026-04",
         "2026-05",
         "2026-06",
-        "2026-07"
+        "2026-07",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 34
+        "50": 37
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -6387,15 +6611,16 @@
       "variantes_observadas": [
         {
           "valor_observado": "VECTRIX",
-          "recuento": 2
+          "recuento": 3
         }
       ],
-      "recuento_nuevas_matriculaciones": 2,
+      "recuento_nuevas_matriculaciones": 3,
       "periodos_observados": [
-        "2026-06"
+        "2026-06",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 2
+        "90": 3
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -6408,10 +6633,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "VELCA",
-          "recuento": 546
+          "recuento": 609
         }
       ],
-      "recuento_nuevas_matriculaciones": 546,
+      "recuento_nuevas_matriculaciones": 609,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -6422,11 +6647,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 520,
-        "90": 26
+        "50": 580,
+        "90": 29
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -6527,10 +6753,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "VENT S.R.L.",
-          "recuento": 146
+          "recuento": 157
         }
       ],
-      "recuento_nuevas_matriculaciones": 146,
+      "recuento_nuevas_matriculaciones": 157,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -6541,11 +6767,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 53,
-        "90": 93
+        "50": 57,
+        "90": 100
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -6579,10 +6806,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "VERTIGO MOTORS",
-          "recuento": 11
+          "recuento": 13
         }
       ],
-      "recuento_nuevas_matriculaciones": 11,
+      "recuento_nuevas_matriculaciones": 13,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -6590,10 +6817,11 @@
         "2026-04",
         "2026-06",
         "2026-07",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 11
+        "50": 13
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -6639,10 +6867,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "VESPINO",
-          "recuento": 159
+          "recuento": 172
         }
       ],
-      "recuento_nuevas_matriculaciones": 159,
+      "recuento_nuevas_matriculaciones": 172,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -6653,10 +6881,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 159
+        "90": 172
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -6693,10 +6922,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "VMOTO",
-          "recuento": 370
+          "recuento": 405
         }
       ],
-      "recuento_nuevas_matriculaciones": 370,
+      "recuento_nuevas_matriculaciones": 405,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -6707,12 +6936,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 299,
+        "50": 324,
         "51": 1,
-        "90": 69,
+        "90": 79,
         "91": 1
       },
       "coincidencias_inventario": [
@@ -6728,14 +6958,35 @@
       "nota": "Una observación de matriculación no acredita por sí sola comercialización vigente, importador actual ni red de venta o posventa."
     },
     {
+      "marca_normalizada": "voejo",
+      "variantes_observadas": [
+        {
+          "valor_observado": "VOEJO",
+          "recuento": 5
+        }
+      ],
+      "recuento_nuevas_matriculaciones": 5,
+      "periodos_observados": [
+        "2026-11"
+      ],
+      "tipos_vehiculo": {
+        "50": 5
+      },
+      "coincidencias_inventario": [],
+      "estado_revision": "nueva_candidata",
+      "fuente": "DGT MATRABA microdatos mensuales",
+      "criterio": "CLAVE_TRAMITE=1; NUEVO_USADO=N; COD_TIPO en 50,51,90,91",
+      "nota": "Una observación de matriculación no acredita por sí sola comercialización vigente, importador actual ni red de venta o posventa."
+    },
+    {
       "marca_normalizada": "voge",
       "variantes_observadas": [
         {
           "valor_observado": "VOGE",
-          "recuento": 18651
+          "recuento": 20163
         }
       ],
-      "recuento_nuevas_matriculaciones": 18651,
+      "recuento_nuevas_matriculaciones": 20163,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -6746,11 +6997,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 18639,
-        "51": 12
+        "50": 20148,
+        "51": 15
       },
       "coincidencias_inventario": [
         {
@@ -6792,10 +7044,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "WOTTAN",
-          "recuento": 163
+          "recuento": 170
         }
       ],
-      "recuento_nuevas_matriculaciones": 163,
+      "recuento_nuevas_matriculaciones": 170,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -6806,10 +7058,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 163
+        "50": 170
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -6822,10 +7075,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "WOTTAN MOTOR",
-          "recuento": 138
+          "recuento": 141
         }
       ],
-      "recuento_nuevas_matriculaciones": 138,
+      "recuento_nuevas_matriculaciones": 141,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -6835,10 +7088,11 @@
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 138
+        "50": 141
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -6872,15 +7126,16 @@
       "variantes_observadas": [
         {
           "valor_observado": "WUBEN",
-          "recuento": 1
+          "recuento": 2
         }
       ],
-      "recuento_nuevas_matriculaciones": 1,
+      "recuento_nuevas_matriculaciones": 2,
       "periodos_observados": [
-        "2026-04"
+        "2026-04",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 1
+        "50": 2
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -6915,10 +7170,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "YADEA",
-          "recuento": 21
+          "recuento": 22
         }
       ],
-      "recuento_nuevas_matriculaciones": 21,
+      "recuento_nuevas_matriculaciones": 22,
       "periodos_observados": [
         "2026-02",
         "2026-03",
@@ -6928,10 +7183,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 8,
+        "50": 9,
         "90": 13
       },
       "coincidencias_inventario": [],
@@ -6945,10 +7201,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "YAMAHA",
-          "recuento": 32976
+          "recuento": 35291
         }
       ],
-      "recuento_nuevas_matriculaciones": 32976,
+      "recuento_nuevas_matriculaciones": 35291,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -6959,12 +7215,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 32691,
+        "50": 34991,
         "51": 11,
-        "90": 273,
+        "90": 288,
         "91": 1
       },
       "coincidencias_inventario": [
@@ -7005,18 +7262,19 @@
       "variantes_observadas": [
         {
           "valor_observado": "YIBEN",
-          "recuento": 25
+          "recuento": 30
         }
       ],
-      "recuento_nuevas_matriculaciones": 25,
+      "recuento_nuevas_matriculaciones": 30,
       "periodos_observados": [
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 25
+        "50": 30
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -7052,19 +7310,20 @@
       "variantes_observadas": [
         {
           "valor_observado": "ZAIRON",
-          "recuento": 114
+          "recuento": 138
         }
       ],
-      "recuento_nuevas_matriculaciones": 114,
+      "recuento_nuevas_matriculaciones": 138,
       "periodos_observados": [
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 90,
-        "51": 24
+        "50": 110,
+        "51": 28
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -7077,17 +7336,18 @@
       "variantes_observadas": [
         {
           "valor_observado": "ZEEHO",
-          "recuento": 3
+          "recuento": 4
         }
       ],
-      "recuento_nuevas_matriculaciones": 3,
+      "recuento_nuevas_matriculaciones": 4,
       "periodos_observados": [
         "2026-05",
         "2026-07",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 3
+        "50": 4
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -7100,10 +7360,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "ZERO MOTORCYCLES",
-          "recuento": 219
+          "recuento": 228
         }
       ],
-      "recuento_nuevas_matriculaciones": 219,
+      "recuento_nuevas_matriculaciones": 228,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -7114,11 +7374,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 164,
-        "51": 47,
+        "50": 172,
+        "51": 48,
         "90": 8
       },
       "coincidencias_inventario": [],
@@ -7153,10 +7414,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "ZNEN",
-          "recuento": 89
+          "recuento": 96
         }
       ],
-      "recuento_nuevas_matriculaciones": 89,
+      "recuento_nuevas_matriculaciones": 96,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -7167,11 +7428,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 64,
-        "90": 25
+        "50": 70,
+        "90": 26
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -7184,10 +7446,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "ZONTES",
-          "recuento": 32804
+          "recuento": 36581
         }
       ],
-      "recuento_nuevas_matriculaciones": 32804,
+      "recuento_nuevas_matriculaciones": 36581,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -7198,11 +7460,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 32773,
-        "51": 31
+        "50": 36545,
+        "51": 36
       },
       "coincidencias_inventario": [
         {
@@ -7242,16 +7505,17 @@
       "variantes_observadas": [
         {
           "valor_observado": "ZXMCO",
-          "recuento": 3
+          "recuento": 5
         }
       ],
-      "recuento_nuevas_matriculaciones": 3,
+      "recuento_nuevas_matriculaciones": 5,
       "periodos_observados": [
         "2026-01",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 3
+        "50": 5
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -7264,17 +7528,18 @@
       "variantes_observadas": [
         {
           "valor_observado": "ZXMOTO",
-          "recuento": 122
+          "recuento": 210
         }
       ],
-      "recuento_nuevas_matriculaciones": 122,
+      "recuento_nuevas_matriculaciones": 210,
       "periodos_observados": [
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 122
+        "50": 210
       },
       "coincidencias_inventario": [
         {
@@ -7295,18 +7560,19 @@
       "variantes_observadas": [
         {
           "valor_observado": "3PLUSCOCO",
-          "recuento": 29
+          "recuento": 31
         }
       ],
-      "recuento_nuevas_matriculaciones": 29,
+      "recuento_nuevas_matriculaciones": 31,
       "periodos_observados": [
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 24,
+        "90": 26,
         "91": 5
       },
       "coincidencias_inventario": [],
@@ -7320,10 +7586,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "AIXAM",
-          "recuento": 123
+          "recuento": 136
         }
       ],
-      "recuento_nuevas_matriculaciones": 123,
+      "recuento_nuevas_matriculaciones": 136,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -7334,10 +7600,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 123
+        "90": 136
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -7350,10 +7617,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "AJP",
-          "recuento": 70
+          "recuento": 76
         }
       ],
-      "recuento_nuevas_matriculaciones": 70,
+      "recuento_nuevas_matriculaciones": 76,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -7364,10 +7631,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 70
+        "50": 76
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -7436,10 +7704,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "ARENA",
-          "recuento": 30
+          "recuento": 32
         }
       ],
-      "recuento_nuevas_matriculaciones": 30,
+      "recuento_nuevas_matriculaciones": 32,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -7450,10 +7718,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 30
+        "50": 32
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -7466,10 +7735,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "ARIIC",
-          "recuento": 15
+          "recuento": 18
         }
       ],
-      "recuento_nuevas_matriculaciones": 15,
+      "recuento_nuevas_matriculaciones": 18,
       "periodos_observados": [
         "2026-01",
         "2026-03",
@@ -7477,10 +7746,11 @@
         "2026-05",
         "2026-07",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 15
+        "50": 18
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -7581,17 +7851,18 @@
       "variantes_observadas": [
         {
           "valor_observado": "BEIJIBAO",
-          "recuento": 5
+          "recuento": 12
         }
       ],
-      "recuento_nuevas_matriculaciones": 5,
+      "recuento_nuevas_matriculaciones": 12,
       "periodos_observados": [
         "2026-07",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 5
+        "90": 12
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -7646,10 +7917,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "BMW",
-          "recuento": 10794
+          "recuento": 11638
         }
       ],
-      "recuento_nuevas_matriculaciones": 10794,
+      "recuento_nuevas_matriculaciones": 11638,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -7660,10 +7931,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 10783,
+        "50": 11627,
         "51": 9,
         "90": 2
       },
@@ -7739,6 +8011,27 @@
       "nota": "Una observación de matriculación no acredita por sí sola comercialización vigente, importador actual ni red de venta o posventa."
     },
     {
+      "marca_normalizada": "canomobility",
+      "variantes_observadas": [
+        {
+          "valor_observado": "CANOMOBILITY",
+          "recuento": 1
+        }
+      ],
+      "recuento_nuevas_matriculaciones": 1,
+      "periodos_observados": [
+        "2026-11"
+      ],
+      "tipos_vehiculo": {
+        "50": 1
+      },
+      "coincidencias_inventario": [],
+      "estado_revision": "nueva_candidata",
+      "fuente": "DGT MATRABA microdatos mensuales",
+      "criterio": "CLAVE_TRAMITE=1; NUEVO_USADO=N; COD_TIPO en 50,51,90,91",
+      "nota": "Una observación de matriculación no acredita por sí sola comercialización vigente, importador actual ni red de venta o posventa."
+    },
+    {
       "marca_normalizada": "carnielli",
       "variantes_observadas": [
         {
@@ -7785,10 +8078,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "CECOTEC",
-          "recuento": 218
+          "recuento": 242
         }
       ],
-      "recuento_nuevas_matriculaciones": 218,
+      "recuento_nuevas_matriculaciones": 242,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -7799,12 +8092,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 106,
+        "50": 113,
         "51": 1,
-        "90": 111
+        "90": 128
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -7817,10 +8111,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "CHIHUI",
-          "recuento": 16
+          "recuento": 18
         }
       ],
-      "recuento_nuevas_matriculaciones": 16,
+      "recuento_nuevas_matriculaciones": 18,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -7829,10 +8123,11 @@
         "2026-05",
         "2026-06",
         "2026-07",
-        "2026-09"
+        "2026-09",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 16
+        "90": 18
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -7845,19 +8140,20 @@
       "variantes_observadas": [
         {
           "valor_observado": "CITROEN",
-          "recuento": 18
+          "recuento": 24
         }
       ],
-      "recuento_nuevas_matriculaciones": 18,
+      "recuento_nuevas_matriculaciones": 24,
       "periodos_observados": [
         "2026-01",
         "2026-03",
         "2026-06",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 17,
+        "90": 23,
         "91": 1
       },
       "coincidencias_inventario": [],
@@ -7871,16 +8167,17 @@
       "variantes_observadas": [
         {
           "valor_observado": "COOPOP",
-          "recuento": 2
+          "recuento": 3
         }
       ],
-      "recuento_nuevas_matriculaciones": 2,
+      "recuento_nuevas_matriculaciones": 3,
       "periodos_observados": [
         "2026-05",
-        "2026-07"
+        "2026-07",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 2
+        "90": 3
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -7941,10 +8238,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "DERBI",
-          "recuento": 61
+          "recuento": 66
         }
       ],
-      "recuento_nuevas_matriculaciones": 61,
+      "recuento_nuevas_matriculaciones": 66,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -7955,10 +8252,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 61
+        "90": 66
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -7971,15 +8269,16 @@
       "variantes_observadas": [
         {
           "valor_observado": "DH",
-          "recuento": 1
+          "recuento": 2
         }
       ],
-      "recuento_nuevas_matriculaciones": 1,
+      "recuento_nuevas_matriculaciones": 2,
       "periodos_observados": [
-        "2026-05"
+        "2026-05",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 1
+        "90": 2
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -8082,16 +8381,17 @@
       "variantes_observadas": [
         {
           "valor_observado": "DOFERN",
-          "recuento": 2
+          "recuento": 3
         }
       ],
-      "recuento_nuevas_matriculaciones": 2,
+      "recuento_nuevas_matriculaciones": 3,
       "periodos_observados": [
         "2026-01",
-        "2026-07"
+        "2026-07",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 2
+        "50": 3
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -8104,18 +8404,19 @@
       "variantes_observadas": [
         {
           "valor_observado": "DOOHAN",
-          "recuento": 3
+          "recuento": 4
         }
       ],
-      "recuento_nuevas_matriculaciones": 3,
+      "recuento_nuevas_matriculaciones": 4,
       "periodos_observados": [
         "2026-01",
         "2026-07",
-        "2026-08"
+        "2026-08",
+        "2026-11"
       ],
       "tipos_vehiculo": {
         "90": 1,
-        "91": 2
+        "91": 3
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -8128,10 +8429,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "E-BROH",
-          "recuento": 34
+          "recuento": 38
         }
       ],
-      "recuento_nuevas_matriculaciones": 34,
+      "recuento_nuevas_matriculaciones": 38,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -8142,10 +8443,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 26,
+        "50": 30,
         "90": 8
       },
       "coincidencias_inventario": [],
@@ -8184,10 +8486,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "E RIDE PRO",
-          "recuento": 43
+          "recuento": 48
         }
       ],
-      "recuento_nuevas_matriculaciones": 43,
+      "recuento_nuevas_matriculaciones": 48,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -8198,11 +8500,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 33,
-        "90": 10
+        "50": 34,
+        "90": 14
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -8215,18 +8518,19 @@
       "variantes_observadas": [
         {
           "valor_observado": "E-ZI",
-          "recuento": 10
+          "recuento": 12
         }
       ],
-      "recuento_nuevas_matriculaciones": 10,
+      "recuento_nuevas_matriculaciones": 12,
       "periodos_observados": [
         "2026-01",
         "2026-06",
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 9,
+        "50": 11,
         "90": 1
       },
       "coincidencias_inventario": [],
@@ -8261,16 +8565,17 @@
       "variantes_observadas": [
         {
           "valor_observado": "ECOOTER",
-          "recuento": 5
+          "recuento": 24
         }
       ],
-      "recuento_nuevas_matriculaciones": 5,
+      "recuento_nuevas_matriculaciones": 24,
       "periodos_observados": [
         "2026-02",
-        "2026-07"
+        "2026-07",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 5
+        "50": 24
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -8283,10 +8588,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "EFUN",
-          "recuento": 556
+          "recuento": 592
         }
       ],
-      "recuento_nuevas_matriculaciones": 556,
+      "recuento_nuevas_matriculaciones": 592,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -8297,11 +8602,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 532,
-        "90": 24
+        "50": 567,
+        "90": 25
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -8314,10 +8620,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "ELECTRIC MOTION",
-          "recuento": 20
+          "recuento": 22
         }
       ],
-      "recuento_nuevas_matriculaciones": 20,
+      "recuento_nuevas_matriculaciones": 22,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -8326,10 +8632,11 @@
         "2026-06",
         "2026-07",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 20
+        "50": 22
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -8502,10 +8809,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "FANTIC MOTOR",
-          "recuento": 261
+          "recuento": 281
         }
       ],
-      "recuento_nuevas_matriculaciones": 261,
+      "recuento_nuevas_matriculaciones": 281,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -8516,12 +8823,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 146,
-        "51": 10,
-        "90": 105
+        "50": 155,
+        "51": 14,
+        "90": 112
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -8557,10 +8865,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "FD MOTORS",
-          "recuento": 7
+          "recuento": 8
         }
       ],
-      "recuento_nuevas_matriculaciones": 7,
+      "recuento_nuevas_matriculaciones": 8,
       "periodos_observados": [
         "2026-02",
         "2026-03",
@@ -8568,11 +8876,12 @@
         "2026-05",
         "2026-06",
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-11"
       ],
       "tipos_vehiculo": {
         "50": 5,
-        "90": 2
+        "90": 3
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -8611,10 +8920,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "FELQ",
-          "recuento": 42
+          "recuento": 43
         }
       ],
-      "recuento_nuevas_matriculaciones": 42,
+      "recuento_nuevas_matriculaciones": 43,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -8625,12 +8934,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
         "50": 18,
         "51": 2,
-        "90": 22
+        "90": 23
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -8643,15 +8953,37 @@
       "variantes_observadas": [
         {
           "valor_observado": "FIAT",
-          "recuento": 1
+          "recuento": 4
         }
       ],
-      "recuento_nuevas_matriculaciones": 1,
+      "recuento_nuevas_matriculaciones": 4,
       "periodos_observados": [
-        "2026-04"
+        "2026-04",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 1
+        "90": 4
+      },
+      "coincidencias_inventario": [],
+      "estado_revision": "nueva_candidata",
+      "fuente": "DGT MATRABA microdatos mensuales",
+      "criterio": "CLAVE_TRAMITE=1; NUEVO_USADO=N; COD_TIPO en 50,51,90,91",
+      "nota": "Una observación de matriculación no acredita por sí sola comercialización vigente, importador actual ni red de venta o posventa."
+    },
+    {
+      "marca_normalizada": "fosti",
+      "variantes_observadas": [
+        {
+          "valor_observado": "FOSTI",
+          "recuento": 3
+        }
+      ],
+      "recuento_nuevas_matriculaciones": 3,
+      "periodos_observados": [
+        "2026-11"
+      ],
+      "tipos_vehiculo": {
+        "50": 3
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -8773,16 +9105,17 @@
       "variantes_observadas": [
         {
           "valor_observado": "GAC MOBYLETTE",
-          "recuento": 2
+          "recuento": 3
         }
       ],
-      "recuento_nuevas_matriculaciones": 2,
+      "recuento_nuevas_matriculaciones": 3,
       "periodos_observados": [
         "2026-01",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 2
+        "90": 3
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -8850,6 +9183,27 @@
       "tipos_vehiculo": {
         "50": 1,
         "90": 3
+      },
+      "coincidencias_inventario": [],
+      "estado_revision": "nueva_candidata",
+      "fuente": "DGT MATRABA microdatos mensuales",
+      "criterio": "CLAVE_TRAMITE=1; NUEVO_USADO=N; COD_TIPO en 50,51,90,91",
+      "nota": "Una observación de matriculación no acredita por sí sola comercialización vigente, importador actual ni red de venta o posventa."
+    },
+    {
+      "marca_normalizada": "gimson",
+      "variantes_observadas": [
+        {
+          "valor_observado": "GIMSON",
+          "recuento": 1
+        }
+      ],
+      "recuento_nuevas_matriculaciones": 1,
+      "periodos_observados": [
+        "2026-11"
+      ],
+      "tipos_vehiculo": {
+        "90": 1
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -9017,10 +9371,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "HERO MOTOCORP",
-          "recuento": 546
+          "recuento": 615
         }
       ],
-      "recuento_nuevas_matriculaciones": 546,
+      "recuento_nuevas_matriculaciones": 615,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -9031,10 +9385,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 546
+        "50": 615
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -9089,10 +9444,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "HORWIN",
-          "recuento": 50
+          "recuento": 55
         }
       ],
-      "recuento_nuevas_matriculaciones": 50,
+      "recuento_nuevas_matriculaciones": 55,
       "periodos_observados": [
         "2026-01",
         "2026-03",
@@ -9102,11 +9457,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
         "50": 18,
-        "90": 32
+        "90": 37
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -9165,10 +9521,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "INDIAN MOTORCYCLE",
-          "recuento": 279
+          "recuento": 295
         }
       ],
-      "recuento_nuevas_matriculaciones": 279,
+      "recuento_nuevas_matriculaciones": 295,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -9179,10 +9535,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 279
+        "50": 295
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -9195,22 +9552,23 @@
       "variantes_observadas": [
         {
           "valor_observado": "INVICTA ELECTRIC",
-          "recuento": 11
+          "recuento": 12
         }
       ],
-      "recuento_nuevas_matriculaciones": 11,
+      "recuento_nuevas_matriculaciones": 12,
       "periodos_observados": [
         "2026-01",
         "2026-02",
         "2026-04",
         "2026-06",
         "2026-07",
-        "2026-09"
+        "2026-09",
+        "2026-11"
       ],
       "tipos_vehiculo": {
         "50": 1,
         "90": 7,
-        "91": 3
+        "91": 4
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -9309,10 +9667,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "JIAJUE",
-          "recuento": 37
+          "recuento": 40
         }
       ],
-      "recuento_nuevas_matriculaciones": 37,
+      "recuento_nuevas_matriculaciones": 40,
       "periodos_observados": [
         "2026-02",
         "2026-05",
@@ -9320,10 +9678,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 25,
+        "50": 28,
         "90": 12
       },
       "coincidencias_inventario": [],
@@ -9381,18 +9740,19 @@
       "variantes_observadas": [
         {
           "valor_observado": "JYMOTO",
-          "recuento": 7
+          "recuento": 9
         }
       ],
-      "recuento_nuevas_matriculaciones": 7,
+      "recuento_nuevas_matriculaciones": 9,
       "periodos_observados": [
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 7
+        "50": 9
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -9449,18 +9809,19 @@
       "variantes_observadas": [
         {
           "valor_observado": "KRC",
-          "recuento": 41
+          "recuento": 50
         }
       ],
-      "recuento_nuevas_matriculaciones": 41,
+      "recuento_nuevas_matriculaciones": 50,
       "periodos_observados": [
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 31,
-        "90": 10
+        "50": 35,
+        "90": 15
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -9473,10 +9834,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "LEONART",
-          "recuento": 134
+          "recuento": 144
         }
       ],
-      "recuento_nuevas_matriculaciones": 134,
+      "recuento_nuevas_matriculaciones": 144,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -9487,10 +9848,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 134
+        "50": 144
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -9503,10 +9865,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "LETBE",
-          "recuento": 944
+          "recuento": 1001
         }
       ],
-      "recuento_nuevas_matriculaciones": 944,
+      "recuento_nuevas_matriculaciones": 1001,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -9517,12 +9879,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 888,
+        "50": 942,
         "51": 10,
-        "90": 41,
+        "90": 44,
         "91": 5
       },
       "coincidencias_inventario": [],
@@ -9558,10 +9921,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "LIGIER",
-          "recuento": 100
+          "recuento": 112
         }
       ],
-      "recuento_nuevas_matriculaciones": 100,
+      "recuento_nuevas_matriculaciones": 112,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -9572,10 +9935,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 100
+        "90": 112
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -9609,10 +9973,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "LINHAI",
-          "recuento": 134
+          "recuento": 137
         }
       ],
-      "recuento_nuevas_matriculaciones": 134,
+      "recuento_nuevas_matriculaciones": 137,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -9623,10 +9987,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 134
+        "50": 137
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -9701,14 +10066,36 @@
       "nota": "Una observación de matriculación no acredita por sí sola comercialización vigente, importador actual ni red de venta o posventa."
     },
     {
+      "marca_normalizada": "luyuan",
+      "variantes_observadas": [
+        {
+          "valor_observado": "LUYUAN",
+          "recuento": 5
+        }
+      ],
+      "recuento_nuevas_matriculaciones": 5,
+      "periodos_observados": [
+        "2026-11"
+      ],
+      "tipos_vehiculo": {
+        "90": 2,
+        "91": 3
+      },
+      "coincidencias_inventario": [],
+      "estado_revision": "nueva_candidata",
+      "fuente": "DGT MATRABA microdatos mensuales",
+      "criterio": "CLAVE_TRAMITE=1; NUEVO_USADO=N; COD_TIPO en 50,51,90,91",
+      "nota": "Una observación de matriculación no acredita por sí sola comercialización vigente, importador actual ni red de venta o posventa."
+    },
+    {
       "marca_normalizada": "lvneng",
       "variantes_observadas": [
         {
           "valor_observado": "LVNENG",
-          "recuento": 21
+          "recuento": 23
         }
       ],
-      "recuento_nuevas_matriculaciones": 21,
+      "recuento_nuevas_matriculaciones": 23,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -9717,11 +10104,12 @@
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 2,
-        "90": 19
+        "50": 3,
+        "90": 20
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -9734,10 +10122,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "MALAGUTI",
-          "recuento": 46
+          "recuento": 50
         }
       ],
-      "recuento_nuevas_matriculaciones": 46,
+      "recuento_nuevas_matriculaciones": 50,
       "periodos_observados": [
         "2026-02",
         "2026-03",
@@ -9747,10 +10135,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 46
+        "50": 50
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -9792,17 +10181,18 @@
       "variantes_observadas": [
         {
           "valor_observado": "MANGOSTEEN",
-          "recuento": 3
+          "recuento": 4
         }
       ],
-      "recuento_nuevas_matriculaciones": 3,
+      "recuento_nuevas_matriculaciones": 4,
       "periodos_observados": [
         "2026-02",
         "2026-04",
-        "2026-08"
+        "2026-08",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 3
+        "90": 4
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -9827,6 +10217,27 @@
       ],
       "tipos_vehiculo": {
         "50": 34
+      },
+      "coincidencias_inventario": [],
+      "estado_revision": "nueva_candidata",
+      "fuente": "DGT MATRABA microdatos mensuales",
+      "criterio": "CLAVE_TRAMITE=1; NUEVO_USADO=N; COD_TIPO en 50,51,90,91",
+      "nota": "Una observación de matriculación no acredita por sí sola comercialización vigente, importador actual ni red de venta o posventa."
+    },
+    {
+      "marca_normalizada": "marshell",
+      "variantes_observadas": [
+        {
+          "valor_observado": "MARSHELL",
+          "recuento": 1
+        }
+      ],
+      "recuento_nuevas_matriculaciones": 1,
+      "periodos_observados": [
+        "2026-11"
+      ],
+      "tipos_vehiculo": {
+        "90": 1
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -9902,10 +10313,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "MBP",
-          "recuento": 18
+          "recuento": 21
         }
       ],
-      "recuento_nuevas_matriculaciones": 18,
+      "recuento_nuevas_matriculaciones": 21,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -9913,10 +10324,11 @@
         "2026-04",
         "2026-06",
         "2026-07",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 18
+        "50": 21
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -9951,10 +10363,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "MH MOTORCYCLES",
-          "recuento": 1529
+          "recuento": 1666
         }
       ],
-      "recuento_nuevas_matriculaciones": 1529,
+      "recuento_nuevas_matriculaciones": 1666,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -9965,12 +10377,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 1384,
+        "50": 1489,
         "51": 1,
-        "90": 144
+        "90": 176
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -9983,10 +10396,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "MITT",
-          "recuento": 2449
+          "recuento": 2668
         }
       ],
-      "recuento_nuevas_matriculaciones": 2449,
+      "recuento_nuevas_matriculaciones": 2668,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -9997,11 +10410,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 2315,
-        "90": 134
+        "50": 2514,
+        "90": 154
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -10062,10 +10476,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "MOBYLETTE",
-          "recuento": 32
+          "recuento": 34
         }
       ],
-      "recuento_nuevas_matriculaciones": 32,
+      "recuento_nuevas_matriculaciones": 34,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -10076,10 +10490,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 32
+        "90": 34
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -10114,10 +10529,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "MONDIAL",
-          "recuento": 21
+          "recuento": 22
         }
       ],
-      "recuento_nuevas_matriculaciones": 21,
+      "recuento_nuevas_matriculaciones": 22,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -10127,10 +10542,11 @@
         "2026-06",
         "2026-07",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 21
+        "50": 22
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -10143,18 +10559,19 @@
       "variantes_observadas": [
         {
           "valor_observado": "MONKEY BIKES",
-          "recuento": 16
+          "recuento": 18
         }
       ],
-      "recuento_nuevas_matriculaciones": 16,
+      "recuento_nuevas_matriculaciones": 18,
       "periodos_observados": [
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 14,
+        "50": 16,
         "90": 2
       },
       "coincidencias_inventario": [],
@@ -10211,10 +10628,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "MONTESA",
-          "recuento": 78
+          "recuento": 88
         }
       ],
-      "recuento_nuevas_matriculaciones": 78,
+      "recuento_nuevas_matriculaciones": 88,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -10224,10 +10641,11 @@
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 76,
+        "50": 86,
         "90": 2
       },
       "coincidencias_inventario": [],
@@ -10375,10 +10793,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "MOTRON MOTORRAD",
-          "recuento": 27
+          "recuento": 29
         }
       ],
-      "recuento_nuevas_matriculaciones": 27,
+      "recuento_nuevas_matriculaciones": 29,
       "periodos_observados": [
         "2026-01",
         "2026-03",
@@ -10388,10 +10806,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 22,
+        "50": 24,
         "90": 5
       },
       "coincidencias_inventario": [],
@@ -10405,10 +10824,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "MTR BIKES",
-          "recuento": 46
+          "recuento": 51
         }
       ],
-      "recuento_nuevas_matriculaciones": 46,
+      "recuento_nuevas_matriculaciones": 51,
       "periodos_observados": [
         "2026-01",
         "2026-03",
@@ -10418,10 +10837,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 46
+        "50": 51
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -10434,16 +10854,17 @@
       "variantes_observadas": [
         {
           "valor_observado": "MUSATTI",
-          "recuento": 8
+          "recuento": 9
         }
       ],
-      "recuento_nuevas_matriculaciones": 8,
+      "recuento_nuevas_matriculaciones": 9,
       "periodos_observados": [
         "2026-02",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 8
+        "50": 9
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -10498,10 +10919,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "NERVA",
-          "recuento": 67
+          "recuento": 83
         }
       ],
-      "recuento_nuevas_matriculaciones": 67,
+      "recuento_nuevas_matriculaciones": 83,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -10512,11 +10933,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 64,
-        "51": 3
+        "50": 79,
+        "51": 4
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -10529,10 +10951,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "NEXT",
-          "recuento": 537
+          "recuento": 623
         }
       ],
-      "recuento_nuevas_matriculaciones": 537,
+      "recuento_nuevas_matriculaciones": 623,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -10543,12 +10965,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 421,
-        "51": 11,
-        "90": 105
+        "50": 484,
+        "51": 29,
+        "90": 110
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -10590,17 +11013,18 @@
       "variantes_observadas": [
         {
           "valor_observado": "NO STOCK BIKES",
-          "recuento": 3
+          "recuento": 4
         }
       ],
-      "recuento_nuevas_matriculaciones": 3,
+      "recuento_nuevas_matriculaciones": 4,
       "periodos_observados": [
         "2026-02",
         "2026-06",
-        "2026-09"
+        "2026-09",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 3
+        "50": 4
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -10613,15 +11037,16 @@
       "variantes_observadas": [
         {
           "valor_observado": "NORTON",
-          "recuento": 2
+          "recuento": 3
         }
       ],
-      "recuento_nuevas_matriculaciones": 2,
+      "recuento_nuevas_matriculaciones": 3,
       "periodos_observados": [
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 2
+        "50": 3
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -10686,10 +11111,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "ORCAL",
-          "recuento": 13
+          "recuento": 14
         }
       ],
-      "recuento_nuevas_matriculaciones": 13,
+      "recuento_nuevas_matriculaciones": 14,
       "periodos_observados": [
         "2026-01",
         "2026-04",
@@ -10697,10 +11122,11 @@
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 13
+        "50": 14
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -10760,18 +11186,19 @@
       "variantes_observadas": [
         {
           "valor_observado": "OXWIN",
-          "recuento": 29
+          "recuento": 31
         }
       ],
-      "recuento_nuevas_matriculaciones": 29,
+      "recuento_nuevas_matriculaciones": 31,
       "periodos_observados": [
         "2026-04",
         "2026-05",
         "2026-07",
-        "2026-08"
+        "2026-08",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 29
+        "50": 31
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -10784,10 +11211,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "PEUGEOT",
-          "recuento": 3406
+          "recuento": 3676
         }
       ],
-      "recuento_nuevas_matriculaciones": 3406,
+      "recuento_nuevas_matriculaciones": 3676,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -10798,12 +11225,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 2202,
-        "51": 4,
-        "90": 1200
+        "50": 2353,
+        "51": 6,
+        "90": 1317
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -10816,10 +11244,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "PUCH",
-          "recuento": 28
+          "recuento": 29
         }
       ],
-      "recuento_nuevas_matriculaciones": 28,
+      "recuento_nuevas_matriculaciones": 29,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -10830,10 +11258,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 28
+        "90": 29
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -10867,10 +11296,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "QUAZZAR",
-          "recuento": 95
+          "recuento": 103
         }
       ],
-      "recuento_nuevas_matriculaciones": 95,
+      "recuento_nuevas_matriculaciones": 103,
       "periodos_observados": [
         "2026-02",
         "2026-03",
@@ -10880,11 +11309,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 34,
-        "51": 44,
+        "50": 35,
+        "51": 51,
         "90": 17
       },
       "coincidencias_inventario": [],
@@ -10989,10 +11419,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "REDMOTO",
-          "recuento": 62
+          "recuento": 78
         }
       ],
-      "recuento_nuevas_matriculaciones": 62,
+      "recuento_nuevas_matriculaciones": 78,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -11003,10 +11433,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 62
+        "50": 78
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -11042,15 +11473,16 @@
       "variantes_observadas": [
         {
           "valor_observado": "RENAULT",
-          "recuento": 1
+          "recuento": 2
         }
       ],
-      "recuento_nuevas_matriculaciones": 1,
+      "recuento_nuevas_matriculaciones": 2,
       "periodos_observados": [
-        "2026-03"
+        "2026-03",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 1
+        "90": 2
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -11086,10 +11518,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "RODEA",
-          "recuento": 32
+          "recuento": 34
         }
       ],
-      "recuento_nuevas_matriculaciones": 32,
+      "recuento_nuevas_matriculaciones": 34,
       "periodos_observados": [
         "2026-04",
         "2026-05",
@@ -11097,10 +11529,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 32
+        "50": 34
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -11160,20 +11593,21 @@
       "variantes_observadas": [
         {
           "valor_observado": "ROYAL ALLOY",
-          "recuento": 11
+          "recuento": 22
         }
       ],
-      "recuento_nuevas_matriculaciones": 11,
+      "recuento_nuevas_matriculaciones": 22,
       "periodos_observados": [
         "2026-01",
         "2026-02",
         "2026-03",
         "2026-04",
         "2026-08",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 11
+        "50": 22
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -11256,10 +11690,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "SCOOBIC",
-          "recuento": 73
+          "recuento": 74
         }
       ],
-      "recuento_nuevas_matriculaciones": 73,
+      "recuento_nuevas_matriculaciones": 74,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -11269,11 +11703,12 @@
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-11"
       ],
       "tipos_vehiculo": {
         "90": 37,
-        "91": 36
+        "91": 37
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -11286,10 +11721,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "SCORPA",
-          "recuento": 172
+          "recuento": 189
         }
       ],
-      "recuento_nuevas_matriculaciones": 172,
+      "recuento_nuevas_matriculaciones": 189,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -11300,12 +11735,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 93,
+        "50": 97,
         "51": 1,
-        "90": 78
+        "90": 91
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -11339,10 +11775,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "SEGWAY",
-          "recuento": 185
+          "recuento": 188
         }
       ],
-      "recuento_nuevas_matriculaciones": 185,
+      "recuento_nuevas_matriculaciones": 188,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -11353,10 +11789,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 146,
+        "50": 149,
         "51": 4,
         "90": 35
       },
@@ -11392,19 +11829,20 @@
       "variantes_observadas": [
         {
           "valor_observado": "SENKE",
-          "recuento": 6
+          "recuento": 7
         }
       ],
-      "recuento_nuevas_matriculaciones": 6,
+      "recuento_nuevas_matriculaciones": 7,
       "periodos_observados": [
         "2026-04",
         "2026-05",
         "2026-06",
         "2026-08",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 6
+        "50": 7
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -11445,17 +11883,18 @@
       "variantes_observadas": [
         {
           "valor_observado": "SHARMAX",
-          "recuento": 34
+          "recuento": 35
         }
       ],
-      "recuento_nuevas_matriculaciones": 34,
+      "recuento_nuevas_matriculaciones": 35,
       "periodos_observados": [
         "2026-07",
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 34
+        "50": 35
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -11598,10 +12037,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "STARK",
-          "recuento": 434
+          "recuento": 513
         }
       ],
-      "recuento_nuevas_matriculaciones": 434,
+      "recuento_nuevas_matriculaciones": 513,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -11612,11 +12051,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 419,
-        "51": 15
+        "50": 494,
+        "51": 19
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -11673,10 +12113,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "SURRON",
-          "recuento": 35
+          "recuento": 41
         }
       ],
-      "recuento_nuevas_matriculaciones": 35,
+      "recuento_nuevas_matriculaciones": 41,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -11687,11 +12127,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 16,
-        "90": 19
+        "50": 21,
+        "90": 20
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -11704,10 +12145,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "SWM",
-          "recuento": 80
+          "recuento": 92
         }
       ],
-      "recuento_nuevas_matriculaciones": 80,
+      "recuento_nuevas_matriculaciones": 92,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -11718,10 +12159,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 70,
+        "50": 82,
         "51": 8,
         "90": 2
       },
@@ -11757,10 +12199,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "TALARIA",
-          "recuento": 260
+          "recuento": 388
         }
       ],
-      "recuento_nuevas_matriculaciones": 260,
+      "recuento_nuevas_matriculaciones": 388,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -11771,12 +12213,13 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 146,
+        "50": 241,
         "51": 3,
-        "90": 110,
+        "90": 143,
         "91": 1
       },
       "coincidencias_inventario": [],
@@ -11874,10 +12317,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "TM MOTO",
-          "recuento": 18
+          "recuento": 27
         }
       ],
-      "recuento_nuevas_matriculaciones": 18,
+      "recuento_nuevas_matriculaciones": 27,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -11887,10 +12330,11 @@
         "2026-06",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 18
+        "50": 27
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -11903,15 +12347,16 @@
       "variantes_observadas": [
         {
           "valor_observado": "TM RACING",
-          "recuento": 1
+          "recuento": 2
         }
       ],
-      "recuento_nuevas_matriculaciones": 1,
+      "recuento_nuevas_matriculaciones": 2,
       "periodos_observados": [
-        "2026-01"
+        "2026-01",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 1
+        "50": 2
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -11924,10 +12369,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "TNT MOTOR",
-          "recuento": 25
+          "recuento": 28
         }
       ],
-      "recuento_nuevas_matriculaciones": 25,
+      "recuento_nuevas_matriculaciones": 28,
       "periodos_observados": [
         "2026-04",
         "2026-05",
@@ -11935,11 +12380,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
         "50": 3,
-        "90": 22
+        "90": 25
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -12001,18 +12447,19 @@
       "variantes_observadas": [
         {
           "valor_observado": "TVS",
-          "recuento": 33
+          "recuento": 35
         }
       ],
-      "recuento_nuevas_matriculaciones": 33,
+      "recuento_nuevas_matriculaciones": 35,
       "periodos_observados": [
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 33
+        "50": 35
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -12089,10 +12536,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "ULTRAVIOLETTE AUTOMOTIVE PRIVA",
-          "recuento": 57
+          "recuento": 62
         }
       ],
-      "recuento_nuevas_matriculaciones": 57,
+      "recuento_nuevas_matriculaciones": 62,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -12102,10 +12549,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 57
+        "50": 62
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -12118,10 +12566,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "UM",
-          "recuento": 73
+          "recuento": 87
         }
       ],
-      "recuento_nuevas_matriculaciones": 73,
+      "recuento_nuevas_matriculaciones": 87,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -12132,10 +12580,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 68,
+        "50": 82,
         "90": 5
       },
       "coincidencias_inventario": [],
@@ -12149,18 +12598,19 @@
       "variantes_observadas": [
         {
           "valor_observado": "URBAN ELECTRIC MOTORS",
-          "recuento": 34
+          "recuento": 37
         }
       ],
-      "recuento_nuevas_matriculaciones": 34,
+      "recuento_nuevas_matriculaciones": 37,
       "periodos_observados": [
         "2026-04",
         "2026-05",
         "2026-06",
-        "2026-07"
+        "2026-07",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 34
+        "50": 37
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -12216,15 +12666,16 @@
       "variantes_observadas": [
         {
           "valor_observado": "VECTRIX",
-          "recuento": 2
+          "recuento": 3
         }
       ],
-      "recuento_nuevas_matriculaciones": 2,
+      "recuento_nuevas_matriculaciones": 3,
       "periodos_observados": [
-        "2026-06"
+        "2026-06",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 2
+        "90": 3
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -12237,10 +12688,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "VELCA",
-          "recuento": 546
+          "recuento": 609
         }
       ],
-      "recuento_nuevas_matriculaciones": 546,
+      "recuento_nuevas_matriculaciones": 609,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -12251,11 +12702,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 520,
-        "90": 26
+        "50": 580,
+        "90": 29
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -12356,10 +12808,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "VENT S.R.L.",
-          "recuento": 146
+          "recuento": 157
         }
       ],
-      "recuento_nuevas_matriculaciones": 146,
+      "recuento_nuevas_matriculaciones": 157,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -12370,11 +12822,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 53,
-        "90": 93
+        "50": 57,
+        "90": 100
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -12408,10 +12861,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "VERTIGO MOTORS",
-          "recuento": 11
+          "recuento": 13
         }
       ],
-      "recuento_nuevas_matriculaciones": 11,
+      "recuento_nuevas_matriculaciones": 13,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -12419,10 +12872,11 @@
         "2026-04",
         "2026-06",
         "2026-07",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 11
+        "50": 13
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -12435,10 +12889,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "VESPINO",
-          "recuento": 159
+          "recuento": 172
         }
       ],
-      "recuento_nuevas_matriculaciones": 159,
+      "recuento_nuevas_matriculaciones": 172,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -12449,10 +12903,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "90": 159
+        "90": 172
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -12477,6 +12932,27 @@
       "tipos_vehiculo": {
         "90": 3,
         "91": 1
+      },
+      "coincidencias_inventario": [],
+      "estado_revision": "nueva_candidata",
+      "fuente": "DGT MATRABA microdatos mensuales",
+      "criterio": "CLAVE_TRAMITE=1; NUEVO_USADO=N; COD_TIPO en 50,51,90,91",
+      "nota": "Una observación de matriculación no acredita por sí sola comercialización vigente, importador actual ni red de venta o posventa."
+    },
+    {
+      "marca_normalizada": "voejo",
+      "variantes_observadas": [
+        {
+          "valor_observado": "VOEJO",
+          "recuento": 5
+        }
+      ],
+      "recuento_nuevas_matriculaciones": 5,
+      "periodos_observados": [
+        "2026-11"
+      ],
+      "tipos_vehiculo": {
+        "50": 5
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -12512,10 +12988,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "WOTTAN",
-          "recuento": 163
+          "recuento": 170
         }
       ],
-      "recuento_nuevas_matriculaciones": 163,
+      "recuento_nuevas_matriculaciones": 170,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -12526,10 +13002,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 163
+        "50": 170
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -12542,10 +13019,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "WOTTAN MOTOR",
-          "recuento": 138
+          "recuento": 141
         }
       ],
-      "recuento_nuevas_matriculaciones": 138,
+      "recuento_nuevas_matriculaciones": 141,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -12555,10 +13032,11 @@
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 138
+        "50": 141
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -12592,15 +13070,16 @@
       "variantes_observadas": [
         {
           "valor_observado": "WUBEN",
-          "recuento": 1
+          "recuento": 2
         }
       ],
-      "recuento_nuevas_matriculaciones": 1,
+      "recuento_nuevas_matriculaciones": 2,
       "periodos_observados": [
-        "2026-04"
+        "2026-04",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 1
+        "50": 2
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -12635,10 +13114,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "YADEA",
-          "recuento": 21
+          "recuento": 22
         }
       ],
-      "recuento_nuevas_matriculaciones": 21,
+      "recuento_nuevas_matriculaciones": 22,
       "periodos_observados": [
         "2026-02",
         "2026-03",
@@ -12648,10 +13127,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 8,
+        "50": 9,
         "90": 13
       },
       "coincidencias_inventario": [],
@@ -12686,18 +13166,19 @@
       "variantes_observadas": [
         {
           "valor_observado": "YIBEN",
-          "recuento": 25
+          "recuento": 30
         }
       ],
-      "recuento_nuevas_matriculaciones": 25,
+      "recuento_nuevas_matriculaciones": 30,
       "periodos_observados": [
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 25
+        "50": 30
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -12733,19 +13214,20 @@
       "variantes_observadas": [
         {
           "valor_observado": "ZAIRON",
-          "recuento": 114
+          "recuento": 138
         }
       ],
-      "recuento_nuevas_matriculaciones": 114,
+      "recuento_nuevas_matriculaciones": 138,
       "periodos_observados": [
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 90,
-        "51": 24
+        "50": 110,
+        "51": 28
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -12758,17 +13240,18 @@
       "variantes_observadas": [
         {
           "valor_observado": "ZEEHO",
-          "recuento": 3
+          "recuento": 4
         }
       ],
-      "recuento_nuevas_matriculaciones": 3,
+      "recuento_nuevas_matriculaciones": 4,
       "periodos_observados": [
         "2026-05",
         "2026-07",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 3
+        "50": 4
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -12781,10 +13264,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "ZERO MOTORCYCLES",
-          "recuento": 219
+          "recuento": 228
         }
       ],
-      "recuento_nuevas_matriculaciones": 219,
+      "recuento_nuevas_matriculaciones": 228,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -12795,11 +13278,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 164,
-        "51": 47,
+        "50": 172,
+        "51": 48,
         "90": 8
       },
       "coincidencias_inventario": [],
@@ -12834,10 +13318,10 @@
       "variantes_observadas": [
         {
           "valor_observado": "ZNEN",
-          "recuento": 89
+          "recuento": 96
         }
       ],
-      "recuento_nuevas_matriculaciones": 89,
+      "recuento_nuevas_matriculaciones": 96,
       "periodos_observados": [
         "2026-01",
         "2026-02",
@@ -12848,11 +13332,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 64,
-        "90": 25
+        "50": 70,
+        "90": 26
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",
@@ -12886,16 +13371,17 @@
       "variantes_observadas": [
         {
           "valor_observado": "ZXMCO",
-          "recuento": 3
+          "recuento": 5
         }
       ],
-      "recuento_nuevas_matriculaciones": 3,
+      "recuento_nuevas_matriculaciones": 5,
       "periodos_observados": [
         "2026-01",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "tipos_vehiculo": {
-        "50": 3
+        "50": 5
       },
       "coincidencias_inventario": [],
       "estado_revision": "nueva_candidata",

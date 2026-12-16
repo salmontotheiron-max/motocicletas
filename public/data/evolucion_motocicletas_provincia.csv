@@ -952,3 +952,99 @@
 2026-10,matriculacion,ZA,Zamora,14,0.0559
 2026-10,matriculacion,Z,Zaragoza,515,2.0556
 2026-10,matriculacion,AV,Ávila,2,0.008
+2026-11,domicilio_vehiculo,C,A Coruña,6,1.6901
+2026-11,domicilio_vehiculo,AB,Albacete,1,0.2817
+2026-11,domicilio_vehiculo,A,Alicante/Alacant,56,15.7746
+2026-11,domicilio_vehiculo,AL,Almería,8,2.2535
+2026-11,domicilio_vehiculo,VI,Araba/Álava,4,1.1268
+2026-11,domicilio_vehiculo,O,Asturias,7,1.9718
+2026-11,domicilio_vehiculo,BA,Badajoz,2,0.5634
+2026-11,domicilio_vehiculo,B,Barcelona,36,10.1408
+2026-11,domicilio_vehiculo,BI,Bizkaia,2,0.5634
+2026-11,domicilio_vehiculo,BU,Burgos,4,1.1268
+2026-11,domicilio_vehiculo,S,Cantabria,2,0.5634
+2026-11,domicilio_vehiculo,CS,Castellón/Castelló,2,0.5634
+2026-11,domicilio_vehiculo,CR,Ciudad Real,1,0.2817
+2026-11,domicilio_vehiculo,CC,Cáceres,2,0.5634
+2026-11,domicilio_vehiculo,CA,Cádiz,5,1.4085
+2026-11,domicilio_vehiculo,CO,Córdoba,3,0.8451
+2026-11,domicilio_vehiculo,SS,Gipuzkoa,1,0.2817
+2026-11,domicilio_vehiculo,GI,Girona,11,3.0986
+2026-11,domicilio_vehiculo,GR,Granada,4,1.1268
+2026-11,domicilio_vehiculo,GU,Guadalajara,2,0.5634
+2026-11,domicilio_vehiculo,H,Huelva,1,0.2817
+2026-11,domicilio_vehiculo,HU,Huesca,5,1.4085
+2026-11,domicilio_vehiculo,IB,Illes Balears,29,8.169
+2026-11,domicilio_vehiculo,J,Jaén,2,0.5634
+2026-11,domicilio_vehiculo,LO,La Rioja,2,0.5634
+2026-11,domicilio_vehiculo,GC,Las Palmas,3,0.8451
+2026-11,domicilio_vehiculo,LE,León,2,0.5634
+2026-11,domicilio_vehiculo,L,Lleida,3,0.8451
+2026-11,domicilio_vehiculo,M,Madrid,42,11.831
+2026-11,domicilio_vehiculo,MU,Murcia,15,4.2254
+2026-11,domicilio_vehiculo,MA,Málaga,24,6.7606
+2026-11,domicilio_vehiculo,NA,Navarra,1,0.2817
+2026-11,domicilio_vehiculo,OU,Ourense,4,1.1268
+2026-11,domicilio_vehiculo,PO,Pontevedra,8,2.2535
+2026-11,domicilio_vehiculo,SA,Salamanca,1,0.2817
+2026-11,domicilio_vehiculo,TF,Santa Cruz de Tenerife,13,3.662
+2026-11,domicilio_vehiculo,SE,Sevilla,11,3.0986
+2026-11,domicilio_vehiculo,SO,Soria,1,0.2817
+2026-11,domicilio_vehiculo,T,Tarragona,9,2.5352
+2026-11,domicilio_vehiculo,TO,Toledo,2,0.5634
+2026-11,domicilio_vehiculo,V,Valencia/València,12,3.3803
+2026-11,domicilio_vehiculo,VA,Valladolid,3,0.8451
+2026-11,domicilio_vehiculo,ZA,Zamora,1,0.2817
+2026-11,domicilio_vehiculo,Z,Zaragoza,2,0.5634
+2026-11,matriculacion,C,A Coruña,114,0.5644
+2026-11,matriculacion,AB,Albacete,164,0.812
+2026-11,matriculacion,A,Alicante/Alacant,987,4.8866
+2026-11,matriculacion,AL,Almería,182,0.9011
+2026-11,matriculacion,VI,Araba/Álava,106,0.5248
+2026-11,matriculacion,O,Asturias,240,1.1882
+2026-11,matriculacion,BA,Badajoz,132,0.6535
+2026-11,matriculacion,B,Barcelona,3822,18.9227
+2026-11,matriculacion,BI,Bizkaia,244,1.208
+2026-11,matriculacion,BU,Burgos,46,0.2277
+2026-11,matriculacion,S,Cantabria,168,0.8318
+2026-11,matriculacion,CS,Castellón/Castelló,145,0.7179
+2026-11,matriculacion,CE,Ceuta,100,0.4951
+2026-11,matriculacion,CR,Ciudad Real,69,0.3416
+2026-11,matriculacion,CU,Cuenca,13,0.0644
+2026-11,matriculacion,CC,Cáceres,68,0.3367
+2026-11,matriculacion,CA,Cádiz,844,4.1786
+2026-11,matriculacion,CO,Córdoba,592,2.931
+2026-11,matriculacion,SS,Gipuzkoa,199,0.9852
+2026-11,matriculacion,GI,Girona,276,1.3665
+2026-11,matriculacion,GR,Granada,391,1.9358
+2026-11,matriculacion,GU,Guadalajara,57,0.2822
+2026-11,matriculacion,H,Huelva,201,0.9951
+2026-11,matriculacion,HU,Huesca,27,0.1337
+2026-11,matriculacion,IB,Illes Balears,608,3.0102
+2026-11,matriculacion,J,Jaén,297,1.4704
+2026-11,matriculacion,LO,La Rioja,88,0.4357
+2026-11,matriculacion,GC,Las Palmas,692,3.4261
+2026-11,matriculacion,LE,León,72,0.3565
+2026-11,matriculacion,L,Lleida,86,0.4258
+2026-11,matriculacion,LU,Lugo,35,0.1733
+2026-11,matriculacion,M,Madrid,2452,12.1398
+2026-11,matriculacion,ML,Melilla,74,0.3664
+2026-11,matriculacion,MU,Murcia,766,3.7925
+2026-11,matriculacion,MA,Málaga,1160,5.7431
+2026-11,matriculacion,NA,Navarra,147,0.7278
+2026-11,matriculacion,OU,Ourense,24,0.1188
+2026-11,matriculacion,P,Palencia,20,0.099
+2026-11,matriculacion,PO,Pontevedra,290,1.4358
+2026-11,matriculacion,SA,Salamanca,47,0.2327
+2026-11,matriculacion,TF,Santa Cruz de Tenerife,466,2.3072
+2026-11,matriculacion,SG,Segovia,722,3.5746
+2026-11,matriculacion,SE,Sevilla,737,3.6489
+2026-11,matriculacion,SO,Soria,11,0.0545
+2026-11,matriculacion,T,Tarragona,337,1.6685
+2026-11,matriculacion,TE,Teruel,31,0.1535
+2026-11,matriculacion,TO,Toledo,79,0.3911
+2026-11,matriculacion,V,Valencia/València,1168,5.7828
+2026-11,matriculacion,VA,Valladolid,181,0.8961
+2026-11,matriculacion,ZA,Zamora,19,0.0941
+2026-11,matriculacion,Z,Zaragoza,400,1.9804
+2026-11,matriculacion,AV,Ávila,2,0.0099

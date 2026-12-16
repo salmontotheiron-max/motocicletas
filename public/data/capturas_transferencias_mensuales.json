@@ -1,6 +1,6 @@
 {
   "esquema": 1,
-  "ultima_captura_utc": "2026-12-14T22:56:51.090756+00:00",
+  "ultima_captura_utc": "2026-12-16T01:22:33.714336+00:00",
   "ejecuciones": [
     {
       "fecha_captura_utc": "2026-11-13T16:13:26.609710+00:00",
@@ -1168,6 +1168,31 @@
           "periodo": "2026-11",
           "estado": "no_disponible_en_barrido",
           "http_status": 404,
+          "url": "https://www.dgt.es/microdatos/salida/2026/11/vehiculos/transferencias/export_mensual_trf_202611.zip"
+        },
+        {
+          "periodo": "2026-12",
+          "estado": "no_disponible_en_barrido",
+          "http_status": 404,
+          "url": "https://www.dgt.es/microdatos/salida/2026/12/vehiculos/transferencias/export_mensual_trf_202612.zip"
+        }
+      ]
+    },
+    {
+      "fecha_captura_utc": "2026-12-16T01:22:33.714336+00:00",
+      "periodos_consultados": [
+        "2026-11",
+        "2026-12"
+      ],
+      "capturas": [
+        {
+          "periodo": "2026-11",
+          "estado": "descargado_validado",
+          "archivo": "datos/matraba_mensual/transferencias/nuevos/2026-11/export_mensual_trf_202611_9d7ed2078dcc527a9cee1ce2a4c52663220a22cd4e1859c6f8746d4426d2dacb.zip",
+          "sha256": "9d7ed2078dcc527a9cee1ce2a4c52663220a22cd4e1859c6f8746d4426d2dacb",
+          "bytes_zip": 40208448,
+          "bytes_txt": 282976980,
+          "registros": 395772,
           "url": "https://www.dgt.es/microdatos/salida/2026/11/vehiculos/transferencias/export_mensual_trf_202611.zip"
         },
         {
